@@ -2,7 +2,7 @@
 # Regenera los PDF del repo desde su Markdown.
 # Uso: ./pdf/generar.sh [nombre]   (sin argumento, todos)
 #   chuleta · chuleta-pixel · verificacion-in-situ · cuaderno-de-composicion  → hojas de campo
-#   guia-conceptos · guia-manejo-a6700 · guia-manejo-pixel-10-pro · guia-retoques  → cada sección completa
+#   guia-conceptos · guia-manejo-a6700 · guia-retoques · guia-manejo-pixel-10-pro  → cada sección completa
 # Requiere: pandoc y Google Chrome (o Chromium), en macOS o Linux.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -18,7 +18,7 @@ fi
 command -v pandoc >/dev/null || { echo "Falta pandoc"; exit 1; }
 export CHROME
 
-NOMBRES="chuleta chuleta-pixel verificacion-in-situ cuaderno-de-composicion guia-conceptos guia-manejo-a6700 guia-manejo-pixel-10-pro guia-retoques"
+NOMBRES="chuleta chuleta-pixel verificacion-in-situ cuaderno-de-composicion guia-conceptos guia-manejo-a6700 guia-retoques guia-manejo-pixel-10-pro"
 
 # Sin arrays asociativos: el bash 3.2 de macOS no los tiene
 fuente() {

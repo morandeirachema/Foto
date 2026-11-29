@@ -105,7 +105,7 @@ irrepetible, y expandidos nunca. Y antes de cruzar de 12800, recuerda el
 orden del capítulo: con el animal quieto y trípode, **baja antes la
 obturación** (1/60 → 1/40 → 1/30) — es luz gratis sin ruido.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|

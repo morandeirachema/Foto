@@ -67,7 +67,7 @@ Antes de pulsar, recorre los **cuatro bordes** con la mirada:
 
 Es el hábito que más mejora las fotos y el que menos cuesta.
 
-## Si la foto no funciona…
+## Si sale mal…
 
 | Lo que ves | Causa | Qué cambiar |
 |---|---|---|

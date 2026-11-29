@@ -81,7 +81,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 2. **Prueba de aceptación** (una tarde): enfoca con AF-C y `Humano` a una persona que camina hacia ti, con 20 fotos a f/1.7. Cuenta cuántas tienen el ojo nítido al 100 %. Repite a f/2.8.
 3. **Filtro de 52 mm** si quieres proteger el cristal: es una rosca distinta a las de los Sony.
 
-## Si sale mal
+## Si sale mal…
 
 | Lo que ves | Causa | Arreglo |
 |---|---|---|

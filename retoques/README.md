@@ -46,10 +46,8 @@ flowchart LR
 | Acabas de volver del viaje | [11.4. De la tarjeta a la selección](11-trabajar-en-serie.md#114-tus-fotos-del-viaje-de-la-tarjeta-a-la-selección) |
 | No sabes si **te has pasado** editando | [16.3. ¿Me he pasado? La prueba de dos minutos](16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos) |
 | Una foto oscura, quemada, movida o con mucho ruido | [Rescatar un JPEG difícil](04-flujo-base.md#rescatar-un-jpeg-difícil) |
-| Vas a compartir con la familia o imprimir | [13.5. Compartir e imprimir](13-exportar.md#135-tus-fotos-compartir-con-la-familia-e-imprimir) |
-| Vas a imprimir una foto | [13.6. Consejos para imprimir](13-exportar.md#136-consejos-para-las-fotos-que-vas-a-imprimir) |
 | Tienes 500 fotos que editar | [11. Trabajar en serie](11-trabajar-en-serie.md) |
-| Vas a imprimir o publicar | [13. Exportar](13-exportar.md) |
+| Vas a compartir con la familia, publicar o imprimir | [13.5. Compartir e imprimir](13-exportar.md#135-tus-fotos-compartir-con-la-familia-e-imprimir) y [13.6. Consejos para imprimir](13-exportar.md#136-consejos-para-las-fotos-que-vas-a-imprimir); el resto de formatos, en [13. Exportar](13-exportar.md) |
 
 ## 📚 Todos los capítulos
 
@@ -87,4 +85,4 @@ flowchart LR
 
 ---
 
-Sección anterior: [🎛️ Manejo de la a6700](../manejo-a6700/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)
+Sección anterior: [🎛️ Manejo de la a6700](../manejo-a6700/README.md) · Siguiente: [📱 Manejo del Pixel 10 Pro](../manejo-pixel-10-pro/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)

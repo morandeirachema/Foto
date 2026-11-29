@@ -201,7 +201,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
 | Buscar al animal a 350 mm y no encontrarlo | Abre los dos ojos: uno al visor y otro a la escena; localiza a 70–100 mm y luego amplía |
 
-## Deberes antes del viaje (7 tardes)
+## Deberes (7 tardes)
 
 > Estas tardes, junto con todo lo demás que hay que practicar (las
 > monográficas, las noches de estrellas, el Pixel), están puestas en

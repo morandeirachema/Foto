@@ -151,7 +151,7 @@ pie) multiplican las aves, y cambian tres cosas:
 - **En un *hide* de pago**, pregunta cómo trabajan: que las aves vengan solas
   y que no se moleste en la cría.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -163,6 +163,20 @@ pie) multiplican las aves, y cambian tres cosas:
 | Alas torcidas o deformadas | Obturador electrónico con aleteo rápido: usa el **mecánico** |
 | El ave diminuta en el encuadre | Más cerca (*hide*, coche, paciencia), o un ave más grande. Recortar no lo arregla |
 | Se fue antes de la foto | Te vio o te oyó: más lejos, más despacio, más quieto, o desde un *hide* |
+
+## Ejercicio (cuatro mañanas)
+
+1. **El comedero (una mañana).** En tu terraza, jardín o un parque: 20 fotos
+   de aves posadas. Aprobado si el ojo aguanta el 100 % en 15.
+2. **Un *hide* (una mañana).** Un observatorio público o uno de pago. Busca
+   **un gesto**, no veinte posados.
+3. **El vuelo (una mañana).** Gaviotas, palomas o cigüeñas con MR3: 100 fotos.
+   Cuenta las que tienen el ojo nítido.
+4. **La criba (una tarde).** De las tres mañanas, las tres mejores, y la causa
+   de cada descarte ([cómo mejorar](../conceptos/12-como-mejorar.md#el-método-el-bucle-de-una-semana)).
+
+**Aprobado cuando** sacas el ojo nítido en un ave posada sin pensar en los
+ajustes, y una de cada diez en vuelo.
 
 ## Por qué funciona
 
@@ -178,20 +192,6 @@ pie) multiplican las aves, y cambian tres cosas:
 - **El obturador electrónico tuerce lo que se mueve rápido** porque lee el
   sensor línea a línea: el ala ya no está donde estaba cuando se leyó la
   primera línea.
-
-## Ejercicio (cuatro mañanas)
-
-1. **El comedero (una mañana).** En tu terraza, jardín o un parque: 20 fotos
-   de aves posadas. Aprobado si el ojo aguanta el 100 % en 15.
-2. **Un *hide* (una mañana).** Un observatorio público o uno de pago. Busca
-   **un gesto**, no veinte posados.
-3. **El vuelo (una mañana).** Gaviotas, palomas o cigüeñas con MR3: 100 fotos.
-   Cuenta las que tienen el ojo nítido.
-4. **La criba (una tarde).** De las tres mañanas, las tres mejores, y la causa
-   de cada descarte ([cómo mejorar](../conceptos/12-como-mejorar.md#el-método-el-bucle-de-una-semana)).
-
-**Aprobado cuando** sacas el ojo nítido en un ave posada sin pensar en los
-ajustes, y una de cada diez en vuelo.
 
 ## Referencias
 

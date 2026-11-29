@@ -82,7 +82,7 @@ Cielo de ciudad, bruma o nubes: no hay ninguna estrella que se vea en la lupa.
 - **La Luna**, si está en el cielo: su borde es muy fácil de enfocar con la lupa.
 - **Antes de que oscurezca:** con la última luz, enfoca con AF-ON algo **muy lejano** (el horizonte, una montaña), pasa a **MF**, pon la cinta y **no apagues la cámara**. Cuando salgan las estrellas, compruébalo con la lupa.
 
-## Si la foto sale mal
+## Si sale mal…
 
 | Lo que ves | Causa | Arreglo |
 |---|---|---|

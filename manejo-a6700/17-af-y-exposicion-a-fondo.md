@@ -21,9 +21,7 @@ aves.
 [estrellas con la tierra dentro](09-estrellas-con-tierra.md) y el paisaje de
 los maestros, a [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md).
 
-## Safari avanzado
-
-### El AF a medida (los tres mandos que importan)
+## El AF a medida (los tres mandos que importan)
 
 El AF de la a6700 se gobierna con **tres mandos**, y el salto de nivel es
 saber cuál tocar en cada escena (los tres viven en la pestaña **Enfoque**
@@ -56,7 +54,7 @@ Valores de partida que funcionan (ajústalos a lo que veas, no son dogma):
 El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
 **Mi Menú** y muévelos sobre la marcha según lo que el visor te enseñe.
 
-### El flujo de exposición fino
+## El flujo de exposición fino
 
 - **Compensación también en M + ISO Auto**: en esta cámara la compensación
   (±5 EV en foto; en vídeo, ±2) funciona en todos los modos, incluido M con ISO Auto — tu modo
@@ -73,7 +71,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
   el JPEG, el histograma y la revisión — engaña justo a lo que usas para
   exponer. Fuera.
 
-### Botonera de francotirador
+## Botonera de francotirador
 
 - **AF-ON al pulgar**: enfoque separado del disparador
   ([capítulo 4](04-configuracion-basica.md)) — para esperar el
@@ -99,7 +97,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
 - **Valoración con estrellas** en la revisión de cada noche: marca ★ los
   aciertos y el cribado en casa empieza hecho.
 
-### El 70-350 al límite
+## El 70-350 al límite
 
 - **Punto dulce**: es un objetivo de la serie G y a 350 mm es usable a plena
   apertura (f/6.3), aunque ahí está su punto más blando: si el animal lo

@@ -39,7 +39,7 @@ Cuadrícula · `Sugerencias de encuadre` · `Guardar ubicación` · `Mejor toma`
 **Pixel:** lo imprevisto · lo muy ancho · macro · grupo (`Inclúyeme`) · agua a pulso · lluvia y polvo · astro de recuerdo
 **a6700:** animal lejano · acción y aves · charca de noche · lo que vas a imprimir o editar a fondo
 
-## Si sale mal
+## Si sale mal…
 
 | Problema | Toca esto |
 |---|---|

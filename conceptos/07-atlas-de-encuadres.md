@@ -37,9 +37,9 @@ el mundo.
 
 ---
 
-# FAUNA
+## Fauna
 
-## 1 · Retrato con aire
+### 1 · Retrato con aire
 
 El encuadre por defecto, y el que más vas a usar. El animal a un lado, el
 espacio delante de su mirada.
@@ -61,7 +61,7 @@ espacio delante de su mirada.
 - **El error que lo mata**: centrarlo. Y peor: dejar el aire **detrás**, que
   hace que el animal parezca salirse de la foto.
 
-## 2 · Retrato apretado (el corte por dentro)
+### 2 · Retrato apretado (el corte por dentro)
 
 La cara llenando el marco, cortando frente y orejas. Va de textura y de
 mirada, no de identificar la especie.
@@ -83,7 +83,7 @@ mirada, no de identificar la especie.
 - **El error que lo mata**: quedarse a medias — cortar solo un poquito las
   orejas parece un despiste; cortar de verdad parece una decisión.
 
-## 3 · Animal en su paisaje (el punto pequeño)
+### 3 · Animal en su paisaje (el punto pequeño)
 
 El opuesto exacto del anterior: el bicho diminuto y el sitio enorme. Cuenta
 **dónde**, no **quién**.
@@ -106,7 +106,7 @@ El opuesto exacto del anterior: el bicho diminuto y el sitio enorme. Cuenta
   láminas de agua de un delta, las dunas.
 - **El error que lo mata**: dejarlo demasiado grande. Si dudas, está grande.
 
-## 4 · La silueta
+### 4 · La silueta
 
 El animal en negro contra un cielo encendido. Se hace en dos ventanas al día
 y en ninguna más.
@@ -130,7 +130,7 @@ y en ninguna más.
 - **El error que lo mata**: un fondo que no es cielo. Una silueta contra
   matorral es una mancha.
 
-## 5 · El reflejo
+### 5 · El reflejo
 
 Simetría gratis, y solo en las charcas quietas de primera hora.
 
@@ -154,7 +154,7 @@ Simetría gratis, y solo en las charcas quietas de primera hora.
 - **El error que lo mata**: cortar el reflejo. O disparar desde alto, que lo
   hace desaparecer.
 
-## 6 · El detalle (el tele como lupa)
+### 6 · El detalle (el tele como lupa)
 
 Piel agrietada, un cuerno, una pezuña en el barro, las pestañas. La foto que
 nadie hace y que da textura a la serie.
@@ -177,7 +177,7 @@ nadie hace y que da textura a la serie.
 - **El error que lo mata**: dejar entrar un trozo de fondo. Rompe la
   abstracción y vuelve a ser "la pata de un elefante".
 
-## 7 · El patrón de grupo
+### 7 · El patrón de grupo
 
 Cuando lo que compone no es un animal: es la repetición.
 
@@ -200,7 +200,7 @@ Cuando lo que compone no es un animal: es la repetición.
 - **El error que lo mata**: que se vea el borde del grupo. En cuanto aparece
   el final de la manada, deja de ser patrón y pasa a ser "unas cebras".
 
-## 8 · Las capas
+### 8 · Las capas
 
 Profundidad de verdad en una imagen plana: algo nítido delante, algo
 desdibujado detrás.
@@ -224,7 +224,7 @@ desdibujado detrás.
 - **El error que lo mata**: que los tres planos estén igual de nítidos. Si
   cierras el diafragma, se acabó el efecto.
 
-## 9 · La acción
+### 9 · La acción
 
 Carrera, salto, pelea, salpicadura. La única del atlas donde el encuadre se
 decide en un segundo.
@@ -248,7 +248,7 @@ decide en un segundo.
 - **El error que lo mata**: encuadrar apretado. El animal se sale del marco y
   te quedas con media foto.
 
-## 10 · La interacción
+### 10 · La interacción
 
 Dos animales que se relacionan. Vale más que dos retratos.
 
@@ -271,7 +271,7 @@ Dos animales que se relacionan. Vale más que dos retratos.
 - **El error que lo mata**: que se tapen. Espera medio segundo a que se
   separen.
 
-## 11 · El contraluz con polvo
+### 11 · El contraluz con polvo
 
 El truco más agradecido del atardecer en un safari, y el más fácil de fallar.
 
@@ -294,7 +294,7 @@ El truco más agradecido del atardecer en un safari, y el más fácil de fallar.
 - **El error que lo mata**: un destello por luz parásita. Tapa el sol con el
   propio animal o con una rama.
 
-## 12 · El vertical
+### 12 · El vertical
 
 Existe, y casi nadie lo usa.
 
@@ -318,7 +318,7 @@ Existe, y casi nadie lo usa.
   de frente, un árbol aislado.
 - **El error que lo mata**: no hacerla. Se te olvidará; ponlo en la rutina.
 
-## 13 · A ras de suelo
+### 13 · A ras de suelo
 
 Bajar la cámara treinta centímetros cambia la foto más que cualquier ajuste.
 
@@ -341,7 +341,7 @@ Bajar la cámara treinta centímetros cambia la foto más que cualquier ajuste.
 - **El error que lo mata**: disparar por la escotilla del techo. Es la firma
   de la foto de turista.
 
-## 14 · La salida
+### 14 · La salida
 
 El animal yéndose. Cierra la serie y casi nadie la dispara porque ya ha
 guardado la cámara.
@@ -367,9 +367,9 @@ guardado la cámara.
 
 ---
 
-# CIELO
+## Cielo
 
-## 15 · La banda diagonal
+### 15 · La banda diagonal
 
 La composición de Vía Láctea para cuando el núcleo sale bajo y tumbado: fuera
 de temporada, o desde latitudes altas como España.
@@ -392,7 +392,7 @@ de temporada, o desde latitudes altas como España.
 - **El error que lo mata**: poner la banda vertical en el centro. Parte la
   foto en dos.
 
-## 16 · La silueta lateral
+### 16 · La silueta lateral
 
 Cielo con tierra dentro, en su versión más simple y más segura.
 
@@ -414,7 +414,7 @@ Cielo con tierra dentro, en su versión más simple y más segura.
 - **El error que lo mata**: elegir el objeto de noche. Se elige **de día**,
   con luz, y se vuelve luego.
 
-## 17 · El remolino centrado
+### 17 · El remolino centrado
 
 Star trails con el polo dentro del encuadre.
 
@@ -439,7 +439,7 @@ Star trails con el polo dentro del encuadre.
 - **El error que lo mata**: el objeto tapando el centro de giro. Ponlo
   debajo o a un lado, nunca encima.
 
-## 18 · La panorámica de banda
+### 18 · La panorámica de banda
 
 Cuando el cielo es más ancho que el 11 mm.
 
@@ -460,7 +460,7 @@ Cuando el cielo es más ancho que el 11 mm.
 - **El error que lo mata**: mover el trípode en lugar de girar la cámara
   sobre su eje.
 
-## 19 · Las dos Nubes con tierra
+### 19 · Las dos Nubes con tierra
 
 La foto que solo puedes hacer en el hemisferio sur; las noches de octubre a
 febrero son las mejores.
@@ -483,7 +483,7 @@ febrero son las mejores.
 - **El error que lo mata**: no apilar. En una sola toma salen como manchas
   sucias.
 
-## 20 · El primer plano cercano
+### 20 · El primer plano cercano
 
 El paisaje nocturno que casi nadie intenta: algo cerca de la lente — a
 más de cuatro metros, que a f/1.8 es "cerca".
