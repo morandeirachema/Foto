@@ -98,7 +98,7 @@ te dice cuál te queda más cerca.
 9. Antes de recoger: revisa la última foto **ampliada al máximo** por si el
    enfoque se movió.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|

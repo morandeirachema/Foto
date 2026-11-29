@@ -52,7 +52,7 @@ flowchart LR
 | 🎨 Retocar | **Las herramientas, una a una**: dónde está cada una, qué hace y con qué número empezar | [Retoques 3](retoques/03-herramientas-una-a-una.md) |
 
 **Practica:**
-- [Las 7 tardes de deberes](manejo-a6700/01-de-movil-a-la-a6700.md#deberes-antes-del-viaje-7-tardes): el curso de iniciación completo.
+- [Las 7 tardes de deberes](manejo-a6700/01-de-movil-a-la-a6700.md#deberes-7-tardes): el curso de iniciación completo.
 - [Los tres controles](conceptos/02-exposicion.md#ejercicio-una-tarde) (una tarde) · [El folio blanco y la tela negra](conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) (5 min) · [La luz junto a una ventana](conceptos/01-la-luz.md#ejercicio-una-tarde-en-casa) · [El histograma](conceptos/03-histograma.md#ejercicio-15-minutos-una-vez) (15 min) · [Enfocar esta noche](manejo-a6700/05-enfocar-el-11mm.md#ejercicio-para-esta-noche-20-minutos-desde-casa) (20 min).
 - [Fotos en casa](manejo-a6700/14-fotos-en-casa.md#el-plan-cuatro-semanas-dos-tardes-por-semana): trece ideas y un plan de cuatro semanas, dos tardes por semana.
 

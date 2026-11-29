@@ -109,7 +109,7 @@ Antes de levantar la cámara:
 
 Con esas cinco respuestas sabes qué foto te da esa luz, qué ajuste tendrás que hacer en la cámara y qué tendrás que corregir al retocar.
 
-## Si la foto sale mal…
+## Si sale mal…
 
 | Lo que ves | La luz era… | Qué hacer |
 |---|---|---|

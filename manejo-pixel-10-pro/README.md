@@ -63,4 +63,4 @@ De las especificaciones de Google:
 
 ---
 
-Sección anterior: [🎛️ Manejo de la a6700](../manejo-a6700/README.md) · Siguiente: [🎨 Retoques](../retoques/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)
+Sección anterior: [🎨 Retoques](../retoques/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)

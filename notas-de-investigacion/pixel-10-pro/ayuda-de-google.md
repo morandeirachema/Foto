@@ -36,7 +36,7 @@ El índice del centro de ayuda (<https://support.google.com/pixelcamera/?hl=es>)
 - Un resumen de búsqueda de la tienda de Google daba 1/2,51" para el ultra gran angular y el tele; la página de ayuda, leída directamente, da 1/2,55". La guía usa esta.
 - `Ajustes` frente a `Ajustes de Foto`: la ayuda usa los dos nombres.
 - Las focales equivalentes (≈12, 25 y 111 mm) son un cálculo propio a partir de 123°, 82° y 22°, tomados como ángulo diagonal sobre un formato de 43,3 mm de diagonal.
-- Sin fuente: duración del astro, distancia mínima del macro, rangos de obturación e ISO, balance de blancos manual, teclas de volumen, temporizador, formato de archivo. Todo en [PENDIENTES § 9](../../PENDIENTES.md).
+- Sin fuente: duración del astro, distancia mínima del macro, rangos de obturación e ISO, balance de blancos manual, teclas de volumen, temporizador, formato de archivo. Todo en [PENDIENTES § 4](../../PENDIENTES.md#4--con-el-pixel-en-la-mano).
 
 ## Punto de partida
 

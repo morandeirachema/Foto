@@ -36,9 +36,9 @@ mercado visto desde dentro.
 
 ---
 
-# CALLE
+## Calle
 
-## La receta de partida: MR1 con tres cambios
+### La receta de partida: MR1 con tres cambios
 
 La memoria de safari ya trae casi todo lo que pide la calle: **M con ISO
 AUTO** (fijas tú la velocidad y la apertura, y el ISO se ajusta solo), AF-C con
@@ -65,7 +65,7 @@ siempre después de cargar una memoria: comprueba que el formato sigue en
 va a negro y la persona sale limpia sobre ella, el truco de
 [Fan Ho](../conceptos/11-los-maestros.md#fan-ho--la-luz-como-escenario).
 
-## Enfocar sin mirar: el enfoque por zonas
+### Enfocar sin mirar: el enfoque por zonas
 
 En la calle no hay tiempo para que el autofoco busque, ni para que lo
 compruebes. La solución clásica es **no enfocar**: dejar el enfoque puesto a
@@ -108,7 +108,7 @@ Con el 11 mm a f/8 **todo** sale nítido: solo tienes que estar cerca.
 > conserve la distancia ([su guía](16-viltrox-25mm.md)). Son cinco segundos:
 > pasos 1 y 2.
 
-## El momento: escenario, espera y gesto
+### El momento: escenario, espera y gesto
 
 Lo que separa una foto de calle de una foto de gente por la calle lo hacen
 los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-maestros.md#calle)):
@@ -132,7 +132,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 5. **La distancia de una conversación.** Con el 25 mm, a 2–4 m. Más lejos, la
    gente es pequeña y la foto no dice nada; con el 11 mm, a 1–2 m.
 
-## Fotografiar a gente: respeto y ley
+### Fotografiar a gente: respeto y ley
 
 - **En España** hacer una foto en la calle no está prohibido, pero
   **publicar** la imagen de una persona reconocible como protagonista sin su
@@ -150,7 +150,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
   sale mejor.
 - La ética del retoque con personas está en [retoques 14.4](../retoques/14-etica.md#144-personas).
 
-## Si la foto de calle sale…
+### Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -165,9 +165,9 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 
 ---
 
-# ARQUITECTURA
+## Arquitectura
 
-## La receta de partida
+### La receta de partida
 
 | Ajuste | Valor | Por qué |
 |---|---|---|
@@ -181,7 +181,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 | Balance de blancos | Fijo y acorde con la luz; **K 3900** en la hora azul | Ventanas cálidas contra cielo azul |
 | Formato | RAW | |
 
-## Las verticales: por qué se caen y cómo evitarlo
+### Las verticales: por qué se caen y cómo evitarlo
 
 Si **inclinas la cámara hacia arriba** para que quepa la torre, sus aristas,
 que en la realidad son paralelas, se juntan hacia arriba: el edificio "se cae
@@ -208,7 +208,7 @@ arriba. Cuatro soluciones, de mejor a peor:
 > los bordes del 11 mm son la proyección del gran angular, aunque la cámara
 > esté recta. Por eso, con el 11 mm, lo importante va **hacia el centro**.
 
-## La luz de los edificios
+### La luz de los edificios
 
 Un edificio solo tiene una luz buena al día, y depende de **hacia dónde
 mira** ([la luz, la dirección](../conceptos/01-la-luz.md#3--de-dónde-viene-la-dirección)):
@@ -231,7 +231,7 @@ Para saber por dónde sale y se pone el sol en una fachada concreta, una
 aplicación como [PhotoPills](https://www.photopills.com/) dibuja su recorrido
 sobre el mapa.
 
-## Interiores, simetría y escala
+### Interiores, simetría y escala
 
 - **Interiores:** 11 mm, f/5.6–8, ISO hasta 1600 a pulso (apóyate en una
   columna) o trípode si te dejan. Si las ventanas se queman, **horquillado
@@ -249,7 +249,7 @@ sobre el mapa.
   (si no, el patrón se tuerce), llena el encuadre con la repetición y busca
   la ventana que la **rompe**.
 
-## Si la foto de arquitectura sale…
+### Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -262,25 +262,6 @@ sobre el mapa.
 | Gente borrosa por medio | Exposición larga: espera a que no haya nadie, o alárgala para que desaparezcan |
 
 ---
-
-## Por qué funciona
-
-- **El enfoque por zonas es la hiperfocal**: a f/8 con 25 mm, el circulito
-  borroso de todo lo que está entre 1,7 y 12,7 m mide menos de 0,020 mm,
-  unos 5 píxeles ([óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
-- **1/500 congela a quien cruza** porque una persona a 3 m se desplaza unos
-  6 píxeles en ese tiempo; a 1/250, el doble ([por qué funciona §9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
-- **M con ISO AUTO** fija las dos cosas que deciden la foto de calle (la zona
-  nítida y el movimiento) y deja que la tercera, el ISO, pague la luz
-  ([§1](../conceptos/09-por-que-funciona.md#1--el-paso-la-única-moneda-del-sistema)).
-- **Las verticales se caen por la inclinación, no por la focal**: la
-  perspectiva depende de dónde está la cámara y hacia dónde apunta
-  ([óptica](../conceptos/05-optica.md)).
-- **La hora azul funciona** porque es el único momento en que el cielo y las
-  luces artificiales tienen un brillo parecido: el sensor puede guardar las
-  dos cosas en una sola foto.
-- **Fachadas blancas y sombras profundas engañan al medidor** igual que la
-  arena clara del safari: busca el gris medio ([el gris medio](../conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio)).
 
 ## En Luminar
 
@@ -318,6 +299,25 @@ para interiores muy anchos, su ultra gran angular
 **Aprobado cuando** pones la zona sin pensar, más del 80 % de las fotos de
 calle salen nítidas sin mirar la pantalla, y tus edificios salen con las
 verticales rectas, o torcidas a propósito.
+
+## Por qué funciona
+
+- **El enfoque por zonas es la hiperfocal**: a f/8 con 25 mm, el circulito
+  borroso de todo lo que está entre 1,7 y 12,7 m mide menos de 0,020 mm,
+  unos 5 píxeles ([óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
+- **1/500 congela a quien cruza** porque una persona a 3 m se desplaza unos
+  6 píxeles en ese tiempo; a 1/250, el doble ([por qué funciona §9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
+- **M con ISO AUTO** fija las dos cosas que deciden la foto de calle (la zona
+  nítida y el movimiento) y deja que la tercera, el ISO, pague la luz
+  ([§1](../conceptos/09-por-que-funciona.md#1--el-paso-la-única-moneda-del-sistema)).
+- **Las verticales se caen por la inclinación, no por la focal**: la
+  perspectiva depende de dónde está la cámara y hacia dónde apunta
+  ([óptica](../conceptos/05-optica.md)).
+- **La hora azul funciona** porque es el único momento en que el cielo y las
+  luces artificiales tienen un brillo parecido: el sensor puede guardar las
+  dos cosas en una sola foto.
+- **Fachadas blancas y sombras profundas engañan al medidor** igual que la
+  arena clara del safari: busca el gris medio ([el gris medio](../conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio)).
 
 ## Referencias
 

@@ -8,7 +8,7 @@
 
 ---
 
-El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruza: busca **tu tema** (qué quieres fotografiar) o **tu problema** (qué te ha salido mal) y salta al sitio. Para aprender en orden desde cero, la [ruta de aprendizaje](RUTA.md).
+El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruza: busca **tu tema** (qué quieres fotografiar), **tu problema** (qué te ha salido mal) o **tu pregunta**, y salta al sitio. Para aprender en orden desde cero, la [ruta de aprendizaje](RUTA.md).
 
 ## Por tema
 
@@ -33,10 +33,10 @@ El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruz
 |---|---|---|
 | **Movida** (el sujeto) | Velocidad corta para lo que se mueve | [§9 · El tiempo](conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) · [safari, por escena](manejo-a6700/06-safari-diurno.md#receta-por-escena-solo-tocas-la-rueda-delantera) |
 | **Movida** (todo, en trípode) | Viento, trípode o GorillaPod que cede, no usar el temporizador | [Mejoras de equipo, soportes](manejo-a6700/18-mejoras-de-equipo.md#antes-de-comprar-nada-saca-todo-de-lo-que-tienes) |
-| **Desenfocada** (nítido el fondo o una rama) | El AF enganchó otra cosa | [Safari, si sale…](manejo-a6700/06-safari-diurno.md#si-la-foto-sale) · [AF a fondo](manejo-a6700/17-af-y-exposicion-a-fondo.md) · [aves](manejo-a6700/08-aves.md#si-la-foto-sale) |
+| **Desenfocada** (nítido el fondo o una rama) | El AF enganchó otra cosa | [Safari, si sale…](manejo-a6700/06-safari-diurno.md#si-sale-mal) · [AF a fondo](manejo-a6700/17-af-y-exposicion-a-fondo.md) · [aves](manejo-a6700/08-aves.md#si-sale-mal) |
 | **Blanda en toda la foto** | Difracción (f/16), polvo o mala hiperfocal | [§4 · Difracción](conceptos/09-por-que-funciona.md#4--difracción-por-qué-f16-no-es-más-nítido) · [La hiperfocal](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito) |
 | **Oscura** (animal negro sobre fondo claro) | El medidor busca el gris medio | [El gris medio](conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) |
-| **Quemada** (cielo o animal bajo un foco) | Fondo oscuro o luz dura | [El histograma](conceptos/03-histograma.md) · [fauna de noche](manejo-a6700/07-fauna-de-noche.md#si-la-foto-sale) |
+| **Quemada** (cielo o animal bajo un foco) | Fondo oscuro o luz dura | [El histograma](conceptos/03-histograma.md) · [fauna de noche](manejo-a6700/07-fauna-de-noche.md#si-sale-mal) |
 | **Con ruido** | Poca luz, JPEG aclarado después | [§6 · Ruido e ISO](conceptos/09-por-que-funciona.md#6--ruido-iso-y-el-punto-en-que-deja-de-importar) · [Retoques, rescatar un JPEG](retoques/04-flujo-base.md#rescatar-un-jpeg-difícil) |
 | **Con un color raro** (naranja, azul) | Balance de blancos que no va con la luz | [Balance de blancos](conceptos/04-balance-de-blancos.md) |
 | **Estrellas con rayitas** | Exposición larga para la focal | [Regla NPF](conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) |
@@ -50,12 +50,30 @@ El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruz
 
 ## Por pregunta
 
+**Para empezar**
+- **¿Nunca he manejado una cámara en serio?** → [del móvil a la a6700](manejo-a6700/01-de-movil-a-la-a6700.md) · [glosario](conceptos/13-glosario.md) · y en orden, la [ruta de aprendizaje](RUTA.md)
+- **¿La cámara acaba de llegar?** → [los menús y el primer día](manejo-a6700/02-menus-y-primer-dia.md) → [los diales y los botones](manejo-a6700/03-diales-y-botones.md) → [configuración básica](manejo-a6700/04-configuracion-basica.md)
+- **¿Salgo mañana: qué imprimo?** → la [chuleta](pdf/chuleta.pdf) y la [verificación in situ](pdf/verificacion-in-situ.pdf)
+- **¿Esta foto, con la cámara o con el móvil?** → [qué foto es de cada cámara](manejo-pixel-10-pro/01-de-la-a6700-al-pixel.md)
+
+**Al disparar**
 - **¿Qué miro nada más disparar?** → [la revisión de 10 segundos](conceptos/03-histograma.md#acabas-de-disparar-qué-mirar-en-10-segundos)
-- **¿Qué significa esta palabra?** → [glosario de conceptos](conceptos/13-glosario.md) · [glosario de retoques](retoques/18-glosario.md)
+- **¿Está bien expuesta?** → [el histograma por escenario](conceptos/03-histograma.md)
+- **¿Dónde enfoco para que salga todo nítido?** → [la hiperfocal, explicada](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)
+- **¿Qué objetivo para retratos o interiores con poca luz?** → [el Viltrox 25 mm](manejo-a6700/16-viltrox-25mm.md)
 - **¿Qué es esta línea del menú?** → [el menú completo](manejo-a6700/20-menu-completo.md) · [todos los ajustes](manejo-a6700/19-ajustes-a6700.md)
+
+**Al editar**
+- **¿Ya tengo las fotos: y ahora?** → [el flujo base en Luminar](retoques/04-flujo-base.md) · [¿qué hay en tu foto?](retoques/04-flujo-base.md#qué-hay-en-tu-foto-la-ruta-según-el-contenido)
+- **¿Cómo aclaro los ojos, abro una sombra u oscurezco el cielo?** → [ajustes locales](retoques/05-ajustes-locales.md)
+- **¿Cómo comparto con la familia o imprimo?** → [compartir e imprimir](retoques/13-exportar.md#135-tus-fotos-compartir-con-la-familia-e-imprimir)
+
+**Para entender y mejorar**
+- **¿Qué significa esta palabra?** → [glosario de conceptos](conceptos/13-glosario.md) · [glosario de retoques](retoques/18-glosario.md)
+- **¿Por qué funcionan las recetas?** → [por qué funciona](conceptos/09-por-que-funciona.md) · [la mirada](conceptos/10-la-mirada.md)
 - **¿Dónde se explica cada concepto, del nivel básico al avanzado?** → [el mapa de conceptos de la ruta](RUTA.md#mapa-de-conceptos-dónde-se-explica-cada-uno)
-- **¿Qué compro?** → [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md)
 - **¿Cómo sé si estoy mejorando?** → [cómo mejorar](conceptos/12-como-mejorar.md) · [autoevaluación](AUTOEVALUACION.md)
+- **¿Qué compro?** → [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md)
 - **¿Qué ha cambiado y qué queda por comprobar?** → [NOVEDADES](NOVEDADES.md) · [PENDIENTES](PENDIENTES.md)
 
 ---

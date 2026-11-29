@@ -10,6 +10,16 @@
 
 Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo**. El detalle está en el historial de git; lo que queda por comprobar, en [PENDIENTES](PENDIENTES.md).
 
+## 29 de noviembre de 2026
+
+**Más fácil de usar** ([informe](informes/auditoria-de-facilidad.md))
+- El [README](README.md) es una portada corta: TL;DR, una fila por sección y las hojas para imprimir. La lista de capítulos está en el índice de cada sección.
+- El [índice](INDICE.md) recoge el antiguo «Por dónde empiezo»: por tema, por problema y por pregunta.
+- [PENDIENTES](PENDIENTES.md), por lo que necesitas en la mano: la cámara, Luminar y el Mac, el móvil, y tus datos y decisiones; lo hecho, al final.
+- El mismo orden de secciones en todas partes: conceptos → manejo de la a6700 → retoques → Pixel.
+- La misma plantilla en todos los capítulos: «Si sale mal…», ejercicio, «Por qué funciona» y referencias. Los PDF ya no saltan de página a mitad del atlas ni de calle y arquitectura.
+- `tools/comprobar.py` vigila la plantilla y el resumen de PENDIENTES.
+
 ## 28 de noviembre de 2026
 
 **Auditoría para consultar y revisar, tus próximos viajes y fotos al alcance** ([informe](informes/auditoria-de-consulta.md))

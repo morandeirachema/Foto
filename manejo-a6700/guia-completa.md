@@ -283,7 +283,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
 | Buscar al animal a 350 mm y no encontrarlo | Abre los dos ojos: uno al visor y otro a la escena; localiza a 70–100 mm y luego amplía |
 
-## Deberes antes del viaje (7 tardes)
+## Deberes (7 tardes)
 
 > Estas tardes, junto con todo lo demás que hay que practicar (las
 > monográficas, las noches de estrellas, el Pixel), están puestas en
@@ -1297,7 +1297,7 @@ Cielo de ciudad, bruma o nubes: no hay ninguna estrella que se vea en la lupa.
 - **La Luna**, si está en el cielo: su borde es muy fácil de enfocar con la lupa.
 - **Antes de que oscurezca:** con la última luz, enfoca con AF-ON algo **muy lejano** (el horizonte, una montaña), pasa a **MF**, pon la cinta y **no apagues la cámara**. Cuando salgan las estrellas, compruébalo con la lupa.
 
-## Si la foto sale mal
+## Si sale mal…
 
 | Lo que ves | Causa | Arreglo |
 |---|---|---|
@@ -1455,7 +1455,7 @@ aguanta bien, y ese es justo el riesgo — confiarte. Sobre bean bag o
 ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 **siempre con apoyo**.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -1707,7 +1707,7 @@ irrepetible, y expandidos nunca. Y antes de cruzar de 12800, recuerda el
 orden del capítulo: con el animal quieto y trípode, **baja antes la
 obturación** (1/60 → 1/40 → 1/30) — es luz gratis sin ruido.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -1974,7 +1974,7 @@ pie) multiplican las aves, y cambian tres cosas:
 - **En un *hide* de pago**, pregunta cómo trabajan: que las aves vengan solas
   y que no se moleste en la cría.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -1986,6 +1986,20 @@ pie) multiplican las aves, y cambian tres cosas:
 | Alas torcidas o deformadas | Obturador electrónico con aleteo rápido: usa el **mecánico** |
 | El ave diminuta en el encuadre | Más cerca (*hide*, coche, paciencia), o un ave más grande. Recortar no lo arregla |
 | Se fue antes de la foto | Te vio o te oyó: más lejos, más despacio, más quieto, o desde un *hide* |
+
+## Ejercicio (cuatro mañanas)
+
+1. **El comedero (una mañana).** En tu terraza, jardín o un parque: 20 fotos
+   de aves posadas. Aprobado si el ojo aguanta el 100 % en 15.
+2. **Un *hide* (una mañana).** Un observatorio público o uno de pago. Busca
+   **un gesto**, no veinte posados.
+3. **El vuelo (una mañana).** Gaviotas, palomas o cigüeñas con MR3: 100 fotos.
+   Cuenta las que tienen el ojo nítido.
+4. **La criba (una tarde).** De las tres mañanas, las tres mejores, y la causa
+   de cada descarte ([cómo mejorar](../conceptos/12-como-mejorar.md#el-método-el-bucle-de-una-semana)).
+
+**Aprobado cuando** sacas el ojo nítido en un ave posada sin pensar en los
+ajustes, y una de cada diez en vuelo.
 
 ## Por qué funciona
 
@@ -2001,20 +2015,6 @@ pie) multiplican las aves, y cambian tres cosas:
 - **El obturador electrónico tuerce lo que se mueve rápido** porque lee el
   sensor línea a línea: el ala ya no está donde estaba cuando se leyó la
   primera línea.
-
-## Ejercicio (cuatro mañanas)
-
-1. **El comedero (una mañana).** En tu terraza, jardín o un parque: 20 fotos
-   de aves posadas. Aprobado si el ojo aguanta el 100 % en 15.
-2. **Un *hide* (una mañana).** Un observatorio público o uno de pago. Busca
-   **un gesto**, no veinte posados.
-3. **El vuelo (una mañana).** Gaviotas, palomas o cigüeñas con MR3: 100 fotos.
-   Cuenta las que tienen el ojo nítido.
-4. **La criba (una tarde).** De las tres mañanas, las tres mejores, y la causa
-   de cada descarte ([cómo mejorar](../conceptos/12-como-mejorar.md#el-método-el-bucle-de-una-semana)).
-
-**Aprobado cuando** sacas el ojo nítido en un ave posada sin pensar en los
-ajustes, y una de cada diez en vuelo.
 
 ## Referencias
 
@@ -2492,7 +2492,7 @@ te dice cuál te queda más cerca.
 9. Antes de recoger: revisa la última foto **ampliada al máximo** por si el
    enfoque se movió.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -3245,9 +3245,9 @@ mercado visto desde dentro.
 
 ---
 
-# CALLE
+## Calle
 
-## La receta de partida: MR1 con tres cambios
+### La receta de partida: MR1 con tres cambios
 
 La memoria de safari ya trae casi todo lo que pide la calle: **M con ISO
 AUTO** (fijas tú la velocidad y la apertura, y el ISO se ajusta solo), AF-C con
@@ -3274,7 +3274,7 @@ siempre después de cargar una memoria: comprueba que el formato sigue en
 va a negro y la persona sale limpia sobre ella, el truco de
 [Fan Ho](../conceptos/11-los-maestros.md#fan-ho--la-luz-como-escenario).
 
-## Enfocar sin mirar: el enfoque por zonas
+### Enfocar sin mirar: el enfoque por zonas
 
 En la calle no hay tiempo para que el autofoco busque, ni para que lo
 compruebes. La solución clásica es **no enfocar**: dejar el enfoque puesto a
@@ -3317,7 +3317,7 @@ Con el 11 mm a f/8 **todo** sale nítido: solo tienes que estar cerca.
 > conserve la distancia ([su guía](16-viltrox-25mm.md)). Son cinco segundos:
 > pasos 1 y 2.
 
-## El momento: escenario, espera y gesto
+### El momento: escenario, espera y gesto
 
 Lo que separa una foto de calle de una foto de gente por la calle lo hacen
 los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-maestros.md#calle)):
@@ -3341,7 +3341,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 5. **La distancia de una conversación.** Con el 25 mm, a 2–4 m. Más lejos, la
    gente es pequeña y la foto no dice nada; con el 11 mm, a 1–2 m.
 
-## Fotografiar a gente: respeto y ley
+### Fotografiar a gente: respeto y ley
 
 - **En España** hacer una foto en la calle no está prohibido, pero
   **publicar** la imagen de una persona reconocible como protagonista sin su
@@ -3359,7 +3359,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
   sale mejor.
 - La ética del retoque con personas está en [retoques 14.4](../retoques/14-etica.md#144-personas).
 
-## Si la foto de calle sale…
+### Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -3374,9 +3374,9 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 
 ---
 
-# ARQUITECTURA
+## Arquitectura
 
-## La receta de partida
+### La receta de partida
 
 | Ajuste | Valor | Por qué |
 |---|---|---|
@@ -3390,7 +3390,7 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 | Balance de blancos | Fijo y acorde con la luz; **K 3900** en la hora azul | Ventanas cálidas contra cielo azul |
 | Formato | RAW | |
 
-## Las verticales: por qué se caen y cómo evitarlo
+### Las verticales: por qué se caen y cómo evitarlo
 
 Si **inclinas la cámara hacia arriba** para que quepa la torre, sus aristas,
 que en la realidad son paralelas, se juntan hacia arriba: el edificio "se cae
@@ -3417,7 +3417,7 @@ arriba. Cuatro soluciones, de mejor a peor:
 > los bordes del 11 mm son la proyección del gran angular, aunque la cámara
 > esté recta. Por eso, con el 11 mm, lo importante va **hacia el centro**.
 
-## La luz de los edificios
+### La luz de los edificios
 
 Un edificio solo tiene una luz buena al día, y depende de **hacia dónde
 mira** ([la luz, la dirección](../conceptos/01-la-luz.md#3--de-dónde-viene-la-dirección)):
@@ -3440,7 +3440,7 @@ Para saber por dónde sale y se pone el sol en una fachada concreta, una
 aplicación como [PhotoPills](https://www.photopills.com/) dibuja su recorrido
 sobre el mapa.
 
-## Interiores, simetría y escala
+### Interiores, simetría y escala
 
 - **Interiores:** 11 mm, f/5.6–8, ISO hasta 1600 a pulso (apóyate en una
   columna) o trípode si te dejan. Si las ventanas se queman, **horquillado
@@ -3458,7 +3458,7 @@ sobre el mapa.
   (si no, el patrón se tuerce), llena el encuadre con la repetición y busca
   la ventana que la **rompe**.
 
-## Si la foto de arquitectura sale…
+### Si sale mal…
 
 | Problema | Solución |
 |---|---|
@@ -3471,25 +3471,6 @@ sobre el mapa.
 | Gente borrosa por medio | Exposición larga: espera a que no haya nadie, o alárgala para que desaparezcan |
 
 ---
-
-## Por qué funciona
-
-- **El enfoque por zonas es la hiperfocal**: a f/8 con 25 mm, el circulito
-  borroso de todo lo que está entre 1,7 y 12,7 m mide menos de 0,020 mm,
-  unos 5 píxeles ([óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
-- **1/500 congela a quien cruza** porque una persona a 3 m se desplaza unos
-  6 píxeles en ese tiempo; a 1/250, el doble ([por qué funciona §9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
-- **M con ISO AUTO** fija las dos cosas que deciden la foto de calle (la zona
-  nítida y el movimiento) y deja que la tercera, el ISO, pague la luz
-  ([§1](../conceptos/09-por-que-funciona.md#1--el-paso-la-única-moneda-del-sistema)).
-- **Las verticales se caen por la inclinación, no por la focal**: la
-  perspectiva depende de dónde está la cámara y hacia dónde apunta
-  ([óptica](../conceptos/05-optica.md)).
-- **La hora azul funciona** porque es el único momento en que el cielo y las
-  luces artificiales tienen un brillo parecido: el sensor puede guardar las
-  dos cosas en una sola foto.
-- **Fachadas blancas y sombras profundas engañan al medidor** igual que la
-  arena clara del safari: busca el gris medio ([el gris medio](../conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio)).
 
 ## En Luminar
 
@@ -3527,6 +3508,25 @@ para interiores muy anchos, su ultra gran angular
 **Aprobado cuando** pones la zona sin pensar, más del 80 % de las fotos de
 calle salen nítidas sin mirar la pantalla, y tus edificios salen con las
 verticales rectas, o torcidas a propósito.
+
+## Por qué funciona
+
+- **El enfoque por zonas es la hiperfocal**: a f/8 con 25 mm, el circulito
+  borroso de todo lo que está entre 1,7 y 12,7 m mide menos de 0,020 mm,
+  unos 5 píxeles ([óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
+- **1/500 congela a quien cruza** porque una persona a 3 m se desplaza unos
+  6 píxeles en ese tiempo; a 1/250, el doble ([por qué funciona §9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
+- **M con ISO AUTO** fija las dos cosas que deciden la foto de calle (la zona
+  nítida y el movimiento) y deja que la tercera, el ISO, pague la luz
+  ([§1](../conceptos/09-por-que-funciona.md#1--el-paso-la-única-moneda-del-sistema)).
+- **Las verticales se caen por la inclinación, no por la focal**: la
+  perspectiva depende de dónde está la cámara y hacia dónde apunta
+  ([óptica](../conceptos/05-optica.md)).
+- **La hora azul funciona** porque es el único momento en que el cielo y las
+  luces artificiales tienen un brillo parecido: el sensor puede guardar las
+  dos cosas en una sola foto.
+- **Fachadas blancas y sombras profundas engañan al medidor** igual que la
+  arena clara del safari: busca el gris medio ([el gris medio](../conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio)).
 
 ## Referencias
 
@@ -4207,7 +4207,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 2. **Prueba de aceptación** (una tarde): enfoca con AF-C y `Humano` a una persona que camina hacia ti, con 20 fotos a f/1.7. Cuenta cuántas tienen el ojo nítido al 100 %. Repite a f/2.8.
 3. **Filtro de 52 mm** si quieres proteger el cristal: es una rosca distinta a las de los Sony.
 
-## Si sale mal
+## Si sale mal…
 
 | Lo que ves | Causa | Arreglo |
 |---|---|---|
@@ -4264,9 +4264,7 @@ aves.
 [estrellas con la tierra dentro](09-estrellas-con-tierra.md) y el paisaje de
 los maestros, a [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md).
 
-## Safari avanzado
-
-### El AF a medida (los tres mandos que importan)
+## El AF a medida (los tres mandos que importan)
 
 El AF de la a6700 se gobierna con **tres mandos**, y el salto de nivel es
 saber cuál tocar en cada escena (los tres viven en la pestaña **Enfoque**
@@ -4299,7 +4297,7 @@ Valores de partida que funcionan (ajústalos a lo que veas, no son dogma):
 El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
 **Mi Menú** y muévelos sobre la marcha según lo que el visor te enseñe.
 
-### El flujo de exposición fino
+## El flujo de exposición fino
 
 - **Compensación también en M + ISO Auto**: en esta cámara la compensación
   (±5 EV en foto; en vídeo, ±2) funciona en todos los modos, incluido M con ISO Auto — tu modo
@@ -4316,7 +4314,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
   el JPEG, el histograma y la revisión — engaña justo a lo que usas para
   exponer. Fuera.
 
-### Botonera de francotirador
+## Botonera de francotirador
 
 - **AF-ON al pulgar**: enfoque separado del disparador
   ([capítulo 4](04-configuracion-basica.md)) — para esperar el
@@ -4342,7 +4340,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
 - **Valoración con estrellas** en la revisión de cada noche: marca ★ los
   aciertos y el cribado en casa empieza hecho.
 
-### El 70-350 al límite
+## El 70-350 al límite
 
 - **Punto dulce**: es un objetivo de la serie G y a 350 mm es usable a plena
   apertura (f/6.3), aunque ahí está su punto más blando: si el animal lo

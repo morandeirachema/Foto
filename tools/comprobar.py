@@ -9,6 +9,8 @@
 - Nivel: cada capítulo abre con su línea de nivel (> 🟢/🔵/🔴/✅/📋), salvo las chuletas.
 - Números: el texto de un enlace a un capítulo ("capítulo 9", "Manejo 9", "9 ·") coincide con el número del archivo.
 - Recuentos: las insignias y tablas de capítulos de los README coinciden con los archivos.
+- Plantilla: un solo título # por capítulo; los arreglos se llaman «Si sale mal…»; el ejercicio va antes de
+  «Por qué funciona» y «Referencias» cierra el capítulo; el resumen de PENDIENTES cuenta bien las abiertas.
 - Sin marcas 🆕 (lo nuevo va fechado en NOVEDADES.md).
 - Índices: cada informe y cada nota de investigación está enlazado desde algún sitio.
 - Resumen: PENDIENTES abiertas por sección y preguntas de la autoevaluación por etapa.
@@ -24,7 +26,7 @@ import sys
 import unicodedata
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-SECCIONES = ("conceptos", "manejo-a6700", "manejo-pixel-10-pro", "retoques")
+SECCIONES = ("conceptos", "manejo-a6700", "retoques", "manejo-pixel-10-pro")  # el orden de lectura
 problemas = []
 
 
@@ -148,12 +150,37 @@ for f in md:
     if f.startswith(("informes/", "notas-de-investigacion/")) and f not in enlazados:
         problemas.append(f"{f}: ningún archivo enlaza a este informe o nota (añádelo a su README)")
 
+# --- plantilla de los capítulos (29 de noviembre de 2026) ---
+for d in SECCIONES:
+    for f in sorted(glob.glob(f"{d}/[0-9][0-9]-*.md")):
+        h1, h2, codigo = 0, [], False
+        for linea in open(f, encoding="utf-8"):
+            if linea.lstrip().startswith("```"):
+                codigo = not codigo
+            elif not codigo and linea.startswith("# "):
+                h1 += 1
+            elif not codigo and linea.startswith("## "):
+                h2.append(linea[3:].strip())
+            if not codigo and re.match(r"^#{2,4} Si la foto", linea):
+                problemas.append(f"{f}: «{linea.strip()}»: el apartado de arreglos se llama «Si sale mal…»")
+        if h1 > 1:
+            problemas.append(f"{f}: {h1} títulos de nivel 1 (en el PDF cada uno salta de página): las partes van con ##")
+        ej = next((i for i, h in enumerate(h2) if h.startswith("Ejercicio")), None)
+        pq = next((i for i, h in enumerate(h2) if h == "Por qué funciona"), None)
+        if ej is not None and pq is not None and pq < ej:
+            problemas.append(f"{f}: «Por qué funciona» va después del ejercicio")
+        if any(h.startswith("Referencias") for h in h2) and not h2[-1].startswith("Referencias"):
+            problemas.append(f"{f}: «Referencias» tiene que ser el último apartado")
+
 pend, seccion = {}, None
 for linea in open("PENDIENTES.md", encoding="utf-8"):
     if linea.startswith("## "):
         seccion = linea[3:].split(" · ")[0].strip()
     elif linea.startswith("- [ ]") and seccion:
         pend[seccion] = pend.get(seccion, 0) + 1
+for m in re.finditer(r"^\| \[(\d+) · [^\]]*\]\(#[^)]*\) \| (\d+) \|", open("PENDIENTES.md", encoding="utf-8").read(), re.M):
+    if int(m.group(2)) != pend.get(m.group(1), 0):
+        problemas.append(f"PENDIENTES.md: el resumen dice {m.group(2)} abiertas en § {m.group(1)} y hay {pend.get(m.group(1), 0)}")
 preg, etapa = {}, None
 for linea in open("AUTOEVALUACION.md", encoding="utf-8"):
     if linea.startswith("## Etapa"):

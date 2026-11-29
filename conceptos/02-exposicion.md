@@ -79,7 +79,7 @@ En todos los modos salvo M puro, la cámara decide la exposición **midiendo la 
 2. **¿Cuánta zona nítida quieres?** → Decide la **apertura**.
 3. **¿Falta luz?** → Sube el **ISO** lo justo.
 
-## Si la foto sale mal…
+## Si sale mal…
 
 | Lo que ves | Causa probable | Qué tocar |
 |---|---|---|

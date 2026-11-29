@@ -128,7 +128,7 @@ aguanta bien, y ese es justo el riesgo — confiarte. Sobre bean bag o
 ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 **siempre con apoyo**.
 
-## Si la foto sale…
+## Si sale mal…
 
 | Problema | Solución |
 |---|---|
