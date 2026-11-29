@@ -8,14 +8,18 @@
 
 > 🔵 **Básico** → 🔴 avanzado al final · Da por sabido: nada: empieza desde cero · Te desbloquea: cielo con paisaje dentro, en tres noches de práctica.
 
+<!-- indice -->
+**En este capítulo:** [Lo que necesitas](#lo-que-necesitas) · [Noche 1 — tu primera foto de estrellas](#noche-1--tu-primera-foto-de-estrellas-la-base-completa) · [Noche 2 — añade la tierra: la postal](#noche-2--añade-la-tierra-la-postal) · [Noche 3 — el cielo girando: los círculos](#noche-3--el-cielo-girando-los-círculos) · [De viaje: las dos en la misma noche](#de-viaje-las-dos-en-la-misma-noche) · [Nivel avanzado — cuando las tres noches ya salgan solas](#nivel-avanzado--cuando-las-tres-noches-ya-salgan-solas) · [Si sale mal…](#si-sale-mal) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 Esta guía te lleva **desde nunca haber fotografiado una estrella** hasta las
-dos fotos nocturnas grandes del viaje: la **postal** (la Vía Láctea o las
+dos fotos nocturnas grandes de un cielo oscuro: la **postal** (la Vía Láctea o las
 Nubes con un árbol, un molino o una roca en silueta) y los **círculos** (el
 cielo girando sobre ese objeto). Sin teoría: tres noches de práctica, cada
 una construida sobre la anterior. Las dos primeras puedes hacerlas en
 cualquier sitio oscuro cerca de casa; la tercera pide un rato largo.
 
-Una sola idea de contexto y ya está: las estrellas "se mueven" porque la
+Una sola idea de contexto y ya está: las estrellas «se mueven» porque la
 Tierra gira. Si la foto dura pocos segundos, salen como **puntos** (noches
 1 y 2); si encadenas fotos durante una hora o más, dibujan **arcos**
 (noche 3). Todo lo demás son recetas.
@@ -45,7 +49,7 @@ modo **MR2**, que ya lo guarda.
 
 ## Noche 1 — tu primera foto de estrellas (la base, completa)
 
-El objetivo de esta noche: UNA foto con las estrellas como puntos nítidos.
+El objetivo de esta noche: **una** foto con las estrellas como puntos nítidos.
 Nada más.
 
 **La receta de partida** — ponla tal cual:
@@ -54,7 +58,7 @@ Nada más.
 |---|---|---|
 | Modo | M (o el dial en **MR2**) | Dial superior |
 | Apertura | f/1.8 | La rueda de la cámara, como en cualquier objetivo |
-| Obturación | 20 segundos ("20"") | Gira una rueda y mira en pantalla que cambian los segundos |
+| Obturación | 20 segundos («20"») | Gira una rueda y mira en pantalla que cambian los segundos |
 | ISO | 1600 | Flecha derecha de la rueda de control (o menú Fn) |
 | Balance de blancos | K = 3900 | Menú → Balance de blancos → K |
 | Enfoque | Manual | Interruptor **AF/MF del objetivo en MF**, y el anillo en el paso 3 |
@@ -66,7 +70,7 @@ Nada más.
 2. **Apunta al cielo** y encuadra con **`Verificac. luminosa`**: pulsas su botón
    y la pantalla amplifica la escena — ves las estrellas y el horizonte de
    verdad, no una pantalla negra. (¿No lo configuraste? El truco clásico:
-   una **"foto sucia"** de 5 s a ISO 25600 — sale horrible, pero te enseña
+   una **«foto sucia»** de 5 s a ISO 25600 — sale horrible, pero te enseña
    el encuadre. Ajusta, repite, y devuelve el ISO a 1600.)
 3. **Enfoca a una estrella** (la parte delicada; 2 minutos):
    1. Activa la **lupa de enfoque** (`Amplific. enfoque`).
@@ -74,10 +78,10 @@ Nada más.
    3. Amplía hasta el aumento máximo.
    4. Gira el anillo de enfoque **despacio** hasta que la estrella sea el
       punto **más pequeño y fino posible**. Si se hincha, te pasaste:
-      vuelve. El **peaking** ayuda: la estrella "chispea" al clavar el foco.
+      vuelve. El **peaking** ayuda: la estrella «chispea» al clavar el foco.
    5. **Fija el anillo con la cinta.** No se toca más en toda la noche. (Es
       un anillo electrónico: la cinta evita el roce, pero el foco no queda
-      "bloqueado" — tras cambiar la batería, vuelve a mirarlo con la lupa.)
+      «bloqueado» — tras cambiar la batería, vuelve a mirarlo con la lupa.)
 4. **Dispara** (el temporizador de 2 s ya evita el meneo del dedo).
 5. **Mira el histograma**, no la foto — el de la **revisión** (▶ y **DISP**):
    el histograma en vivo no acumula los 20 s de exposición y aquí no vale
@@ -146,14 +150,14 @@ atrás o asume el tamaño.
 ### 4 · Expón igual — y deja la silueta negra
 
 Receta de la noche 1 tal cual. En noche sin luna **no hay luz para la
-tierra: el objeto sale negro y ESA es la estética** — no subas el ISO "para
-sacar el árbol", solo lavarías el cielo. Las 10 tomas para apilar, también
+tierra: el objeto sale negro, y esa es la estética** — no subas el ISO «para
+sacar el árbol», solo lavarías el cielo. Las 10 tomas para apilar, también
 igual (en Starry Landscape Stacker, pinta la máscara del cielo: apila las
 estrellas y deja quieto el suelo, sin emborronar tu objeto).
 
 ¿Y con algo de luna? Regalo: la luna ilumina la tierra gratis. Baja a ISO
-800–1600 y tendrás objeto CON volumen y estrellas — en el viaje, eso pasa
-solo los días 11–14.
+800–1600 y tendrás objeto **con** volumen y estrellas. Mira la fase de la luna
+de tus noches en PhotoPills o en Stellarium antes de salir.
 
 | Si la postal sale… | Toca… |
 |---|---|
@@ -161,7 +165,7 @@ solo los días 11–14.
 | Estrellas borrosas, objeto bien | Reenfocaste al objeto: enfoque a estrella otra vez |
 | Silueta con halo naranja | Farola detrás: muévete hasta cielo limpio |
 | Suelo emborronado al apilar | Repasa la máscara del cielo en Starry Landscape Stacker: el suelo tiene que quedar fuera |
-| El objeto "no se lee" | Mal elegido: perfil simple y suelto, decidido de día |
+| El objeto «no se lee» | Mal elegido: perfil simple y suelto, decidido de día |
 
 **Nivel extra, para cuando lo anterior aburra**: tierra con textura sin
 luna — o doble toma sin mover el trípode (una para el cielo con la receta
@@ -185,7 +189,7 @@ Todo gira alrededor de un punto fijo del cielo (el polo celeste), que está
 | Dónde | Hacia dónde miras | Altura del polo | Lo que lo marca |
 |---|---|---|---|
 | **España** (hemisferio norte) | Al **norte** | Unos 36–43° | La **Estrella Polar**, a menos de 1° del polo: fácil |
-| **Botswana, el Pantanal** (hemisferio sur) | Al **sur** | Unos 16–20°: **bajo**, cabe justo encima de tu objeto | Ninguna estrella brillante (no hay "Polar del sur"); las Nubes de Magallanes ayudan |
+| **Botswana, el Pantanal** (hemisferio sur) | Al **sur** | Unos 16–20°: **bajo**, cabe justo encima de tu objeto | Ninguna estrella brillante (no hay «Polar del sur»); las Nubes de Magallanes ayudan |
 | **Sri Lanka** (cerca del ecuador) | Al norte o al sur | Unos 6–10°, casi en el horizonte | Mirando al este o al oeste, los círculos se vuelven **rayas casi rectas** |
 
 Cuatro maneras de clavarlo, de la más fácil a la más fiable: te basta con una,
@@ -195,7 +199,7 @@ ojos y la cámara:
 
 1. **Con el móvil, realidad aumentada** (lo más fácil): abre PhotoPills →
    Noche → RA, apunta al cielo y aparece dibujado el polo celeste; en
-   Stellarium busca la **Polar** (norte) o **"Sigma Octantis"** (σ Oct, sur:
+   Stellarium busca la **Polar** (norte) o **«Sigma Octantis»** (σ Oct, sur:
    a ~1° del polo y tan débil que no la verás, pero la app te enseña dónde
    está) y colócala en el centro de la pantalla. Calibra la brújula haciendo
    ochos con el móvil, **lejos de la chapa del coche y del trípode**, y luego
@@ -214,7 +218,7 @@ ojos y la cámara:
    ancho: en el hemisferio sur y cerca del ecuador, **el polo cae dentro sí o
    sí**. Aún no has apretado ningún botón y ya lo tienes.
 3. **Con las estrellas**: en el **norte**, sigue las dos estrellas del borde
-   del "cazo" de la Osa Mayor: apuntan a la Polar, a unas cinco veces su
+   del «cazo» de la Osa Mayor: apuntan a la Polar, a unas cinco veces su
    separación. En el **sur**, las dos **Nubes de Magallanes** (dos manchas
    lechosas, imposibles de confundir sin luna) forman con el polo un
    **triángulo casi equilátero**, y el polo es el vértice **vacío y oscuro**.
@@ -276,15 +280,15 @@ Y la dirección decide el dibujo:
 | Si los círculos salen… | Causa | Toca… |
 |---|---|---|
 | Arcos a rayitas con huecos | NR larga exposición ON o intervalo largo | NR OFF · intervalo 31 s · `Gap filling` |
-| La serie muere a mitad | Batería o tarjeta | Batería llena SIEMPRE; tarjeta con hueco de sobra |
+| La serie muere a mitad | Batería o tarjeta | Batería llena **siempre**; tarjeta con hueco de sobra |
 | Objeto quemado de naranja | Una farola, hora y media pintándolo | El vistazo de la toma 5; o asume y pasa a B/N |
-| Remolino descentrado | El polo no estaba donde creías | Los 4 minutos de la **prueba de giro** (o la RA de PhotoPills) ANTES de encuadrar |
-| Sin cobertura, la RA "no va" o apunta raro | No es la red (la RA no la usa): brújula descalibrada o GPS sin fijar | Ochos con el móvil lejos del coche; móvil a cielo abierto 1–2 min. Y sin móvil: dos puños + prueba de giro |
+| Remolino descentrado | El polo no estaba donde creías | Los 4 minutos de la **prueba de giro** (o la RA de PhotoPills) **antes** de encuadrar |
+| Sin cobertura, la RA «no va» o apunta raro | No es la red (la RA no la usa): brújula descalibrada o GPS sin fijar | Ochos con el móvil lejos del coche; móvil a cielo abierto 1–2 min. Y sin móvil: dos puños + prueba de giro |
 | El polo se queda fuera por arriba | Cámara demasiado inclinada al suelo, o mucho tele | Horizonte en el tercio bajo con la cámara nivelada; a 11 mm entra seguro |
 | Arcos pobres | Serie corta | Más tomas, no más ISO |
 | Una raya recta cruza | Satélite (se clona) o un bólido (¡se enmarca!) | — |
 
-## En el viaje: las dos en la misma noche
+## De viaje: las dos en la misma noche
 
 En una noche buena caben ambas sin conflicto: **la postal primero**, en la
 primera hora oscura, y luego recolocas el trípode hacia el polo, lanzas la
@@ -338,7 +342,7 @@ sitio y tu fecha).
 | El objeto tapa las Nubes o el núcleo | Lo elegiste de noche: vuelve de día, decide el sitio con PhotoPills (RA) y marca el punto en el suelo |
 | Los círculos salen a rayitas con huecos | `RR exposic. larga` en Activar, o intervalo mayor que exposición + 1 s: 30 s y 31 s |
 | Los círculos no giran alrededor de nada (arcos sueltos) | El polo quedó fuera del encuadre: ~19° sobre el horizonte sur; el triángulo de las Nubes te lo señala |
-| La serie se cortó a los 40 minutos | Batería: la original (no la compatible) para la noche, y cargada del todo; en frío, un power bank por USB-C |
+| La serie se cortó a los 40 minutos | Batería: la original (no la compatible) para la noche, y cargada del todo; en frío, un *power bank* por USB-C |
 | Las estrellas de las últimas tomas salen gordas | Rocío en la lente al bajar la temperatura: mira el frontal cada 20 tomas y sécalo a toques; con humedad, tapa entre series |
 | El light painting quema la roca | Demasiada potencia o demasiado cerca: frontal al mínimo, desde más lejos, y un barrido de 1 s en vez de 2 |
 | La panorámica de la banda no cose | Cambió algo entre tomas (ISO, enfoque, el zoom) o solapaste menos de un tercio: todo fijo, gira solo el cabezal, solapa un tercio |
@@ -353,7 +357,7 @@ sitio y tu fecha).
 - **20 s y no más.** La Tierra gira: con el 11 mm, la regla NPF da unos 16 s
   antes de que las estrellas se alarguen al 100 %, y la del 500, 30 s a tamaño
   pantalla. 20 s es el término medio, y 15 s si ves rayitas ([§9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
-- **El histograma separado de la izquierda.** De noche no hay "derecha" a la
+- **El histograma separado de la izquierda.** De noche no hay «derecha» a la
   que exponer, pero tampoco puedes quedarte corto: las exposiciones largas de
   tu último viaje tienen un brillo mediano de 28 sobre 255, y en JPEG lo que falta no
   se recupera ([§2](../conceptos/09-por-que-funciona.md#2--exponer-a-la-derecha-y-por-qué-el-histograma-manda)).
@@ -365,8 +369,8 @@ sitio y tu fecha).
 - Lonely Speck (nightscapes: cielo + tierra, en inglés): <https://www.lonelyspeck.com/>
 - Guía de Vía Láctea con paisaje en español (Capture the Atlas): <https://capturetheatlas.com/es/como-fotografiar-la-via-lactea/>
 - StarStaX: <https://starstax.net/> · Starry Landscape Stacker (macOS): <https://sites.google.com/site/starrylandscapestacker/home> · Siril (gratis): <https://siril.org/> · Sequator (solo Windows): <https://sites.google.com/view/sequator/>
-- PhotoPills (AR y planificador): <https://www.photopills.com/> · "3 tips to use PhotoPills offline" (la RA y los cálculos funcionan sin red): <https://www.photopills.com/videos/3-tips-to-use-photopills-offline-photopills-tip-7> · Stellarium: <https://stellarium.org/>
-- Sony, Help Guide ILCE-6700 — disparo Bulb y "BULB Timer Settings" (2–900 s; no disponible con obturador electrónico): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0302C_bulb.html> · <https://helpguide.sony.net/ilc/2320/v1/en/contents/211h_bulb_timer.html>
+- PhotoPills (AR y planificador): <https://www.photopills.com/> · «3 tips to use PhotoPills offline» (la RA y los cálculos funcionan sin red): <https://www.photopills.com/videos/3-tips-to-use-photopills-offline-photopills-tip-7> · Stellarium: <https://stellarium.org/>
+- Sony, Guía de ayuda de la ILCE-6700 (en inglés) — disparo `BULB` y `Aj. temporiz. BULB` (*BULB Timer Settings*; 2–900 s, no disponible con obturador electrónico): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0302C_bulb.html> · <https://helpguide.sony.net/ilc/2320/v1/en/contents/211h_bulb_timer.html>
 - Declinación magnética de cualquier sitio: <https://www.magnetic-declination.com/>
 
 <!-- nav -->

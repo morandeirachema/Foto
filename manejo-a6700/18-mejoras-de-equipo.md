@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** · Da por sabido: [equipo y accesorios](15-equipo-accesorios.md) · Te desbloquea: saber qué comprar después, y qué no, campo por campo y con lo que ya tienes en casa.
 
+<!-- indice -->
+**En este capítulo:** [Lo que tienes](#lo-que-tienes) · [Antes de comprar nada: saca todo de lo que tienes](#antes-de-comprar-nada-saca-todo-de-lo-que-tienes) · [Lo que te falta, campo por campo](#lo-que-te-falta-campo-por-campo) · [Cuando devuelvas el 70-350](#cuando-devuelvas-el-70-350) · [La gran mejora de astro: una montura de seguimiento](#la-gran-mejora-de-astro-una-montura-de-seguimiento) · [Lo que no hace falta comprar](#lo-que-no-hace-falta-comprar) · [El orden de compra](#el-orden-de-compra) · [Si algo falla](#si-algo-falla) · [Ejercicio](#ejercicio-una-tarde) · [Referencias](#referencias)
+<!-- /indice -->
+
 El [capítulo 15](15-equipo-accesorios.md) es el kit del primer viaje, ya
 comprado. Este es **el siguiente paso**: lo que tienes ahora (la a6700, el
 11 mm, el Viltrox, un GorillaPod de 5 kg, un trípode de aluminio y, durante
@@ -31,7 +35,7 @@ el cielo de noche se convierte en lo tuyo.
 | **Sony E 70-350 G OSS** (105–525 mm eq), **prestado** | Fauna, aves, detalles, compresión | **Se devuelve en unos meses** |
 | **GorillaPod 5K** (patas flexibles, rótula con placa tipo Arca, 5 kg de carga, unos 740 g el kit) | Apoyo donde no cabe un trípode: barandillas, ramas, farolas, el suelo | Las patas ceden un poco con el tiempo y con peso descentrado |
 | **Trípode de aluminio** (modelo por confirmar) | Astro, time-lapse, estelas, hora azul, interiores | Depende de su rótula y de su carga ([la prueba](#el-trípode-de-aluminio)) |
-| Del kit del viaje ([capítulo 15](15-equipo-accesorios.md)) | Bean bag, tres baterías y cargador doble, *power bank*, dos tarjetas V60, lector UHS-II, pera y kit de limpieza, frontal con luz roja | — |
+| Del kit del primer viaje ([capítulo 15](15-equipo-accesorios.md)) | Bean bag, tres baterías y cargador doble, *power bank*, dos tarjetas V60, lector UHS-II, pera y kit de limpieza, frontal con luz roja | — |
 
 **Lo que pesa cada combinación** (cuerpo de unos 493 g con batería y
 tarjeta): con el 11 mm, unos **0,7 kg**; con el Viltrox, unos **0,7 kg**; con
@@ -62,7 +66,7 @@ sitio. Por campo:
 1. **Aprieta las patas** alrededor del apoyo, no solo encima.
 2. **El peso encima del apoyo**: con el 70-350, la cámara hace palanca hacia
    delante. Gira la rótula para que el objetivo quede sobre las patas, o apoya
-   el objetivo en algo (el bean bag, una piedra).
+   el objetivo en algo (el *bean bag*, una piedra).
 3. **Temporizador de 2 s** (`Autodisp.(senc)`) y **SteadyShot desactivado**.
 4. **Espera 10–20 segundos** después de colocarlo: las patas se asientan un
    poco. Haz la primera foto después.
@@ -122,10 +126,10 @@ haces muchos autorretratos o fotos de grupo.
 | 🐦 **Aves en España** | La distancia: un pájaro pequeño a más de 15–20 m no da foto a 350 mm ([la cuenta](08-aves.md#cuánto-alcance-necesitas-la-cuenta)) | Antes que un objetivo más largo, **un *hide***: te pone a 4–10 m. Los públicos son gratis; los de pago, unos 200 € al día de media | 0–200 € el día |
 | 🚶 **Calle** | Nada de equipo: el Viltrox es la herramienta | Si acaso, una correa de muñeca, para llevar la cámara en la mano todo el rato | 15–25 € |
 | 🏛️ **Arquitectura** | En trípode, girar la cámara a vertical la saca del eje y la desequilibra | Una **escuadra en L** con placa tipo Arca para la a6700 (por ejemplo, SmallRig 5061 o Neewer CA048) | 50–60 € |
-| ⏱️ **Time-lapse** | De noche, **el rocío** empaña el objetivo a mitad de serie; de día, no puedes alargar la exposición para que las nubes y el agua corran | Una **banda calefactora USB**, conectada al *power bank*; un **ND1000** | 20–30 € · 25–40 € |
+| ⏱️ **Time-lapse** | De noche, **el rocío** empaña el objetivo a mitad de serie; de día, no puedes alargar la exposición para que las nubes y el agua corran | Una **banda calefactora USB**, conectada al **power bank**; un **ND1000** | 20–30 € · 25–40 € |
 | 🌌 **Astro** | El rocío; y, a la larga, el **giro de la Tierra** (máximo 15–20 s con el 11 mm) | La banda calefactora; después, una **montura de seguimiento** ([abajo](#la-gran-mejora-de-astro-una-montura-de-seguimiento)) | 20–30 € · 300–800 € |
 | 🏞️ **Paisaje y estelas de día** | A pleno sol no llegas a exposiciones largas | El mismo **ND1000** | — |
-| 🧹 **Mantenimiento** | Una mancha de polvo fija en seis días del viaje | Nada que comprar: ya tienes la pera. Falta el **hábito** de comprobar el sensor antes de salir ([polvo](15-equipo-accesorios.md#polvo-en-el-sensor-comprobarlo-y-limpiarlo)) | 0 € |
+| 🧹 **Mantenimiento** | Una mancha de polvo fija en seis días del viaje a Namibia | Nada que comprar: ya tienes la pera. Falta el **hábito** de comprobar el sensor antes de salir ([polvo](15-equipo-accesorios.md#polvo-en-el-sensor-comprobarlo-y-limpiarlo)) | 0 € |
 
 **Los filtros, ahora que el tele se va:** el 11 mm es de **55 mm** y el
 Viltrox de **52 mm**. Compra el ND en **55 mm** y un aro **52→55** (unos 8 €)
@@ -148,7 +152,7 @@ Es la mejor manera de saber si necesitas un tele propio:
 - **Deporte** (un partido de niños): velocidades y AF-C en serio.
 - **La luna llena o creciente** a 350 mm: ocupa algo más de una octava parte
   del ancho del encuadre (unos 0,5° de un campo de unos 3,8°).
-- **Compresión en la ciudad**: fachadas y calles "aplastadas" desde lejos, y
+- **Compresión en la ciudad**: fachadas y calles «aplastadas» desde lejos, y
   detalles de cornisas ([calle y arquitectura](13-calle-y-arquitectura.md#qué-objetivo-para-qué)).
 - **Cuenta cuántas fotos haces con cada objetivo** cada salida (el objetivo
   viene en los datos EXIF de cada foto). Es el dato que decide la compra.
@@ -217,7 +221,7 @@ la cámara a la misma velocidad que el cielo: permite **1–4 minutos** a ISO
 
 ## Lo que no hace falta comprar
 
-- **Un filtro UV o "protector"** para cada objetivo: el parasol y la tapa
+- **Un filtro UV o «protector»** para cada objetivo: el parasol y la tapa
   protegen igual, y un filtro barato resta nitidez y añade reflejos de noche.
 - **Un filtro contra la contaminación lumínica**: los baratos tiñen la foto y
   no sustituyen a un cielo oscuro.

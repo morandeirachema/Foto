@@ -39,7 +39,7 @@
 - **Cada capítulo abre con su nivel:** 🟢 **Iniciación** (nunca has manejado una cámara en serio) · 🔵 **Básico** (las recetas) · 🔴 **Avanzado** (el porqué, y la foto que no es correcta sino buena). Debajo indica qué da por sabido y qué te desbloquea.
 - **Cada capítulo (salvo el glosario) termina con un ejercicio** de una tarde o menos, con criterio de aprobado.
 - **Los ejemplos salen de viajes reales** (safari, paisaje y cielos nocturnos), pero los conceptos valen en cualquier sitio.
-- **"Capítulo N"** en un capítulo de conceptos se refiere a [Manejo de la a6700](../manejo-a6700/00-introduccion.md), salvo que el enlace diga otra cosa.
+- **«Capítulo N»** en un capítulo de conceptos se refiere a [Manejo de la a6700](../manejo-a6700/00-introduccion.md), salvo que el enlace diga otra cosa.
 - **El orden de todo el repo**, combinando conceptos con la cámara y el retoque, está en la [ruta de aprendizaje](../RUTA.md), con una [autoevaluación](../AUTOEVALUACION.md) por etapa.
 
 <!-- nav -->

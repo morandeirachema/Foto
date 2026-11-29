@@ -6,28 +6,32 @@
 
 # 3. Los diales y los botones — manejar la a6700 sin mirarla
 
-> 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (qué es MENU y cómo se vuelve atrás) · Te desbloquea: cambiar cualquier ajuste del viaje **sin apartar el ojo del visor**, y de noche, sin encender la frontal.
+> 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (qué es MENU y cómo se vuelve atrás) · Te desbloquea: cambiar cualquier ajuste **sin apartar el ojo del visor**, y de noche, sin encender la frontal.
+
+<!-- indice -->
+**En este capítulo:** [Tu botonera, en una tabla](#tu-botonera-en-una-tabla) · [El mapa, dibujado](#el-mapa-dibujado) · [Lo que hace cada dial, situación por situación](#lo-que-hace-cada-dial-situación-por-situación) · [Configúralo: la botonera en 15 minutos](#configúralo-la-botonera-en-15-minutos) · [Las doce casillas del Fn](#las-doce-casillas-del-fn) · [La pantalla táctil, en tres gestos](#la-pantalla-táctil-en-tres-gestos) · [Las memorias y el selector Foto / Vídeo / S&Q](#las-memorias-y-el-selector-foto--vídeo--sq) · [Los mandos de los objetivos](#los-mandos-de-los-objetivos) · [La noche: lo que tienes que encontrar sin luz](#la-noche-lo-que-tienes-que-encontrar-sin-luz) · [Si algo no cuadra…](#si-algo-no-cuadra) · [Ejercicio: la botonera a ciegas](#ejercicio-la-botonera-a-ciegas-una-tarde-en-casa) · [Referencias](#referencias)
+<!-- /indice -->
 
 Con el móvil tocas la pantalla y ya está. Con la a6700 el truco es el
 contrario: **casi nada se cambia en el menú**. Se cambia con dos diales, una
 rueda y siete botones, y cada uno hace una cosa distinta según el modo en
 que estés, en reproducción o en el menú. Esta guía es el mapa de todos los
 mandos, lo que hace cada uno en cada situación, **la botonera que dejas
-configurada para el viaje**, y el ejercicio para manejarla a ciegas. Todo
+configurada para las recetas**, y el ejercicio para manejarla a ciegas. Todo
 verificado contra la Guía de ayuda oficial de Sony (octubre de 2026).
 
 > ⚠️ **Lo primero, porque cambia todo el repo**: de fábrica, en M, el **dial
 > frontal mueve la abertura** y el **dial trasero, la velocidad**. Todas las
-> guías de este repo dicen "obturación = rueda delantera", porque la
+> guías de este repo dicen «obturación = rueda delantera», porque la
 > velocidad es lo que tocas en el safari y el índice es el dedo rápido. El
 > paso 1 de abajo los intercambia. Si no lo haces, cada receta te mueve el
 > número equivocado.
 
-## La botonera del viaje, en una tabla
+## Tu botonera, en una tabla
 
 Lo que hace cada mando **en foto**, de fábrica y como lo vas a dejar:
 
-| Mando | Dónde | De fábrica | **Para el viaje** |
+| Mando | Dónde | De fábrica | **En esta guía** |
 |---|---|---|---|
 | **Dial frontal** | Delante, bajo el disparador (índice) | En M: abertura | **Velocidad** (paso 1) |
 | **Dial trasero** | Arriba a la derecha del respaldo (pulgar) | En M: velocidad | **Abertura** (paso 1) |
@@ -136,7 +140,7 @@ Con el selector en **Foto** y el dial en **M**:
    eliges casilla, centro, eliges función, centro. Las doce de abajo.
 6. **El bloqueo.** `MENU → Ajustes → [Personalizar dial] → [Bloqueo dial/rueda]`
    → `Bloquear`. Desde ahora, **mantener Fn** bloquea los diales y la rueda
-   (sale "Bloqueado."), y mantenerlo otra vez los suelta.
+   (sale «Bloqueado.»), y mantenerlo otra vez los suelta.
 7. **El táctil.** `MENU → Ajustes → [Operación táctil] → [Ajust. pantalla táctil]`
    → `Func. táctil dur. toma` → **`Seguimient. táct.`** (tocas al animal y el
    AF se le pega). En `[Pantall./almoh. táctil]`, **Ambos válidos**; en
@@ -206,8 +210,8 @@ para la pantalla (`Solo pant. táctil`).
 
 Dos reglas que se olvidan: **el interruptor AF/MF del objetivo manda** sobre
 el `Modo de enfoque` del menú, y con el 70-350 **el OSS del objetivo manda**
-sobre el `SteadyShot` del menú. Si "la cámara no enfoca" o "el estabilizador
-no se apaga", mira primero el barrilete. Con el **Viltrox** no hay
+sobre el `SteadyShot` del menú. Si «la cámara no enfoca» o «el estabilizador
+no se apaga», mira primero el barrilete. Con el **Viltrox** no hay
 interruptor: manda el menú ([su guía](16-viltrox-25mm.md)). El botón de retención es
 reasignable desde `Ajuste t. pers./dial`, pero la asignación es de la
 cámara, no del objetivo: vale para los dos a la vez. Déjalo como viene.
@@ -248,7 +252,7 @@ cerrados hasta que salgan:
 | Problema | Es… | Haces… |
 |---|---|---|
 | Giro el dial delantero y cambia la abertura | El reparto de fábrica | Paso 1 |
-| Los diales no hacen nada | **Bloqueados**: mantuviste Fn sin querer | Mantén **Fn** otra vez hasta que desaparezca "Bloqueado." |
+| Los diales no hacen nada | **Bloqueados**: mantuviste Fn sin querer | Mantén **Fn** otra vez hasta que desaparezca «Bloqueado.» |
 | No responde **ningún** botón, solo el disparador | El bloqueo total: **MENU + Fn** 5 s | MENU + Fn otros 5 s |
 | C1 no ilumina la pantalla | `Verificac. luminosa` solo va en foto, en P/A/S/M y con el enfoque en **MF** | Selector en Foto, dial en M o 2, objetivo en MF |
 | La pantalla brillante se apagó sola | La cancela la lupa, el AF y apagar la cámara | Pulsa C1 otra vez después de enfocar, si quieres recomponer |

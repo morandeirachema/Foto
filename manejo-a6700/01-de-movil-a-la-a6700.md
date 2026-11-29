@@ -8,6 +8,10 @@
 
 > 🟢 **Iniciación** · Da por sabido: nada — es el punto de partida · Te desbloquea: entender los tres números y perderle el miedo a la cámara.
 
+<!-- indice -->
+**En este capítulo:** [Los 3 números y qué hacen en la práctica](#los-3-números-y-qué-hacen-en-la-práctica) · [Traducción de zooms: del móvil a tus objetivos](#traducción-de-zooms-del-móvil-a-tus-objetivos) · [La cámara en la mano](#la-cámara-en-la-mano) · [Enfoque: lo mínimo que hay que saber](#enfoque-lo-mínimo-que-hay-que-saber) · [Medición: por qué la cámara «se equivoca» y cómo corregirla](#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla) · [El visor enseña la foto antes de hacerla](#el-visor-enseña-la-foto-antes-de-hacerla-y-aun-así-histograma) · [RAW](#raw-y-cómo-pasar-fotos-al-móvil-fuera-de-casa) · [Errores típicos de novato](#errores-típicos-de-novato-y-su-antídoto) · [Deberes](#deberes-7-tardes) · [Y ahora, ¿qué?](#y-ahora-qué) · [Referencias](#referencias)
+<!-- /indice -->
+
 El móvil decide todo por ti y lo maquilla con software. En la a6700 decides
 tú **tres números**. No hace falta más teoría que esta página; el resto del
 tutorial son recetas.
@@ -18,13 +22,13 @@ tutorial son recetas.
 
 - 1/1000 o más rápido: congela animales en movimiento.
 - 1/60: el límite para sujetar a pulso con un objetivo normal. Más lento = foto movida.
-- Varios segundos (20"): solo con trípode. Es el "modo noche" del móvil, pero controlado por ti.
+- Varios segundos (20"): solo con trípode. Es el «modo noche» del móvil, pero controlado por ti.
 
 **Apertura (ej. f/2, f/8)** — cuánto se abre el objetivo.
 
 - Número bajo (f/2): entra mucha luz y el fondo sale desenfocado.
 - Número alto (f/8): entra poca luz y sale todo nítido.
-- Regla práctica de este viaje: astro y safari → la más baja del objetivo;
+- Regla práctica de esta guía: astro y safari → la más baja del objetivo;
   paisaje de día → f/8.
 
 **ISO (ej. 100, 6400)** — cuánto se amplifica la señal.
@@ -33,7 +37,7 @@ tutorial son recetas.
 - Alto (6400+): grano/ruido. Se arregla bastante en edición, pero es el número
   que subes **el último**, cuando los otros dos no dan más de sí.
 
-### Cómo se compensan: piensa en "pasos"
+### Cómo se compensan: piensa en «pasos»
 
 Un **paso** = el doble (o la mitad) de luz. Cada salto de la lista es un paso:
 
@@ -47,21 +51,21 @@ En la práctica: decide primero el que importa para esa foto —la obturación e
 fauna, los segundos y la apertura en astro— y deja que el **ISO en Auto**
 absorba el resto.
 
-## Traducción de zooms: del móvil a los objetivos del viaje
+## Traducción de zooms: del móvil a tus objetivos
 
-En el móvil piensas en "x"; en cámara, en milímetros. Una nota previa: la
+En el móvil piensas en «x»; en cámara, en milímetros. Una nota previa: la
 a6700 multiplica todos los milímetros por **1,5** (sensor APS-C) — el 11 mm
 encuadra como un 16,5 mm y el 70-350 como un **105-525**. A esos números les
-llamamos "equivalentes", y son los que se comparan con el móvil (la cámara
-principal del móvil ≈ 24 mm ≈ "1x"):
+llamamos «equivalentes», y son los que se comparan con el móvil (la cámara
+principal del móvil ≈ 24 mm ≈ «1x»):
 
-| Móvil | Milímetros | En este viaje |
+| Móvil | Milímetros | Con tus objetivos |
 |---|---|---|
-| Ultra gran angular (0.5x) | ~13 mm | El **11 mm** (16,5 mm equivalentes — casi lo mismo que tu 0.5x): la Vía Láctea con paisaje, y el primer plano de las dunas |
+| Ultra gran angular (0,5x) | ~13 mm | El **11 mm** (16,5 mm equivalentes — casi lo mismo que tu 0,5x): la Vía Láctea con paisaje, y el primer plano de las dunas |
 | Principal (1x) | ~25 mm | — (el más cercano es el **Viltrox 25 mm**, algo más cerrado) |
 | 2x (recorte del principal) | ~50 mm | El **Viltrox 25 mm** (37,5 mm equivalentes) queda entre 1x y 2x: el retrato, el grupo, la calle |
 | Tele (5x) | ~113 mm | El extremo corto del **70-350** (105 mm equivalentes): el animal en su paisaje |
-| No existe en móvil | 350 mm = 525 mm equivalentes ≈ "21x" | El extremo largo del **70-350**: un león a 50 m llenando el encuadre |
+| No existe en móvil | 350 mm = 525 mm equivalentes ≈ «21x» | El extremo largo del **70-350**: un león a 50 m llenando el encuadre |
 
 Fíjate en el hueco: entre 16,5 y 105 mm equivalentes solo está el **Viltrox
 25 mm** (37,5 mm equivalentes, [su guía](16-viltrox-25mm.md)). Ese tramo (el
@@ -71,7 +75,7 @@ aire y no quieres cambiar de objetivo, el Pixel.
 La lección: el tele de fauna ve cosas que tu móvil jamás ha visto. Al
 principio te costará *encontrar* al animal por el visor a 350 mm — es normal,
 se entrena (deberes, abajo). Y el móvil no se jubila: lo que le sigues
-pidiendo en el viaje (0.5x, macro, modo astro, panorámicas) está en
+pidiendo (0,5x, macro, modo astro, panorámicas) está en
 [la guía del Pixel 10 Pro](../manejo-pixel-10-pro/README.md).
 
 ## La cámara en la mano
@@ -109,12 +113,12 @@ pidiendo en el viaje (0.5x, macro, modo astro, panorámicas) está en
   día, antes de desconfiar del enfoque.
 - **Cómo sujetarla**: mano izquierda **debajo** del objetivo (no encima),
   codos pegados al cuerpo, visor contra la ceja. Con el tele, apóyate siempre
-  en algo: ventanilla, bean bag, poste. Cada punto de apoyo es una foto menos
+  en algo: ventanilla, *bean bag*, poste. Cada punto de apoyo es una foto menos
   movida.
 
 ## Enfoque: lo mínimo que hay que saber
 
-El móvil enfoca "solo" porque decide por ti. Aquí eliges dos cosas:
+El móvil enfoca «solo» porque decide por ti. Aquí eliges dos cosas:
 
 1. **AF-S o AF-C**: AF-S enfoca una vez y se queda (sujetos quietos: paisaje,
    animal dormido). **AF-C reenfoca sin parar** mientras mantienes el botón
@@ -133,7 +137,7 @@ Media pulsación del disparador = enfocar; pulsación completa = foto. (En el
 [capítulo 4](04-configuracion-basica.md) separamos el enfoque al botón AF-ON
 del pulgar — aún mejor.)
 
-## Medición: por qué la cámara "se equivoca" y cómo corregirla
+## Medición: por qué la cámara «se equivoca» y cómo corregirla
 
 La cámara mide la luz suponiendo que la escena es de tono medio. Cuando no lo
 es, falla siempre igual — y se corrige con la **compensación de exposición**,
@@ -145,7 +149,7 @@ que en la a6700 funciona en todos los modos (también en M con ISO Auto):
 | Fondo muy oscuro (sombra, noche, foco sobre animal) | Aclara la foto → lo iluminado se quema | **−0.7 a −1** |
 | Escena normal | Acierta | 0 |
 
-> ⚠️ **Parece al revés, y es la trampa más común.** Con un fondo muy claro, lo intuitivo es pensar "hay mucha luz, resto". Pero la cámara **ya ha restado**: quiere que todo salga gris medio y ha oscurecido la foto por su cuenta. Tu compensación **deshace** su error, así que **sumas**. Regla corta: **fondo claro → +; fondo oscuro → −**. O, más directo todavía: **¿el sujeto sale quemado? → −; ¿sale oscuro? → +**.
+> ⚠️ **Parece al revés, y es la trampa más común.** Con un fondo muy claro, lo intuitivo es pensar «hay mucha luz, resto». Pero la cámara **ya ha restado**: quiere que todo salga gris medio y ha oscurecido la foto por su cuenta. Tu compensación **deshace** su error, así que **sumas**. Regla corta: **fondo claro → +; fondo oscuro → −**. O, más directo todavía: **¿el sujeto sale quemado? → −; ¿sale oscuro? → +**.
 
 No es un fallo de tu cámara ni tuyo: es física del medidor. Fondo claro →
 sube; fondo oscuro → baja.
@@ -174,10 +178,10 @@ la gráfica, no el ojo:
    foto de prueba y el de la revisión (en exposiciones largas el histograma
    en vivo no acumula los segundos y engaña).
 
-Cómo debe verse el histograma en cada escenario del viaje, dibujado:
+Cómo debe verse el histograma en cada escenario, dibujado:
 [chuleta visual del histograma](../conceptos/03-histograma.md).
 
-## RAW (y cómo pasar fotos al móvil en el viaje)
+## RAW (y cómo pasar fotos al móvil fuera de casa)
 
 En el móvil, Google/Apple editan la foto por ti. El RAW (.ARW en esta
 cámara) es el negativo sin editar: colores planos al principio, pero
@@ -195,7 +199,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 |---|---|
 | Una sola foto del momento bueno | Haz siempre 3; en fauna, ráfaga corta |
 | Salir por la mañana con el ISO 6400 de anoche | Las memorias 1/2 del dial lo resuelven solas: al volver a ellas recuperan lo guardado |
-| Borrar fotos en la cámara "para hacer sitio" | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
 | Fiarse del brillo de la pantalla a pleno sol | Histograma (arriba) |
 | Horizontes torcidos | Activa el **nivel electrónico** (botón DISP hasta verlo) |
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
@@ -226,7 +230,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
    segundos mirando el histograma. Si puedes escaparte a cielo oscuro,
    sigue la escalera de tres noches de
    [Estrellas con la tierra dentro](09-estrellas-con-tierra.md) —
-   empieza de cero y acaba en la postal del viaje.
+   empieza de cero y acaba en la postal con paisaje.
 6. **La cámara a ciegas**: configura los botones y las memorias MR1/MR2 del
    [capítulo 4](04-configuracion-basica.md) y practica el cambio sin mirar.
    Después vuelca las fotos y prueba el
@@ -240,7 +244,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 
 Cuando estas siete salgan solas: [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md)
 propone tres tardes monográficas más (contraluces, barridos y fondos). Y la
-segunda cámara del viaje, el Pixel 10 Pro, tiene sus diez minutos de puesta a
+segunda cámara, el Pixel 10 Pro, tiene sus diez minutos de puesta a
 punto en [su guía](../manejo-pixel-10-pro/README.md).
 
 ## Y ahora, ¿qué?
@@ -253,11 +257,11 @@ Si la cámara acaba de llegar (o el menú te da miedo), el siguiente paso es
 el [capítulo 2](02-menus-y-primer-dia.md): el día 0 de la caja a la
 primera foto, el mapa del menú y cómo revisar las fotos como es debido.
 Luego, el [capítulo 4](04-configuracion-basica.md) deja la cámara
-configurada para el viaje.
+configurada para cualquier salida.
 
 ## Referencias
 
-- Help Guide oficial de la a6700 (el manual completo, en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (el manual completo, en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Soporte oficial Sony: <https://www.sony.es/electronics/support>
 - dzoom, tutoriales prácticos de fotografía en español: <https://www.dzoom.org.es/>
 

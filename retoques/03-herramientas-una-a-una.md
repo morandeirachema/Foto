@@ -19,7 +19,7 @@ Si no conoces Luminar, este es el capítulo de consulta. Para cada herramienta q
 5. Para revisar detalles (ruido, enfoque, bordes), **`⌘1`** amplía al 100 %; **`⌘0`** vuelve a encajar la foto.
 6. Para deshacer, **`⌘Z`**. En Dodge & Burn, la **flecha curva junto al nombre** de la herramienta la devuelve a cero (está documentado para esa herramienta; en las demás, búscalo junto al nombre o usa **`⌘Z`**).
 
-> **Sobre los números de esta guía.** Son **puntos de partida para JPEG**, no valores oficiales: Skylum no publica la escala de cada deslizador. La primera vez que abras una herramienta, mira hasta dónde llega cada deslizador (por ejemplo, de −100 a +100) y anótalo en [PENDIENTES](../PENDIENTES.md). Si un valor de la guía no encaja con tu escala, guíate por la columna "te has pasado si…": esa no depende del número.
+> **Sobre los números de esta guía.** Son **puntos de partida para JPEG**, no valores oficiales: Skylum no publica la escala de cada deslizador. La primera vez que abras una herramienta, mira hasta dónde llega cada deslizador (por ejemplo, de −100 a +100) y anótalo en [PENDIENTES](../PENDIENTES.md). Si un valor de la guía no encaja con tu escala, guíate por la columna «te has pasado si…»: esa no depende del número.
 
 **Cómo mover un deslizador sin pasarte (método para cualquier herramienta):**
 1. Llévalo **muy lejos** a propósito, hasta que el efecto se vea exagerado. Así ves qué hace.
@@ -42,7 +42,7 @@ La herramienta principal. Se usa **sin máscara**, para toda la foto: si le pone
 | **Temperature** | Más azul (−) o más amarillo (+) | ±5 a ±15 | ±25 | Los blancos dejan de parecer blancos, o un atardecer se vuelve gris |
 | **Tint** | Más verde (−) o más magenta (+) | ±5 | ±15 | Las sombras o la piel se tiñen de verde o rosa |
 | **Saturation** | Más color en **todos** los colores | 0 a +10 | +20 | Pieles naranjas, verdes fosforito |
-| **Vibrance** | Más color sobre todo en los **apagados** | +5 a +20 | +30 | Colores "de cartel" |
+| **Vibrance** | Más color sobre todo en los **apagados** | +5 a +20 | +30 | Colores «de cartel» |
 | **Curves** | Contraste por zonas con puntos ([sección 6.1](06-herramientas-avanzadas.md)) | Una S muy suave | — | Negros o blancos sin detalle |
 
 **El cuentagotas** (**`W`**, dentro de Develop → Color): haz clic en algo que deba ser gris o blanco neutro (una nube en sombra, una roca gris) y Luminar ajusta Temperature y Tint por ti.
@@ -65,7 +65,7 @@ La herramienta principal. Se usa **sin máscara**, para toda la foto: si le pone
 
 | Deslizador | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Accent AI** | Ajusta a la vez sombras, luces, contraste, color y detalle | +15 a +35 | +50 | La foto parece "procesada" o chillona |
+| **Accent AI** | Ajusta a la vez sombras, luces, contraste, color y detalle | +15 a +35 | +50 | La foto parece «procesada» o chillona |
 | **Sky Enhancer AI** | Mejora un cielo **de día** (no funciona de noche; en gris si no detecta cielo) | +20 a +40 | +60 | El cielo se ve demasiado azul o aparecen bandas |
 
 Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efectos parecidos.
@@ -77,7 +77,7 @@ Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efec
 | **Vibrance** | Como en Develop | +5 a +15 | Colores de cartel |
 | **Remove Color Cast** | Deslizador que detecta y quita una dominante | Súbelo poco a poco; quédate con el resultado solo si convence | La foto pierde su ambiente (un atardecer neutro) |
 | **HSL → Hue** | Cambia el tono de un color concreto | ±5 a ±10 | Colores imposibles (hierba azulada) |
-| **HSL → Saturation** | Más o menos intensidad de un color concreto | −20 a +10 | Un color "salta" del resto |
+| **HSL → Saturation** | Más o menos intensidad de un color concreto | −20 a +10 | Un color «salta» del resto |
 | **HSL → Luminance** | Aclara u oscurece un color concreto | −20 a +10 | Bandas en el cielo al oscurecer el azul |
 
 **Las tres correcciones de HSL que más usarás:**
@@ -89,10 +89,10 @@ Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efec
 
 | Control | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Structure AI → Amount** | Detalle y claridad: textura del pelo, la roca, las dunas. Según Skylum, "reconoce a las personas" para no sobreprocesar caras y piel. En negativo, suaviza (efecto de desenfoque) | +10 a +25 | +35 | Halos alrededor del sujeto, aspecto "HDR" sucio, ruido en el cielo |
+| **Structure AI → Amount** | Detalle y claridad: textura del pelo, la roca, las dunas. Según Skylum, «reconoce a las personas» para no sobreprocesar caras y piel. En negativo, suaviza (efecto de desenfoque) | +10 a +25 | +35 | Halos alrededor del sujeto, aspecto «HDR» sucio, ruido en el cielo |
 | **Structure AI → Boost** | Realza sobre todo los detalles pequeños; más agresivo que Amount | 0 a +10 | +20 | Grano y textura áspera |
 | **Details → Small Details** | Nitidez de lo muy fino (pelo, plumas) | +10 a +20 | +30 | Grano áspero |
-| **Details → Medium Details** | Nitidez de texturas medias | +5 a +15 | +25 | Aspecto "crujiente" |
+| **Details → Medium Details** | Nitidez de texturas medias | +5 a +15 | +25 | Aspecto «crujiente» |
 | **Details → Large Details** | Contornos grandes | 0 a +10 | +15 | Halo claro alrededor del sujeto |
 | **Details → Sharpen** | Enfoque general | +10 a +20 | +30 | Bordes con línea blanca |
 | **Sharpening Masking** | Limita el enfoque a los bordes | **30–70** (valor que recomienda Skylum) | — | Si lo bajas mucho, se enfoca también el cielo |
@@ -117,13 +117,13 @@ La herramienta de los ajustes locales ([sección 5](05-ajustes-locales.md)).
 | **Brush Size** | Tamaño del pincel (**`[`** **`]`**) | Ojos: más pequeño que el iris. Sombras y cielo: más grande que la zona | — |
 | **Softness** | Lo suave del borde del pincel (**`⇧[`** **`⇧]`**) | **Casi al máximo** | Si es baja, se ven las pinceladas |
 | **Strength** | Cuánto cambia cada pasada | **Empieza en 15** y sube de 5 en 5 si no ves efecto | Manchas con la forma del pincel |
-| **Overall Amount** | La intensidad de todo lo pintado | Al final, baja si se nota | La foto "parece retocada" |
+| **Overall Amount** | La intensidad de todo lo pintado | Al final, baja si se nota | La foto «parece retocada» |
 
 ## 3.9. Acabado: Vignette y Film Grain
 
 | Control | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Vignette → Amount** | A la izquierda (−) oscurece los bordes; a la derecha (+) los aclara | −10 a −20 | −30 | Esquinas negras "de filtro" |
+| **Vignette → Amount** | A la izquierda (−) oscurece los bordes; a la derecha (+) los aclara | −10 a −20 | −30 | Esquinas negras «de filtro» |
 | **Vignette → Inner Light** | Aclara la zona central, la que no oscurece el viñeteado | 0 a +10 | +20 | El centro parece iluminado con un foco |
 | **Vignette → Choose Subject** | Centra el viñeteado sobre el sujeto (clic en la foto) | Sobre el animal | — | — |
 | **Film Grain → Amount** | Añade grano fino; disimula las bandas del cielo | 5 a 10 | 15 | Grano visible a tamaño pantalla |
@@ -161,7 +161,7 @@ Las usa la guía en casos concretos. ✳️ = **inventa** contenido: perfecta pa
 | ✳️ **Atmosphere AI** (Landscape) | Añadir niebla o bruma | Modo (**Fog**, **Mist**, **Haze**…), **Amount** | **Amount** 10–20 |
 | **Magic Light AI** (Creative) | Rayos y brillo en bombillas y farolas | **Intensity**, **Size**, **Number of Beams** | **Intensity** 10–20 |
 | **Color Transfer** (Creative) | Igualar la paleta con otra foto | Foto de referencia, **Amount** | **Amount** 30–50 |
-| **Mood (LUT)** (Creative) | Un "look" de color predefinido | LUT, **Amount** | **Amount** 30–50 |
+| **Mood (LUT)** (Creative) | Un estilo de color predefinido | LUT, **Amount** | **Amount** 30–50 |
 | **Matte** (Creative) | Aspecto mate, de película | **Amount**, **Fade** | **Amount** 10–20 |
 | **Toning** (Creative) | Teñir luces y sombras (también en blanco y negro) | **Highlights/Shadows Saturation** y **Hue**, **Balance** | Saturation 10–20 |
 | **Glow** (Creative) | Brillo soñador (incluye **Orton Effect**) | Tipo, **Amount** | **Amount** 10–20, con máscara fuera del sujeto |
@@ -189,7 +189,7 @@ Si solo te quedas con una tabla, que sea esta. Es el punto de partida para un JP
 ## Ejercicio (una tarde)
 
 1. Con una foto cualquiera, abre **Develop** y aplica a cada deslizador el método de 3.1: llévalo al extremo, vuelve a cero y súbelo hasta que la foto mejore.
-2. Anota el **número** en el que te paraste en cada uno y compáralo con la columna "empieza en".
+2. Anota el **número** en el que te paraste en cada uno y compáralo con la columna «empieza en».
 3. Anota también **hasta dónde llega** cada deslizador y apúntalo en [PENDIENTES](../PENDIENTES.md).
 
 **Aprobado cuando** reconoces a simple vista, en una foto ajena, cuándo se ha pasado alguien con Shadows, Structure AI o Saturation.

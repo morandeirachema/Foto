@@ -58,7 +58,7 @@ no baile. Aun así, apoya los codos; a 20x el móvil tiembla como un tele.
 
 Por defecto el teléfono elige la cámara por ti. Con poca luz puede darte un
 recorte de la principal cuando has pedido 5x, porque el tele es menos
-luminoso (ƒ/2,8 contra ƒ/1,68). Si quieres decidir tú:
+luminoso (f/2.8 contra f/1.68). Si quieres decidir tú:
 
 1. `Ajustes → [Pro]`.
 2. Junto a `Selección de lente`, toca `Manual`.
@@ -81,7 +81,7 @@ salvará cambiando de lente cuando falte luz.
 ## Sujetar el móvil como una cámara
 
 - Dos manos, codos pegados al cuerpo o apoyados en la ventanilla.
-- A partir de 5x, apóyate en algo: un muro, el bean bag, el marco de la puerta.
+- A partir de 5x, apóyate en algo: un muro, el *bean bag*, el marco de la puerta.
 - Espera a que el círculo de enfoque se asiente antes de disparar. A 10x
   tarda un momento.
 - Con sol fuerte no verás la pantalla: brillo al máximo y la mano de visera.

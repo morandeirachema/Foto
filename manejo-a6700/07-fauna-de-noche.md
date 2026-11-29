@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** · Da por sabido: el capítulo 4 y saber usar el trípode · Te desbloquea: el animal bajo un foco a medianoche, desde un mirador, un todoterreno o una barca.
 
+<!-- indice -->
+**En este capítulo:** [Receta rápida](#receta-rápida) · [Al llegar al mirador](#al-llegar-al-mirador-10-minutos-de-preparación) · [La toma](#la-toma) · [¿Hasta qué ISO puedes subir? — la cuenta](#hasta-qué-iso-puedes-subir--la-cuenta) · [Si sale mal…](#si-sale-mal) · [Variante: salida nocturna con foco](#variante-salida-nocturna-con-foco) · [Variante: barca al anochecer](#variante-barca-al-anochecer) · [Etiqueta en la charca](#etiqueta-en-la-charca) · [Y el Pixel, mientras tanto](#y-el-pixel-mientras-tanto) · [Combinar con astro](#combinar-con-astro) · [Ejercicio](#ejercicio-una-noche-en-tu-ciudad) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 De noche hay fauna en tres situaciones, y las tres tienen lo mismo: **muy
 poca luz** y un animal que se mueve poco o nada.
 

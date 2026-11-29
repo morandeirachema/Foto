@@ -25,7 +25,7 @@
 | Errores que impidan encontrar un ajuste | Ninguno | ✅ |
 | Otros hallazgos | 1 error de formato que ocultaba medio capítulo 3 en GitHub, y 2 mejoras menores | ✅ Aplicados en este repo |
 
-**Conclusión de la auditoría:** las auditorías previas (agosto y octubre de 2026) se sostienen. Las abreviaturas del repo (`Calid. img/grab.`, `Obturad./silenc.`, `Rest/guard ajust`, `AF c/obturador`…) son las mismas que usa Sony en pantalla y **no deben "corregirse"** a formas largas.
+**Conclusión de la auditoría:** las auditorías previas (agosto y octubre de 2026) se sostienen. Las abreviaturas del repo (`Calid. img/grab.`, `Obturad./silenc.`, `Rest/guard ajust`, `AF c/obturador`…) son las mismas que usa Sony en pantalla y **no deben «corregirse»** a formas largas.
 
 ## Método
 
@@ -72,12 +72,12 @@ Estos nombres no salen en la lista principal de Sony y no se pudo abrir su ficha
 | # | Hallazgo | Qué se hizo en este repo |
 |---|---|---|
 | 1 | Ninguna ruta errónea: ni las recetas ni la referencia de ajustes necesitan correcciones | Nada que cambiar |
-| 2 | Con `Obturad. electr.` **no están disponibles** el flash, `RR exposic. larga`, `e-Prim. cortin. obtur.`, la toma BULB ni la toma sin parpadeo. Eso explica por qué el plan B contra las franjas de los LED es el obturador mecánico | Añadido al [capítulo 7](07-fauna-de-noche.md), paso 2 y tabla "si sale mal" |
+| 2 | Con `Obturad. electr.` **no están disponibles** el flash, `RR exposic. larga`, `e-Prim. cortin. obtur.`, la toma BULB ni la toma sin parpadeo. Eso explica por qué el plan B contra las franjas de los LED es el obturador mecánico | Añadido al [capítulo 7](07-fauna-de-noche.md), paso 2 y tabla «si sale mal» |
 | 3 | La captura de `AF c/obturador` se llamaba `af-con-disparador.jpg`, con el nombre antiguo e incorrecto | Renombrada a `af-c-obturador.jpg` en el [guion de capturas](img/menus/) y en `insertar.py` |
-| 4 | En [diales y botones](03-diales-y-botones.md), el diagrama "la botonera en 15 minutos" no tenía la valla de cierre: en GitHub, el resto del capítulo no se veía | Valla añadida: el capítulo entero vuelve a verse |
+| 4 | En [diales y botones](03-diales-y-botones.md), el diagrama «la botonera en 15 minutos» no tenía la valla de cierre: en GitHub, el resto del capítulo no se veía | Valla añadida: el capítulo entero vuelve a verse |
 | 5 | La Guía consultada (5-051-980-47(1)) ya recoge el firmware 2.00 | Anotado arriba, en *Método* |
 
-**Cobertura del menú completo.** [El menú completo](20-menu-completo.md) describe el menú con el selector en **Foto**. Los grupos oficiales que no aparecen en sus tablas están justificados: `Grabac. sonido`, `TC/UB`, `Visual. marcador` y `Opción de toma` son solo de Vídeo/S&Q; `Accesibilidad` es "para algunos modelos solamente"; los elementos solo de vídeo dentro de grupos mixtos no se ven con el selector en Foto; `Calidad HEIF` y `Tamaño img HEIF` van junto a sus equivalentes JPEG; `Aviso de privacidad` y `Logotip. certificación` son informativos.
+**Cobertura del menú completo.** [El menú completo](20-menu-completo.md) describe el menú con el selector en **Foto**. Los grupos oficiales que no aparecen en sus tablas están justificados: `Grabac. sonido`, `TC/UB`, `Visual. marcador` y `Opción de toma` son solo de Vídeo/S&Q; `Accesibilidad` es «para algunos modelos solamente»; los elementos solo de vídeo dentro de grupos mixtos no se ven con el selector en Foto; `Calidad HEIF` y `Tamaño img HEIF` van junto a sus equivalentes JPEG; `Aviso de privacidad` y `Logotip. certificación` son informativos.
 
 ## Mapa oficial del menú
 

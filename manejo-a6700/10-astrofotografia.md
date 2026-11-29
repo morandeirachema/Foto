@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** · Da por sabido: el capítulo 4 (memoria MR2 guardada) · Te desbloquea: la Vía Láctea, las Nubes de Magallanes y los star trails.
 
+<!-- indice -->
+**En este capítulo:** [Receta rápida](#receta-rápida) · [Antes de salir: la lista](#antes-de-salir-la-lista) · [En el sitio, paso a paso](#en-el-sitio-paso-a-paso) · [Si sale mal…](#si-sale-mal) · [Star trails](#star-trails-circumpolares-del-sur) · [Apilado en casa](#apilado-en-casa) · [El intervalómetro integrado y la película time-lapse](#el-intervalómetro-integrado-y-la-película-time-lapse) · [Vía Láctea desde un campamento en noches sin luna](#vía-láctea-desde-un-campamento-en-noches-sin-luna) · [Elegir el sitio](#elegir-el-sitio) · [Y el Pixel, mientras tanto](#y-el-pixel-mientras-tanto) · [Ejercicio](#ejercicio-dos-noches-aunque-tu-cielo-sea-malo) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 Los sitios de safari están lejos de las ciudades: sin luna, y alejándote de
 las luces del campamento, el cielo es de los más oscuros que vas a ver. En
 España también hay cielos muy oscuros, protegidos como **reservas y destinos
@@ -28,7 +32,7 @@ te dice cuál te queda más cerca.
 | Parámetro | Valor de partida |
 |---|---|
 | Modo | M (o directamente **MR2**, [capítulo 4](04-configuracion-basica.md)) |
-| Apertura | **f/1.8** — la máxima del 11 mm, y se pone con la rueda de la cámara como en cualquier objetivo (si las estrellas de las esquinas salen con "alitas", cierra a f/2.8) |
+| Apertura | **f/1.8** — la máxima del 11 mm, y se pone con la rueda de la cámara como en cualquier objetivo (si las estrellas de las esquinas salen con «alitas», cierra a f/2.8) |
 | Obturación | 20 s con el 11 mm (16,5 mm eq) |
 | ISO | 1600; sube a 3200 si queda oscura (mira el histograma: la montaña no debe estar pegada al borde izquierdo) |
 | Balance de blancos | 3900 K (elige el modo **K** dentro del menú de balance de blancos y ajusta ahí el número) |
@@ -42,7 +46,7 @@ te dice cuál te queda más cerca.
 > Cada ajuste con su **ruta de menú**, en
 > [la referencia de ajustes](19-ajustes-a6700.md#c2-astro-la-receta-de-mr2).
 
-## Antes de salir (checklist)
+## Antes de salir: la lista
 
 - [ ] Noche cercana a **luna nueva** (PhotoPills: <https://www.photopills.com/>).
 - [ ] Batería llena + repuesto en el bolsillo (una noche larga de series se la come).
@@ -63,7 +67,7 @@ te dice cuál te queda más cerca.
    no funciona) — la
    pantalla amplifica el live view y la Vía Láctea aparece dibujada; encuadras
    mirando el cielo real, no a ciegas. (El truco alternativo de siempre, por
-   si algún día no lo tienes configurado: una foto de reconocimiento "sucia"
+   si algún día no lo tienes configurado: una foto de reconocimiento «sucia»
    de 5 s a ISO 25600 — sale horrible, pero enseña el encuadre en 5 segundos.)
 
    En luna nueva prueba también el encuadre **vertical**: el núcleo de la Vía
@@ -76,10 +80,10 @@ te dice cuál te queda más cerca.
    3. Amplía al máximo aumento.
    4. Gira el anillo de enfoque despacio hasta que la estrella sea el punto
       **más pequeño y fino posible** (si se hincha, te has pasado). El
-      **peaking** te lo confirma: la estrella "chispea" cuando está clavada.
+      **peaking** te lo confirma: la estrella «chispea» cuando está clavada.
    5. Fija el anillo con cinta. No lo toques más en toda la noche. (El
       anillo del 11 mm es **electrónico**: la cinta evita el roce, pero el
-      foco no queda "bloqueado" — tras cambiar la batería o si la cámara se
+      foco no queda «bloqueado» — tras cambiar la batería o si la cámara se
       apagó sola, gasta 5 segundos en comprobarlo con la lupa.)
 5. **Foto de prueba** con la receta rápida y temporizador de 2 s.
 6. **Corrige mirando el histograma de la foto hecha** (botón ▶): de noche la
@@ -103,11 +107,11 @@ te dice cuál te queda más cerca.
 | Problema | Solución |
 |---|---|
 | Muy oscura | Sube ISO un paso (1600 → 3200). No alargues los segundos más allá del límite de trazas |
-| Estrellas alargadas (trazas) | Baja los segundos: 20 → 15 → 13 (calculadora "Spot Stars" de PhotoPills: con el 11 mm en APS-C, ~20 s es el punto práctico — y hasta 25 s si el encuadre no es exigente) |
+| Estrellas alargadas (trazas) | Baja los segundos: 20 → 15 → 13 (calculadora «Spot Stars» de PhotoPills: con el 11 mm en APS-C, ~20 s es el punto práctico — y hasta 25 s si el encuadre no es exigente) |
 | Estrellas gordas o borrosas | Enfoque mal: repite el paso 4. No es el ISO ni los segundos |
 | Todo movido | Trípode vibrando: viento, correa colgando o tocaste la cámara — temporizador 2 s siempre; con el obturador electrónico la cámara ya no aporta ni una vibración propia |
 | Cielo naranja/verde raro | Balance de blancos a 3900 K (en RAW se corrige después sin pérdida) |
-| Esquinas con estrellas "estiradas" | Coma del objetivo, no eres tú. Cierra de f/1.8 a f/2.8 si molesta mucho (pierdes algo más de un paso: compensa con ISO 3200 y acepta la foto un poco más oscura, o ISO 4000) |
+| Esquinas con estrellas «estiradas» | Coma del objetivo, no eres tú. Cierra de f/1.8 a f/2.8 si molesta mucho (pierdes algo más de un paso: compensa con ISO 3200 y acepta la foto un poco más oscura, o ISO 4000) |
 | Puntos rojos/calientes en exposiciones largas | Píxeles calientes: normales en cualquier exposición larga. El apilado y el NR por IA los eliminan solos |
 
 La versión a fondo de las dos fotos con primer plano — la postal (cielo
@@ -125,7 +129,7 @@ para un novato: círculos de estrellas girando sobre el paisaje.
    a tu latitud: unos 20° en Botswana, unos 40° en España. Cuanto más bajo,
    más fácil meter un árbol o una silueta en el mismo encuadre. Para clavarlo: brújula del móvil hacia el polo y
    **un puño por cada 10° de latitud** con el brazo estirado por encima del horizonte (~10° cada
-   uno), o la realidad aumentada de PhotoPills (modo "Noche"). Con la
+   uno), o la realidad aumentada de PhotoPills (modo «Noche»). Con la
    cámara nivelada y el horizonte en el tercio bajo, el 11 mm abarca 71° de
    alto: el polo entra seguro. Las cuatro formas de encontrarlo — incluida
    la **prueba de giro** de 4 minutos con `Aj. temporiz. BULB` — están en
@@ -208,7 +212,7 @@ planificador sobre mapa.
 3. Ejecuta la receta y el enfoque a estrella de este capítulo, y las **10
    tomas para apilar** — con cielo de luna nueva es cuando el apilado más luce.
 4. Si el resplandor de las farolas mancha el cielo bajo, encuadra más alto o
-   inclúyelo asumido como "amanecer falso" naranja en el horizonte; al
+   inclúyelo asumido como «amanecer falso» naranja en el horizonte; al
    apilar, la extracción de fondo (*Background extraction*) de Siril
    ([edición](../retoques/09-noche.md#apilar-una-serie-fuera-de-luminar)) suaviza el degradado.
 5. Remata la noche en el mirador de la charca ([capítulo 7](07-fauna-de-noche.md)):
@@ -216,7 +220,7 @@ planificador sobre mapa.
 
 ## Elegir el sitio
 
-- **Lejos de las luces**: el mapa de contaminación lumínica, y en el viaje,
+- **Lejos de las luces**: el mapa de contaminación lumínica y, en un campamento,
   el rincón del campamento más alejado de las farolas.
 - **Con algo que contar**: un árbol, una roca o una construcción con perfil
   claro hacia donde estará la Vía Láctea o el polo, elegido **de día**.
@@ -236,7 +240,7 @@ planificador sobre mapa.
 Apoyado en una piedra o en un mini trípode, apuntando a **otra** parte del
 cielo, hace su foto astro de cuatro minutos y te deja además un
 mini-timelapse — sin que lo mires y sin robarte un solo ajuste de la Sony.
-Es la vía de "pon y olvida", y su receta completa está en
+Es la vía de «pon y olvida», y su receta completa está en
 [la guía del Pixel](../manejo-pixel-10-pro/README.md).
 
 ## Ejercicio (dos noches, aunque tu cielo sea malo)
@@ -245,19 +249,19 @@ No hace falta un cielo oscuro para entrenar lo que de verdad falla: el
 enfoque y el manejo a tientas.
 
 1. **La noche del enfoque** (basta un balcón). Monta el trípode, MR2, y
-   enfoca a la estrella más brillante con lupa + peaking hasta que sea un
+   enfoca a la estrella más brillante con lupa + *peaking* hasta que sea un
    punto. Cinta en el anillo. Repítelo **cinco veces** desenfocando entre
    medias, con el cronómetro: el objetivo es bajar de dos minutos.
 2. **La noche a oscuras.** Sin mirar la cámara: enciende, gira a MR2, activa
    `Verificac. luminosa`, dispara con temporizador y revisa el histograma. Todo
-   con frontal roja. En el viaje lo harás medio dormido y con frío.
+   con frontal roja. De viaje lo harás medio dormido y con frío.
 3. **Y una serie de verdad**: 60 tomas de 30 s con el intervalómetro
    apuntando a cualquier sitio, y apílalas en StarStaX. Aunque salgan cuatro
    estrellas, habrás hecho el flujo completo una vez.
 
 ## Por qué funciona
 
-- **f/1.8, o f/2.2–2.8 si hay "alitas".** Cada tercio de paso es luz, pero
+- **f/1.8, o f/2.2–2.8 si hay «alitas».** Cada tercio de paso es luz, pero
   las esquinas del 11 mm sufren primero (coma). Cerrar un poco y subir un paso
   de ISO suele salir a cuenta ([por qué funciona §8](../conceptos/09-por-que-funciona.md#8--los-objetivos-sin-marketing)).
 - **20 s, ISO 1600–3200.** El tiempo lo limita el giro de la Tierra (unos 16 s
@@ -279,9 +283,9 @@ enfoque y el manejo a tientas.
 
 - Lonely Speck, práctica de astrofotografía: <https://www.lonelyspeck.com/>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
-- Review del Sony E 11mm F1.8, con su comportamiento en las esquinas (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/>
+- Análisis del Sony E 11mm F1.8, con su comportamiento en las esquinas (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/>
 - Guía práctica de Vía Láctea en español: <https://capturetheatlas.com/es/como-fotografiar-la-via-lactea/>
-- Help Guide oficial de la a6700: <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700: <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Fundación Starlight (cielos oscuros protegidos en España): <https://fundacionstarlight.org/>
 - Mapa de contaminación lumínica: <https://www.lightpollutionmap.info/>
 

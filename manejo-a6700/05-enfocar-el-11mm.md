@@ -8,7 +8,7 @@
 
 > 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (cómo se entra en MENU y se vuelve atrás) · Te desbloquea: fotos nítidas con el Sony E 11 mm F1.8 en cualquier situación, y estrellas como puntos y no como bolas.
 
-**Qué resuelve.** El 11 mm enfoca solo de día sin que tengas que pensar. El problema llega de noche: el autofoco no engancha las estrellas, y el anillo de enfoque es **electrónico**, así que girarlo hasta el final **no garantiza** el infinito. Hay que enfocar **mirando**, con la lupa y el *peaking*. Esta guía lo deja configurado una vez y te da tres métodos: de día, a una estrella y a una luz lejana cuando no hay estrellas brillantes. Al final hay un ejercicio para hacer **esta misma noche** desde casa.
+**Qué resuelve.** El 11 mm enfoca solo de día sin que tengas que pensar. El problema llega de noche: el autofoco no engancha las estrellas, y el anillo de enfoque es **electrónico**, así que girarlo hasta el final **no garantiza** el infinito. Hay que enfocar **mirando**, con la lupa y el **peaking**. Esta guía lo deja configurado una vez y te da tres métodos: de día, a una estrella y a una luz lejana cuando no hay estrellas brillantes. Al final hay un ejercicio para hacer **esta misma noche** desde casa.
 
 ## Receta rápida
 
@@ -24,11 +24,11 @@
 
 ## El objetivo, en lo que importa para enfocar
 
-- **Interruptor AF/MF en el barrilete.** **Manda** sobre el `Modo de enfoque` del menú: si la cámara "no enfoca" o "no me deja enfocar a mano", mira primero el interruptor ([diales y botones](03-diales-y-botones.md)).
+- **Interruptor AF/MF en el barrilete.** **Manda** sobre el `Modo de enfoque` del menú: si la cámara «no enfoca» o «no me deja enfocar a mano», mira primero el interruptor ([diales y botones](03-diales-y-botones.md)).
 - **Botón de retención de foco** en el barrilete (de fábrica, `Retención enfoque`): mientras lo pulsas, el foco no se mueve.
 - **Anillo de enfoque electrónico.** Girarlo hasta el final no garantiza estar en el infinito: hay que enfocar mirando. La cinta adhesiva evita que lo gires sin querer, pero **no bloquea el foco**. Si cambias la batería o la cámara se apaga sola, compruébalo otra vez con la lupa (5 segundos).
 - **Sin estabilizador en el objetivo:** lo pone el IBIS de la cámara. En trípode, **SteadyShot OFF**.
-- **f/1.8** de apertura máxima, que se pone con la rueda de la cámara. Si las estrellas de las esquinas salen con "alitas", cierra a f/2.8 ([capítulo 10](10-astrofotografia.md)).
+- **f/1.8** de apertura máxima, que se pone con la rueda de la cámara. Si las estrellas de las esquinas salen con «alitas», cierra a f/2.8 ([capítulo 10](10-astrofotografia.md)).
 
 ## Prepara la cámara una vez (10 minutos, en casa)
 
@@ -70,7 +70,7 @@ Cómo se hace: f/8, enfoca con AF-ON a algo que esté a **~1 m** (una piedra, tu
 2. **Encuadra** con **C1** (`Verificac. luminosa`): la pantalla amplifica la escena y ves estrellas y horizonte.
 3. **Pulsa C3** (la lupa) o gira el anillo (con `Amplif. autom. MF` se amplía solo). `Verificac. luminosa` se apaga sola al abrir la lupa: es normal, ya has encuadrado.
 4. Lleva el recuadro a la **estrella más brillante** que veas y amplía al **máximo aumento**.
-5. Gira el anillo **despacio** hasta que la estrella sea el **punto más pequeño y fino posible**. Si se hincha, te has pasado: vuelve. El *peaking* lo confirma: la estrella "chispea" cuando está enfocada.
+5. Gira el anillo **despacio** hasta que la estrella sea el **punto más pequeño y fino posible**. Si se hincha, te has pasado: vuelve. El *peaking* lo confirma: la estrella «chispea» cuando está enfocada.
 6. **Cinta en el anillo** y no lo toques más.
 7. **Comprueba en una foto real:** 20 s, f/1.8, ISO 1600. En la revisión (▶), amplía una estrella al máximo. Si es un punto, ya lo tienes. Si es una bola, repite desde el paso 4.
 
@@ -91,7 +91,7 @@ Cielo de ciudad, bruma o nubes: no hay ninguna estrella que se vea en la lupa.
 | C1 no ilumina la pantalla | `Verificac. luminosa` solo funciona en foto, en P/A/S/M y con el objetivo en **MF** | Selector en Foto, dial en M, interruptor en MF |
 | La cámara no enfoca de día | Interruptor en **MF**, o estás pulsando el disparador en lugar de AF-ON | Interruptor en AF y enfoca con AF-ON |
 | El primer plano sale blando bajo las estrellas | Está a menos de ~4 m, o reenfocaste al objeto | Aléjate un paso y vuelve a enfocar a la estrella |
-| Estrellas de las esquinas con "alitas" | La apertura máxima (f/1.8) | Cierra a f/2.8 |
+| Estrellas de las esquinas con «alitas» | La apertura máxima (f/1.8) | Cierra a f/2.8 |
 | Estrellas como rayitas | La exposición fue demasiado larga, no es el foco | Baja de 20 s a 15 s ([capítulo 10](10-astrofotografia.md)) |
 
 ## Ejercicio para esta noche (20 minutos, desde casa)

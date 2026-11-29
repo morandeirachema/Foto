@@ -10,6 +10,16 @@
 
 Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo**. El detalle está en el historial de git; lo que queda por comprobar, en [PENDIENTES](PENDIENTES.md).
 
+## 30 de noviembre de 2026
+
+**Más profesional y más fácil de seguir** ([informe](informes/auditoria-de-estilo.md))
+- Los capítulos largos abren con **«En este capítulo»**: sus apartados, con enlace.
+- Las guías valen para cualquier salida: fuera las frases escritas para el viaje a Namibia, que queda solo para sus fotos medidas y la lección del JPEG.
+- Nada presentado como dato sin fuente: los Kelvin de los preajustes de Sony van como aproximados, y [el AF a fondo](manejo-a6700/17-af-y-exposicion-a-fondo.md) dice con qué se comprobó.
+- Tipografía y nombres coherentes: comillas «angulares», coma decimal, «Guía de ayuda», «análisis», extranjerismos en cursiva.
+- Las [fuentes de retoques](retoques/20-fuentes.md) por apartados, el nivel de cada capítulo en el [índice de retoques](retoques/README.md) y un [índice de los PDF](pdf/README.md).
+- Corregidos dos enlaces rotos en [`sources/`](sources/README.md).
+
 ## 29 de noviembre de 2026
 
 **Más fácil de usar** ([informe](informes/auditoria-de-facilidad.md))
@@ -52,7 +62,7 @@ Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo*
 
 - **Todo el repo en castellano**, y verificación de datos contra Skylum, Sony y las fuentes citadas ([informe](informes/verificacion-de-datos.md)).
 - Investigación sobre la edición de JPEG de safari, paisaje y noche ([informe](informes/edicion-jpeg-safari-paisaje-noche.md)), con lo medido en las 2.731 fotos del viaje.
-- La prueba "¿Me he pasado?" ([retoques 16.3](retoques/16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos)).
+- La prueba «¿Me he pasado?» ([retoques 16.3](retoques/16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos)).
 - Documentación solo para macOS.
 - Nueva sección [manejo del Pixel 10 Pro](manejo-pixel-10-pro/README.md).
 

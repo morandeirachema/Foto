@@ -38,14 +38,14 @@ La a6700 y sus objetivos. Cada prueba dice qué mirar; si no coincide con la gu�
 - [ ] **Firmware:** anota la versión instalada y compárala con la última de la web de Viltrox.
 - [ ] Asigna **`Alter. select. AF/MF`** a un botón libre (no C1 ni C3) y anota cuál: lo pongo en la guía.
 - [ ] **Prueba de aceptación** del AF: 20 fotos a una persona que camina hacia ti a f/1.7 y otras 20 a f/2.8. ¿Cuántas tienen el ojo nítido al 100 %?
-- [ ] **Una noche de estrellas** a f/1.7 y a f/2.8, 10–13 s: ¿las estrellas de las esquinas salen redondas o con "alitas"?
+- [ ] **Una noche de estrellas** a f/1.7 y a f/2.8, 10–13 s: ¿las estrellas de las esquinas salen redondas o con «alitas»?
 - [ ] ¿Tiene alguna junta de goma en la montura? Las fuentes se contradicen sobre el sellado.
 
 ### Calle y enfoque por zonas
 
 - [ ] **El enfoque por zonas con el Viltrox:** pon la zona a 3 m con AF-ON, apaga y enciende la cámara, y amplía una foto de prueba. ¿Conserva la distancia o hay que volver a ponerla? ([calle](manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)). La guía, por prudencia, dice que la vuelvas a poner.
 - [ ] **El enfoque por zonas en AF-C:** con MR1 cargada (AF-C) y sin pulsar AF-ON, ¿se queda el foco quieto al disparar con el disparador? Debería, con `AF c/obturador` desactivado; compruébalo con 10 fotos a algo que pasa.
-- [ ] **La distancia de enfoque en pantalla:** al girar el anillo en MF con el 11 mm o con el Viltrox, ¿muestra la a6700 una escala o un número de distancia? Si lo hace, poner la hiperfocal es más fácil que con "un paso = 0,75 m" ([óptica §5](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
+- [ ] **La distancia de enfoque en pantalla:** al girar el anillo en MF con el 11 mm o con el Viltrox, ¿muestra la a6700 una escala o un número de distancia? Si lo hace, poner la hiperfocal es más fácil que con «un paso = 0,75 m» ([óptica §5](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)).
 - [ ] **Obturador electrónico en la calle:** una foto de un coche o de una bici que pasa, con el electrónico y con el mecánico. ¿Sale torcida con el electrónico? Con eso se ajusta la recomendación de la receta.
 
 ### Time-lapse
@@ -55,7 +55,7 @@ La a6700 y sus objetivos. Cada prueba dice qué mirar; si no coincide con la gu�
 
 ### Soportes
 
-- [ ] **La prueba de los tres soportes** (GorillaPod, trípode y bean bag) de [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md#ejercicio-una-tarde): ¿qué tiempo aguanta cada uno sin moverse?
+- [ ] **La prueba de los tres soportes** (GorillaPod, trípode y *bean bag*) de [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md#ejercicio-una-tarde): ¿qué tiempo aguanta cada uno sin moverse?
 
 ### Las capturas de los menús
 
@@ -66,7 +66,7 @@ La a6700 y sus objetivos. Cada prueba dice qué mirar; si no coincide con la gu�
 ### Luminar
 
 - [ ] **Versión exacta** (menú Luminar → Acerca de) y **tipo de licencia**. Las herramientas *Improved* (Crop AI, Atmosphere AI, GenExpand) requieren 1.29.0 o posterior y una licencia que las incluya.
-- [ ] **Luminar, Transform con JPEG:** abre un JPEG y mira si en **Develop** aparece la sección **Transform** (**Vertical**, **Horizontal**, **Aspect**). Skylum dice que los controles de Develop cambian entre RAW y no RAW, y no aclara este ([retoques 8.4](retoques/08-paisaje.md#84-ciudad-calle-y-arquitectura)). Si no aparece, la guía dejará solo **Crop AI → Straighten** y "cámara a nivel".
+- [ ] **Luminar, Transform con JPEG:** abre un JPEG y mira si en **Develop** aparece la sección **Transform** (**Vertical**, **Horizontal**, **Aspect**). Skylum dice que los controles de Develop cambian entre RAW y no RAW, y no aclara este ([retoques 8.4](retoques/08-paisaje.md#84-ciudad-calle-y-arquitectura)). Si no aparece, la guía dejará solo **Crop AI → Straighten** y «cámara a nivel».
 - [ ] Herramienta **Color → HSL**: ¿qué colores aparecen? La documentación de Skylum no los enumera ([retoques, paso 7](retoques/04-flujo-base.md)).
 - [ ] **Exportar**: ¿qué opciones salen en *Color Space*? ¿Hay alguna opción para quitar metadatos o la ubicación GPS? ([retoques, 13](retoques/13-exportar.md))
 - [ ] Para el futuro con RAW: ¿abre Luminar los **`.ARW` comprimidos sin pérdida** de la a6700? Prueba con la foto de la sección 1.
@@ -133,7 +133,7 @@ Lo que solo tú sabes o decides.
 
 ### Decisiones
 
-- [ ] ¿Traigo las guías **"después del viaje"** de a6700-namibia (el archivo y la selección: copias 3-2-1, criba en dos pasadas, las 20 finales)?
+- [ ] ¿Traigo las guías **«después del viaje»** de a6700-namibia (el archivo y la selección: copias 3-2-1, criba en dos pasadas, las 20 finales)?
 - [ ] ¿Escribo un capítulo de **Luminar con RAW** para las próximas salidas? (Depende de que Luminar abra el `.ARW`: sección 3.)
 - [ ] ¿Añado el **Viltrox** a la [chuleta](manejo-a6700/22-chuleta.md)? Tiene que seguir cabiendo en una cara.
 - [ ] Hay 81 enlaces que llevan a **a6700-namibia** para guías no copiadas. ¿Mantienes ese repo publicado, o traigo lo que te interese?

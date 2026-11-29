@@ -22,8 +22,8 @@ demás.
 Los grandes de la fauna (Lanting, van Oosten, Brandt, Nichols, du Toit)
 trabajan en sitios muy distintos y convergen en lo mismo:
 
-1. **La foto se planifica antes de que ocurra.** Van Oosten: "la mayoría de
-   mis fotos de Namibia las he previsualizado en casa". Tu versión: una lista
+1. **La foto se planifica antes de que ocurra.** Van Oosten: «la mayoría de
+   mis fotos de Namibia las he previsualizado en casa». Tu versión: una lista
    de tomas para cada destino (qué animal, qué gesto, qué luz), repasada cada
    noche, y el plan por luz y hora de abajo decidido la víspera.
 2. **Volumen en el momento bueno.** Lanting disparó 321 tomas a los mismos árboles
@@ -32,7 +32,7 @@ trabajan en sitios muy distintos y convergen en lo mismo:
 3. **Retrato, no solo acción** (Brandt): espera el momento en que el animal
    se queda **quieto y solemne** — la mirada sostenida vale más que cien
    fotos bebiendo. Y dispara **a la altura de su ojo** o más bajo.
-4. **Paciencia como técnica**: los "elefantes fantasma" de Christopher Rimmer
+4. **Paciencia como técnica**: los «elefantes fantasma» de Christopher Rimmer
    salieron de observar la manada dos semanas y esperar a que terminara su
    baño de barro de la tarde. La foto era estar allí.
 
@@ -95,7 +95,7 @@ lo que cambia es dónde está **el agua** y dónde está **la luz**:
 4. **El mediodía no se tira**: luz dura sobre un suelo claro es **clave alta en
    blanco y negro**. Mide, compensa **+2/3 a +1** (el medidor oscurece lo
    blanco), deja el fondo blanco puro y convierte en edición ([flujo B/N](../retoques/06-herramientas-avanzadas.md#66-black--white-essentials)).
-   El "defecto" del mediodía se vuelve estilo.
+   El «defecto» del mediodía se vuelve estilo.
 5. **Contraluz con polvo o con agua al atardecer**: sol detrás del animal,
    −1 EV, y el polvo en suspensión o las gotas se encienden doradas.
 

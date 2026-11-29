@@ -6,7 +6,11 @@
 
 # 4. Configuración básica de la Sony a6700
 
-> 🔵 **Básico** · Da por sabido: los capítulos 1 y 2 · Te desbloquea: dejar la cámara lista para el viaje y no volver a configurarla.
+> 🔵 **Básico** · Da por sabido: los capítulos 1 y 2 · Te desbloquea: dejar la cámara lista para cualquier salida y no volver a configurarla.
+
+<!-- indice -->
+**En este capítulo:** [Firmware](#firmware) · [Ajustes generales recomendados](#ajustes-generales-recomendados) · [Enfoque con el pulgar](#enfoque-con-el-pulgar-back-button-focus) · [Los diales: intercámbialos antes que nada](#los-diales-intercámbialos-antes-que-nada) · [Otros botones útiles](#otros-botones-útiles) · [Memorias del dial: MR1 y MR2](#memorias-del-dial-mr1-y-mr2) · [Una sola tarjeta: el plan de copias](#una-sola-tarjeta-el-plan-de-copias) · [Si la cámara está en inglés](#si-la-cámara-está-en-inglés) · [Ejercicio](#ejercicio-una-tarde-en-casa) · [Si algo no cuadra…](#si-algo-no-cuadra) · [Referencias](#referencias)
+<!-- /indice -->
 
 > **Todos los ajustes con su ruta exacta de menú, fauna y noche en dos
 > columnas**: [la referencia de ajustes](19-ajustes-a6700.md).
@@ -17,17 +21,17 @@
 > cómo se reasigna un botón—, el [capítulo 2](02-menus-y-primer-dia.md) es
 > el mapa: este capítulo lo da por sabido.
 
-El objetivo es poder cambiar entre "modo safari" y "modo astro" girando el
+El objetivo es poder cambiar entre «modo safari» y «modo astro» girando el
 dial a las memorias **1/2 (MR)**, sin bucear en menús de noche o con un león
 delante.
 
 ## Firmware
 
 Actualiza al firmware más reciente desde la página de soporte de Sony:
-<https://www.sony.es/electronics/support> (busca "ILCE-6700" o "a6700"). Los
+<https://www.sony.es/electronics/support> (busca «ILCE-6700» o «a6700»). Los
 dos objetivos también tienen firmware, y al ser Sony se actualizan **con el
 objetivo montado en la cámara**, conectándola al ordenador por USB con el
-actualizador de la misma web de soporte (busca "SEL11F18" y "SEL70350G").
+actualizador de la misma web de soporte (busca «SEL11F18» y «SEL70350G»).
 El 70-350 es **prestado**: su dueño ya dio permiso para actualizar el suyo.
 El **Viltrox 25 mm** no se actualiza desde Sony: tiene un puerto **USB-C** en
 la montura para su firmware ([su guía](16-viltrox-25mm.md)).
@@ -71,7 +75,7 @@ al arbusto, es oro. Practícalo en casa hasta que sea automático.
 ## Los diales: intercámbialos antes que nada
 
 De fábrica, en M, el **dial delantero mueve la apertura** y el trasero la
-velocidad. Todo este repo dice "obturación = rueda delantera", porque es lo
+velocidad. Todo este repo dice «obturación = rueda delantera», porque es lo
 que tocas en el safari y el índice es el dedo rápido. Así que:
 `MENU → Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` →
 **`Dial frontal` = `Velocidad obturador`** y **`Dial trasero` = `Abertura`**.
@@ -144,7 +148,7 @@ así que la segunda copia es el **volcado de cada noche** al MacBook (con el
 lector UHS-II, y al SSD si lo llevas), y las tarjetas llenas **no se
 reutilizan** mientras haya otra con hueco: volcadas y comprobadas, son la
 otra copia. Compra la tarjeta rápida (**UHS-II**, V60 va sobrada) para que
-las ráfagas en RAW no se atasquen. El sistema completo de copias del viaje
+las ráfagas en RAW no se atasquen. El sistema completo de copias fuera de casa
 está en la [guía de logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
 
 ## Si la cámara está en inglés
@@ -191,7 +195,7 @@ Este capítulo se aprueba con la cámara en la mano, no leyéndolo:
 
 **Aprobado cuando**: cada valor que dicta el visor coincide con la tabla,
 el cambio de memoria te sale en menos de cinco segundos a ciegas, y no
-vuelves a tocar el menú hasta el viaje. (Los ejercicios 1–10 de
+vuelves a tocar el menú antes de salir. (Los ejercicios 1–10 de
 [qué practicar con el 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md) son la versión
 larga de esto.)
 
@@ -200,16 +204,16 @@ larga de esto.)
 | Problema | Solución |
 |---|---|
 | No encuentro un ajuste en los menús | Botón **Fn**: casi todo lo del día a día está en esa pantalla, editable |
-| Cambié algo en MR1/MR2 y al volver ha desaparecido | Es su diseño: las memorias recuperan lo GUARDADO. Para hacer fijo un cambio, vuelve a guardar (`Mem. ajustes cám`) |
+| Cambié algo en MR1/MR2 y al volver ha desaparecido | Es su diseño: las memorias recuperan lo **guardado**. Para hacer fijo un cambio, vuelve a guardar (`Mem. ajustes cám`) |
 | AF-ON no enfoca tras configurar el pulgar | Revisa los dos pasos: `AF c/obturador` = Desactivar y la asignación de AF-ON sin tocar |
-| El estabilizador "flota" o emborrona | SteadyShot ON sobre trípode: apágalo (en el menú con el 11 mm y el Viltrox; con el 70-350 manda solo el interruptor OSS del objetivo) |
-| Un objetivo "no enfoca" de repente | Su interruptor **AF/MF** se movió en la mochila: los dos lo llevan en el barrilete |
+| El estabilizador «flota» o emborrona | SteadyShot ON sobre trípode: apágalo (en el menú con el 11 mm y el Viltrox; con el 70-350 manda solo el interruptor OSS del objetivo) |
+| Un objetivo «no enfoca» de repente | Su interruptor **AF/MF** se movió en la mochila: los dos lo llevan en el barrilete |
 | El visor no se enciende al acercar el ojo | La pantalla está desplegada hacia ti o el selector visor/pantalla está en manual: pliégala o ponlo en Auto |
 | El menú está en inglés y me pierdo | La tabla de traducción de arriba; o `Menu → Language → Español` |
 
 ## Referencias
 
-- Help Guide oficial de la a6700 (manual completo en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (manual completo en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Soporte oficial Sony (firmware y manuales): <https://www.sony.es/electronics/support>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
 - Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G), ficha oficial: <https://www.sony.es/lenses/products/sel70350g>

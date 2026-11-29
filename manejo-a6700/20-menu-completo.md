@@ -6,14 +6,18 @@
 
 # 20. El menú completo de la a6700 — pestaña a pestaña, con tu valor
 
-> 🟢 **Iniciación** · Da por sabido: nada (el [capítulo 2](02-menus-y-primer-dia.md) enseña a moverse; aquí basta con saber que MENU abre y vuelve atrás) · Te desbloquea: saber qué es **cada** línea del menú, cuáles importan en este viaje y cuáles puedes ignorar sin culpa.
+> 🟢 **Iniciación** · Da por sabido: nada (el [capítulo 2](02-menus-y-primer-dia.md) enseña a moverse; aquí basta con saber que MENU abre y vuelve atrás) · Te desbloquea: saber qué es **cada** línea del menú, cuáles importan para las recetas y cuáles puedes dejar como vienen.
 
-[La referencia de ajustes](19-ajustes-a6700.md) recoge los ajustes que **usa**
-este viaje, con su valor de fauna y de noche. Esta página es lo contrario: el
+<!-- indice -->
+**En este capítulo:** [La receta rápida: las 15 líneas que hay que cambiar sí o sí](#la-receta-rápida-las-15-líneas-que-hay-que-cambiar-sí-o-sí) · [Cómo leer las tablas](#cómo-leer-las-tablas) · [El mapa: ocho pestañas y sus grupos](#el-mapa-ocho-pestañas-y-sus-grupos) · [Pestaña Principal](#pestaña-principal) · [Pestaña Toma](#pestaña-toma) · [Pestaña Exposición/color](#pestaña-exposicióncolor) · [Pestaña Enfoque](#pestaña-enfoque) · [Pestaña Reproducc.](#pestaña-reproducc) · [Pestaña Red](#pestaña-red) · [Pestaña Ajustes](#pestaña-ajustes) · [Pestaña Mi Menú](#pestaña-mi-menú) · [Si algo no cuadra…](#si-algo-no-cuadra) · [Ejercicio: el repaso del menú](#ejercicio-el-repaso-del-menú-una-tarde-en-casa) · [Referencias](#referencias)
+<!-- /indice -->
+
+[La referencia de ajustes](19-ajustes-a6700.md) recoge los ajustes que **usan**
+las recetas, con su valor de fauna y de noche. Esta página es lo contrario: el
 menú **entero**, pestaña a pestaña y grupo a grupo, tal como aparece en la
 cámara con el selector en **Foto**. Cada línea lleva una frase de qué hace y
-**qué valor le das tú**. Cuando el valor es "no lo toques", es que no pinta
-nada en tus fotos: puedes pasar de largo.
+**qué valor le das tú**. Cuando el valor es «no lo toques», no afecta a
+tus fotos: puedes seguir sin leerla.
 
 > ✅ Las rutas de esta página pasaron una auditoría independiente el 3 de
 > noviembre de 2026: [verificación de los menús](21-verificacion-de-menus.md),
@@ -22,7 +26,7 @@ nada en tus fotos: puedes pasar de largo.
 Todos los nombres están copiados de la **Guía de ayuda oficial de Sony en
 español** (auditoría de octubre de 2026, página por página). Salen
 **abreviados como en la pantalla** (`Calid. img/grab.`, `Ajust dif imgs fij/víd`):
-así los vas a leer en la cámara, no los "corrijas". Sony no publica los
+así los vas a leer en la cámara, no los «corrijas». Sony no publica los
 valores de fábrica en la Guía, así que la columna es **tu valor**, no el de
 fábrica.
 
@@ -42,7 +46,7 @@ Si solo tienes media hora, cambia esto y olvídate del resto de la página:
 | 8 | `Enfoque → [AF/MF] → [AF c/obturador]` | **Desactivar** | Enfoque con el pulgar (AF-ON) |
 | 9 | `Enfoque → [AF/MF] → [Iluminador AF]` | **Desactivar** | Esa luz naranja en una charca nocturna espanta animales y vecinos |
 | 10 | `Ajustes → [Personal. operac.] → [Ajust dif imgs fij/víd]` | **Las 8 casillas marcadas** | Sin esto, el 1/50 del vídeo aparece en tus fotos |
-| 11 | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = velocidad, dial trasero = abertura** | De fábrica es al revés, y todo el repo dice "rueda delantera = obturación" ([diales y botones](03-diales-y-botones.md)) |
+| 11 | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = velocidad, dial trasero = abertura** | De fábrica es al revés, y todo el repo dice «rueda delantera = obturación» ([diales y botones](03-diales-y-botones.md)) |
 | 12 | `Ajustes → [Opción de visual.] → [Rev.automática]` | **Desactivar** | Te tapa el visor justo cuando la escena sigue |
 | 13 | `Ajustes → [Opción de visual.] → [Visual. tomas rest.]` | **Mostrar siempre** | Ves cuántas fotos te quedan en el búfer antes de que la ráfaga se atasque |
 | 14 | `Ajustes → [Opción sonido] → [Señales audio]` | **Desactivar** | Silencio en charcas y miradores |
@@ -50,13 +54,13 @@ Si solo tienes media hora, cambia esto y olvídate del resto de la página:
 
 Y al acabar, guarda todo en la tarjeta como copia:
 `Ajustes → [Rest/guard ajust] → [Guard./carg. ajustes] → Guardar` (abajo,
-en "Ajustes").
+en «Ajustes»).
 
 ## Cómo leer las tablas
 
 - **Ruta**: `MENU → pestaña → [grupo] → [ajuste]`. Las tablas van por grupo,
-  así que la ruta completa es "la pestaña del título + el grupo de la tabla".
-- **Tu valor**: lo que se pone para el viaje. **Fauna** = la memoria MR1;
+  así que la ruta completa es «la pestaña del título + el grupo de la tabla».
+- **Tu valor**: el de las recetas de esta guía. **Fauna** = la memoria MR1;
   **noche** = charca o MR2; los detalles por escena, en la
   [referencia de ajustes](19-ajustes-a6700.md).
 - 🎥 = solo existe en vídeo; ⚠️ = se lleva por delante otra cosa (lo dice la
@@ -66,8 +70,8 @@ en "Ajustes").
 
 ## El mapa: ocho pestañas y sus grupos
 
-En **amarillo**, los grupos donde vas a tocar algo para este viaje; los
-demás existen, pero puedes pasar de largo.
+En **amarillo**, los grupos donde vas a tocar algo; los demás existen, pero
+puedes dejarlos como vienen.
 
 ```mermaid
 flowchart LR
@@ -157,7 +161,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca en el viaje**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
 | `Recuper. BD imág` | Repara el índice de la tarjeta si la cámara dice que algo no cuadra | Solo si sale un aviso de base de datos |
 | `Ver info soporte` | Cuántas fotos y minutos de vídeo caben en lo que queda | **Mírala en el volcado de cada noche**: te dice cuánto aguanta la tarjeta mañana |
 
@@ -234,7 +238,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Aj. temporiz. BULB` | En BULB, expone un tiempo fijo (2–900 s) | Solo si haces exposiciones de más de 30 s (no hace falta en este viaje) |
+| `Aj. temporiz. BULB` | En BULB, expone un tiempo fijo (2–900 s) | Solo si haces exposiciones de más de 30 s (estelas largas y BULB; ver el [capítulo 12](12-estelas-de-trafico.md)) |
 | `ISO` | La sensibilidad (ISO 50–102400; de fábrica ISO AUTO va de 100 a 6400) | **Fauna**: ISO AUTO con máximo **12800** (derecha sobre ISO AUTO → `ISO AUTO máximo`). **Charca**: 6400 fijo. **Astro**: 1600. También en la flecha derecha de la rueda |
 | `Límite rango ISO` | Limita el ISO **manual** | No lo toques |
 | `ISO AUTO VO mín.` | Velocidad a partir de la que sube el ISO (solo en P y A) | No lo toques: en M decides tú la velocidad |
@@ -245,7 +249,7 @@ de la primera foto del día: si algo no cuadra con la
 |---|---|---|
 | `Compensar exp.` | Aclara u oscurece: **±5 EV en foto, ±2 EV en vídeo**. En M solo funciona con ISO AUTO | La usas a diario; vive en la flecha inferior de la rueda |
 | `Paso exposición` | Pasos de 1/3 o 1/2 | **0,3 EV** (tercios, como en todas las recetas) |
-| `Ajuste están. exp.` | Desplaza lo que la cámara considera "bien expuesto" | **No lo toques nunca**: falsea todas las recetas sin avisar |
+| `Ajuste están. exp.` | Desplaza lo que la cámara considera «bien expuesto» | **No lo toques nunca**: falsea todas las recetas sin avisar |
 
 ### [Medición]
 
@@ -276,7 +280,7 @@ en las charcas el flash está prohibido de todas formas.
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Opt. gama diná.` | DRO: aclara sombras por zonas en el JPEG | **Desactivar** |
-| `Aspecto creativo` | El "estilo" del JPEG (ST, PT, VV, BW…) | **ST**. Solo toca al JPEG y a la pantalla |
+| `Aspecto creativo` | El «estilo» del JPEG (ST, PT, VV, BW…) | **ST**. Solo toca al JPEG y a la pantalla |
 | `Perfil de imagen` | Curvas de vídeo (PP1–PP11, S-Log3, HLG) | **Desactivar** |
 | `Efecto piel suave` | Suaviza la piel de las caras | **Desactivar** |
 
@@ -357,7 +361,7 @@ en las charcas el flash está prohibido de todas formas.
 | `[Selección/nota]` | `Proteger` | Blinda fotos contra el borrado | Las dos o tres irrepetibles |
 | | `Valoración` | Estrellas de 1 a 5 | Las **3 del día**, con tres estrellas |
 | | `Ajust. val.(tecl. pers)` | Qué estrellas recorre el botón de valorar | Marca solo **★★★**: una pulsación y listo |
-| `[Borrar]` | `Borrar` · `Borrar puls. 2 vec.` · `Confirm.Borrar` | Borrado y su confirmación | `Borrar puls. 2 vec.` en **Desac.** y `Confirm.Borrar` en **1° "Cancelar"**: en este viaje no se borra en cámara |
+| `[Borrar]` | `Borrar` · `Borrar puls. 2 vec.` · `Confirm.Borrar` | Borrado y su confirmación | `Borrar puls. 2 vec.` en **Desac.** y `Confirm.Borrar` en **1° «Cancelar»**: en esta guía no se borra en cámara |
 | `[Editar]` | `Recortar` · `Rotar` · `Toma fotográfica` | Editar en cámara (no funciona con RAW) | No lo toques |
 | `[Visualización]` | `Repr. cont. interv.` · `Veloc. repr. interv` · `Diapositivas` | Reproducir seguido una serie de intervalos o un pase | `Repr. cont. interv.` es **un timelapse instantáneo** de tu serie de star trails: compruébala ahí antes de recoger |
 | `[Opción reprod.]` | `Índice imágenes` | 9 o 30 miniaturas | **9** |
@@ -375,7 +379,7 @@ en las charcas el flash está prohibido de todas formas.
 |---|---|---|
 | `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
 | `[Transmitir]` | La cámara como webcam por USB | No lo toques |
-| `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (no hay red en el viaje) |
+| `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (de viaje no suele haber red, y gasta batería) |
 | `[Wi-Fi]` · `[Bluetooth]` · `[LAN con cable]` · `[USB-LAN/c. con.]` | Conexiones | Bluetooth y wifi **apagados** salvo cuando uses Creators' App |
 | `[Opción de red]` | **`Modo avión`**, nombre del dispositivo, certificados, autenticación, `Restablecer conf. red` | `Modo avión` en **Activar** en el avión, y cuando quieras ahorrar batería |
 
@@ -399,7 +403,7 @@ desde Creators' App por Bluetooth, si lo activas allí.
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Restablecer ajuste` | `Reponer ajustes de cámara` (los de toma) o `Inicializar` (todo) | Antes de configurar desde cero. **Ninguno borra fotos** |
-| `Guard./carg. ajustes` | Guarda tu configuración en la tarjeta (hasta 10) o la carga | **Guardar** al terminar de configurar, y copia el archivo de la tarjeta al móvil o al SSD: si algo se desconfigura en el viaje, lo recuperas en un minuto con `Cargar` |
+| `Guard./carg. ajustes` | Guarda tu configuración en la tarjeta (hasta 10) o la carga | **Guardar** al terminar de configurar, y copia el archivo de la tarjeta al móvil o al SSD: si algo se desconfigura fuera de casa, lo recuperas en un minuto con `Cargar` |
 
 ### [Personal. operac.]
 
@@ -475,7 +479,7 @@ desde Creators' App por Bluetooth, si lo activas allí.
 |---|---|---|
 | `Modo conexión USB` | Qué hace la cámara al conectarla | No lo toques: el volcado se hace con el **lector**, no con la cámara |
 | `Ajuste USB LUN` | Compatibilidad | No lo toques |
-| `Alimentación USB` | Alimentar la cámara por USB | **Activar**: con el power bank la cámara aguanta una serie larga de astro |
+| `Alimentación USB` | Alimentar la cámara por USB | **Activar**: con el *power bank* la cámara aguanta una serie larga de astro |
 
 ### [Salida externa]
 
@@ -489,7 +493,7 @@ para monitores y grabadores externos. **No lo toques.**
 | `Modo luz de vídeo` | Para una luz LED de Sony | No lo toques |
 | `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/limpieza-en-campo.md)) |
 | `Asign. auto. píxeles` | Mapeo automático de píxeles calientes al apagar | **Activar** |
-| `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y en el viaje si aparecen puntos de color fijos en las fotos de noche |
+| `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y durante el viaje si aparecen puntos de color fijos en las fotos de noche |
 | `Versión` | Firmware del cuerpo y del objetivo montado | Compruébalo con cada objetivo antes de un viaje ([capítulo 4](04-configuracion-basica.md)) |
 | `Mostr. núm. de serie` | El número de serie | **Fotografíalo** para el seguro |
 
@@ -525,8 +529,8 @@ Los siete que valen la pena: `Sens. Seguim. AF`, `Dest. reconocim.`,
 ## Ejercicio: el repaso del menú (una tarde, en casa)
 
 1. Abre esta página al lado de la cámara y recorre las pestañas **en orden**,
-   grupo a grupo. Cada línea con un valor en **negrita**, ponla; cada "no lo
-   toques", léela y pasa.
+   grupo a grupo. Cada línea con un valor en **negrita**, ponla; cada «no lo
+   toques», léela y pasa.
 2. Para cada línea que no entiendas, pulsa **C3** con ella seleccionada y lee
    la Guía en la cámara.
 3. Haz la **receta rápida** entera y guarda con `Guard./carg. ajustes →

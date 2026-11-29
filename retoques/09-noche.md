@@ -22,7 +22,7 @@ La fotografía nocturna es la que **más sufre en JPEG**: mucho ruido, sombras m
 **Qué evitar de noche:**
 - **Sky Enhancer AI:** no está pensado para cielos nocturnos.
 - **Dehaze en toda la foto:** dispara el ruido y la dominante.
-- **Structure AI en toda la foto y Details altos:** convierten el ruido en "estrellas falsas".
+- **Structure AI en toda la foto y Details altos:** convierten el ruido en «estrellas falsas».
 
 ## 9.2. Cielo estrellado y Vía Láctea
 
@@ -92,7 +92,7 @@ Sequator, que citan muchas guías, solo existe para Windows ([lo dice su página
 4. Guarda el resultado como **TIFF de 16 bits**.
 5. Añade ese TIFF al catálogo de Luminar (admite TIFF de 8 y 16 bits) y edítalo con los pasos de esta sección. Notarás que Noiseless AI casi no hace falta.
 
-Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida incluso en concursos de fotografía de paisaje natural ([normas de los NLPA](https://www.naturallandscapeawards.com/rules/)). Si enseñas la foto, basta con decir "apilado de 10 tomas".
+Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida incluso en concursos de fotografía de paisaje natural ([normas de los NLPA](https://www.naturallandscapeawards.com/rules/)). Si enseñas la foto, basta con decir «apilado de 10 tomas».
 
 ## 9.3. Luces artificiales (lodge, campamento, ciudad)
 
@@ -105,7 +105,7 @@ Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida
 
 ### Animales en una charca iluminada con focos
 
-Es el caso más difícil del viaje: ISO muy alto (hasta 12800), todo teñido de **naranja** por el foco y el fondo negro. **Un color neutro no se puede recuperar de un JPEG así**: bajo esa luz casi toda la información está en el canal rojo y **el canal azul está vacío** (medido en una foto del viaje: rojo 179, verde 65 y azul 1 sobre el elefante). Esto es criterio de esta guía (no hay tutoriales de referencia para este caso), así que pruébalo con una foto y ajusta:
+Es el caso más difícil de las fotos del viaje: ISO muy alto (hasta 12800), todo teñido de **naranja** por el foco y el fondo negro. **Un color neutro no se puede recuperar de un JPEG así**: bajo esa luz casi toda la información está en el canal rojo y **el canal azul está vacío** (medido en una foto del viaje: rojo 179, verde 65 y azul 1 sobre el elefante). Esto es criterio de esta guía (no hay tutoriales de referencia para este caso), así que pruébalo con una foto y ajusta:
 
 1. **Descarta primero las movidas.** Casi todas las fotos de la charca se hicieron por debajo de 1/60 s: un animal que se mueve sale borroso, y eso no tiene arreglo.
 2. **Mira los canales** en el histograma (sección 1.3). Verás el azul pegado a la izquierda: por eso no hay color neutro que recuperar. Si el rojo toca el borde derecho, no subas la exposición ni la saturación.
@@ -133,7 +133,7 @@ Es el caso más difícil del viaje: ISO muy alto (hasta 12800), todo teñido de 
 
 ## 9.6. Hora azul y crepúsculo
 
-El mejor momento para la "foto nocturna" con JPEG suele ser **antes** de la noche cerrada, cuando el cielo aún tiene luz azul y el ruido es mucho menor.
+El mejor momento para la «foto nocturna» con JPEG suele ser **antes** de la noche cerrada, cuando el cielo aún tiene luz azul y el ruido es mucho menor.
 - Balance de blancos: deja el azul.
 - **Highlights** −30 en las luces artificiales; **Shadows** +10 a +20.
 - Ruido: a menudo basta con **Denoise** (Luminosity Denoise +10 a +20, Color Denoise +20 a +30).

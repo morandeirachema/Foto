@@ -16,7 +16,7 @@ Hasta ahora, cada ajuste cambiaba **toda** la foto. Este capítulo enseña a cam
 
 **La idea.** Una foto son millones de píxeles, y cada uno tiene un brillo y un color. Un ajuste global cambia todos los píxeles por igual. Un ajuste local cambia solo los píxeles de una zona y deja el resto como estaba.
 
-**La máscara.** Para decirle a Luminar qué zona cambiar se usa una **máscara**: un "mapa" del tamaño de la foto que indica, píxel a píxel, cuánto efecto recibe cada uno.
+**La máscara.** Para decirle a Luminar qué zona cambiar se usa una **máscara**: un «mapa» del tamaño de la foto que indica, píxel a píxel, cuánto efecto recibe cada uno.
 - Donde la máscara está **llena**, el ajuste se aplica entero.
 - Donde está **vacía**, no se aplica nada.
 - En el **borde** de la máscara hay una zona de transición en la que el efecto va de entero a nada. Ese borde suave es lo que hace que el retoque no se note.
@@ -28,7 +28,7 @@ Luminar enseña la máscara como una **capa roja translúcida** sobre la foto: r
 - **En un JPEG el margen es pequeño** ([sección 1.1](01-conceptos-basicos.md)): si aclaras mucho una sombra, aparece el **ruido** que estaba escondido en lo oscuro, y en zonas lisas (cielo, piel) pueden aparecer **bandas**. Lo que está completamente negro o completamente blanco **no tiene detalle que rescatar**: solo se vuelve gris.
 - **Por qué funciona para la mirada:** el ojo del espectador va primero a lo más claro y contrastado ([sección 1.7](01-conceptos-basicos.md)). Aclarar un poco el sujeto y oscurecer un poco el fondo **dirige la mirada** sin que nadie note que has tocado nada.
 
-**La regla de oro:** cambios **pequeños**. Si al comparar con el original (**`\`**) el retoque "salta a la vista", es demasiado.
+**La regla de oro:** cambios **pequeños**. Si al comparar con el original (**`\`**) el retoque «salta a la vista», es demasiado.
 
 ## 5.2. Cómo funcionan las máscaras en Luminar
 
@@ -46,7 +46,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 - **Dodge & Burn** para aclarar u oscurecer zonas **pintando** (5.4 a 5.6). No necesita máscara: el pincel es la máscara.
 - **Otras herramientas, cada una con su máscara**, para lo demás: textura del sujeto, color del fondo, etc. (5.7).
 
-> **¿Se puede añadir Develop dos veces, cada una con su máscara?** La documentación de Skylum dice que sí: en la pestaña **Edits** "puedes añadir la misma herramienta más de una vez", y al hablar de capas, "varias veces y con máscaras distintas". Lo que **no explica son los pasos**. Compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Si se puede, es la forma más precisa de aclarar u oscurecer una zona seleccionada con Mask AI u Object Select AI. Si no, usa los métodos de este capítulo.
+> **¿Se puede añadir Develop dos veces, cada una con su máscara?** La documentación de Skylum dice que sí: en la pestaña **Edits** «puedes añadir la misma herramienta más de una vez», y al hablar de capas, «varias veces y con máscaras distintas». Lo que **no explica son los pasos**. Compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Si se puede, es la forma más precisa de aclarar u oscurecer una zona seleccionada con Mask AI u Object Select AI. Si no, usa los métodos de este capítulo.
 
 **Los tipos de máscara:**
 
@@ -57,10 +57,10 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 | **Linear Gradient** | **`G`** | Arrastras un degradado: líneas superior e inferior para la transición, punto central para moverlo; arrastra justo fuera del punto para rotarlo | Cielo o suelo con horizonte recto |
 | **Mask AI** | **`A`** | Eliges categorías: personas, cielo, edificios, vehículos, agua, plantas, montañas, suelo natural, suelo artificial | Cielo, agua, vegetación… en un clic |
 | **Object Select AI** | — | Pasas el ratón y resalta un objeto; clic para seleccionarlo; **Subtract** para quitar zonas | Un animal, una persona |
-| **Luminosity** | — | Un deslizador elige un rango de brillo (de sombras a luces), con **Feathering** | "Solo las sombras" o "solo las luces" |
-| **Color** | — | Haces clic en un color; un deslizador **Range** decide cuántos tonos parecidos entran | "Solo los verdes", "solo el naranja del vehículo" |
+| **Luminosity** | — | Un deslizador elige un rango de brillo (de sombras a luces), con **Feathering** | «Solo las sombras» o «solo las luces» |
+| **Color** | — | Haces clic en un color; un deslizador **Range** decide cuántos tonos parecidos entran | «Solo los verdes», «solo el naranja del vehículo» |
 
-**Acciones de la máscara:** **Feather** (suaviza el borde) · **Shift Edge** (amplía o encoge el borde) · **Invert** (**`⌘I`**, invierte: el sujeto pasa a ser "todo menos el sujeto") · **Copy** y **Paste** (copian la máscara a otra herramienta) · **Fill** y **Clear** (cubrir toda la foto o borrar la máscara) · **Show** (**`/`**).
+**Acciones de la máscara:** **Feather** (suaviza el borde) · **Shift Edge** (amplía o encoge el borde) · **Invert** (**`⌘I`**, invierte: el sujeto pasa a ser «todo menos el sujeto») · **Copy** y **Paste** (copian la máscara a otra herramienta) · **Fill** y **Clear** (cubrir toda la foto o borrar la máscara) · **Show** (**`/`**).
 
 ## 5.3. Qué herramienta para cada cosa
 
@@ -89,7 +89,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 7. Pinta **solo el iris**, sin tocar el blanco del ojo ni el párpado.
 8. Si te pasas, cambia a **Erase** y pinta encima para quitarlo.
 9. Ajusta el total con **Overall Amount** y sal de la herramienta para aplicar.
-10. Comprueba con **`\`** (mantener): el ojo debe verse "vivo", no "encendido".
+10. Comprueba con **`\`** (mantener): el ojo debe verse «vivo», no «encendido».
 
 **Qué significa técnicamente:** subes el brillo de unas decenas de píxeles. El ojo gana **contraste local** con su entorno, y por eso atrae la mirada. Cada pasada **suma**: tres pasadas suaves equivalen a una más fuerte, pero con más control.
 
@@ -122,7 +122,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 2. **Brush Size:** grande. **Softness:** alta. **Strength:** baja.
 3. Pinta la zona que distrae. Cerca del sujeto (el horizonte, el contorno del animal), reduce el pincel y ve con calma.
 4. Si oscureces el sujeto sin querer, **Erase** sobre él.
-5. Compara con **`\`**: el fondo debe "retirarse", no ennegrecerse.
+5. Compara con **`\`**: el fondo debe «retirarse», no ennegrecerse.
 
 **Alternativas:**
 - **Bordes claros de la foto:** **Vignette** con **Amount** negativo oscurece los bordes de forma uniforme ([sección 4](04-flujo-base.md), paso 10).
@@ -142,7 +142,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 3. Pulsa **`/`** y revisa los bordes: orejas, cuernos, bigotes. Corrige con **Feather** o con **Brush** (modo Paint para añadir, Erase para quitar).
 4. En las acciones de la máscara, **Copy**.
 5. Abre la herramienta **Color**. Baja un poco **Saturation**.
-6. En su **Masking**, **Paste** (la misma máscara del animal) y luego **Invert** (**`⌘I`**): ahora la máscara es "todo menos el animal".
+6. En su **Masking**, **Paste** (la misma máscara del animal) y luego **Invert** (**`⌘I`**): ahora la máscara es «todo menos el animal».
 7. Opcional: **Vignette** con **Choose Subject** sobre el animal, para que la luz caiga hacia él.
 
 **Qué significa técnicamente:** **Structure AI** aumenta el **contraste local** (la diferencia entre píxeles vecinos), que es lo que el ojo percibe como textura y nitidez. **Saturation** baja la intensidad del color de los píxeles del fondo, que deja de competir con el sujeto. La máscara compartida (Copy/Paste) garantiza que las dos cosas usan **exactamente el mismo borde**.
@@ -151,11 +151,11 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 
 | Lo que ves | Qué es | Cómo se arregla |
 |---|---|---|
-| Una línea o un "aura" alrededor del sujeto | **Halo**: el borde de la máscara es demasiado duro o no coincide con el sujeto | **Feather** más alto o **Shift Edge**; revisa con **`/`** |
+| Una línea o un «aura» alrededor del sujeto | **Halo**: el borde de la máscara es demasiado duro o no coincide con el sujeto | **Feather** más alto o **Shift Edge**; revisa con **`/`** |
 | Granito de colores en una zona aclarada | **Ruido** que estaba escondido en la sombra | Menos **Strength** o **Overall Amount**; si hace falta, más **Color Denoise** en Noiseless AI ([sección 4](04-flujo-base.md)) |
 | Escalones en un cielo oscurecido | **Bandas**: un JPEG tiene pocos tonos en zonas lisas | Retoque más suave; **Film Grain** (Amount 5–10) para disimularlas |
 | Manchas claras u oscuras con la forma del pincel | Pinceladas con **Softness** baja o **Strength** alta | **Erase**, y repite con más Softness y menos Strength |
-| La foto parece "retocada" | Demasiada diferencia entre zonas | Baja **Overall Amount**; compara con **`\`** |
+| La foto parece «retocada» | Demasiada diferencia entre zonas | Baja **Overall Amount**; compara con **`\`** |
 
 ## 5.9. Ejercicio (una tarde)
 

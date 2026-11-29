@@ -174,7 +174,7 @@ Con la primera foto de cada escena, no con todas; y sin borrar en la cámara.
 **1. Vas a fotografiar un atardecer. ¿Balance de blancos automático o fijo? ¿Y para las estrellas?**
 <details><summary>Respuesta</summary>
 
-**Fijo**: en el atardecer, **Luz de día (5200 K)**. El automático "corrige" el dorado y te roba lo que buscabas. Para las estrellas, Kelvin a mano, en torno a **3900 K**. La regla del repo: de día, un preajuste fijo; de noche, Kelvin a mano.
+**Fijo**: en el atardecer, **Luz de día (≈ 5200 K)**. El automático «corrige» el dorado y te roba lo que buscabas. Para las estrellas, Kelvin a mano, en torno a **3900 K**. La regla del repo: de día, un preajuste fijo; de noche, Kelvin a mano.
 → [Conceptos 4 · Balance de blancos](conceptos/04-balance-de-blancos.md) · [Manejo 10 · Astrofotografía](manejo-a6700/10-astrofotografia.md)
 </details>
 
@@ -406,7 +406,7 @@ Aunque el animal esté quieto, **la barca se mueve**: **1/2000 como mínimo** si
 → [Conceptos 9 · §9 El tiempo](conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) · [Manejo 13 · La receta](manejo-a6700/13-calle-y-arquitectura.md#la-receta-de-partida-mr1-con-tres-cambios)
 </details>
 
-**C3. Fotografías una torre desde la calle inclinando la cámara hacia arriba y el edificio "se cae hacia atrás". ¿Por qué pasa y qué haces?**
+**C3. Fotografías una torre desde la calle inclinando la cámara hacia arriba y el edificio «se cae hacia atrás». ¿Por qué pasa y qué haces?**
 <details><summary>Respuesta</summary>
 
 Es la **perspectiva de inclinar la cámara**, no un defecto del objetivo: las aristas paralelas se juntan hacia arriba. Soluciones, de mejor a peor: **cámara a nivel** y más atrás (o el 11 mm recto, y recortas el suelo que sobra); **súbete** a algo; o **exagéralo** con un contrapicado fuerte, a propósito. En Luminar, **Develop → Transform → Vertical**, dejando margen al encuadrar porque se pierden los bordes.
@@ -424,7 +424,7 @@ Es la **perspectiva de inclinar la cámara**, no un defecto del objetivo: las ar
 
 ## Etapa 3 · Avanzado
 
-**1. ¿Por qué cerrar a f/16 no da una foto "más nítida" que f/8?**
+**1. ¿Por qué cerrar a f/16 no da una foto «más nítida» que f/8?**
 <details><summary>Respuesta</summary>
 
 Por la **difracción**: con el diafragma muy cerrado, la luz se abre al pasar por el agujero y toda la imagen se ablanda. Ganas profundidad de campo, pero pierdes nitidez general. Para paisaje, **f/8 con la hiperfocal**.
@@ -438,7 +438,7 @@ Por la **difracción**: con el diafragma muy cerrado, la luz se abre al pasar po
 → [Conceptos 9 · §6 Ruido e ISO](conceptos/09-por-que-funciona.md#6--ruido-iso-y-el-punto-en-que-deja-de-importar)
 </details>
 
-**3. ¿El "efecto tele" (fondo grande y aplastado detrás del animal) lo hace la focal?**
+**3. ¿El «efecto tele» (fondo grande y aplastado detrás del animal) lo hace la focal?**
 <details><summary>Respuesta</summary>
 
 **No: lo hace la distancia.** La compresión depende de dónde te pones. El tele solo recorta. Para un sujeto pequeño en un fondo enorme: **aléjate y haz zoom**.
@@ -459,10 +459,10 @@ A 30 m, **~1,9 m**; a 15 m, **~0,5 m**. Decisión: **el ojo** es lo que tiene qu
 → [Conceptos 9 · §3](conceptos/09-por-que-funciona.md#3--profundidad-de-campo-tres-palancas-y-una-pesa-más)
 </details>
 
-**6. ¿Por qué el AF de la a6700 "muere" antes de noche con el 70-350 que con el 11 mm?**
+**6. ¿Por qué el AF de la a6700 «muere» antes de noche con el 70-350 que con el 11 mm?**
 <details><summary>Respuesta</summary>
 
-La ficha de Sony da la sensibilidad del AF (**−3 EV**) **medida a f/2.0**. El 70-350 abre a **f/6.3**: algo más de **tres pasos** menos de luz, así que el AF que "ve" a −3 EV se queda en torno a **+0,3 EV**, la penumbra de una charca. El 11 mm a f/1.8 recibe más luz que la de la medición.
+La ficha de Sony da la sensibilidad del AF (**−3 EV**) **medida a f/2.0**. El 70-350 abre a **f/6.3**: algo más de **tres pasos** menos de luz, así que el AF que «ve» a −3 EV se queda en torno a **+0,3 EV**, la penumbra de una charca. El 11 mm a f/1.8 recibe más luz que la de la medición.
 → [Conceptos 9 · §7 El autofoco por dentro](conceptos/09-por-que-funciona.md#7--el-autofoco-por-dentro-y-por-qué-muere-en-la-charca)
 </details>
 
@@ -485,7 +485,7 @@ Exponer lo más a la derecha posible del histograma **sin quemar**, porque el **
 **A1. Disparas en JPEG de noche y te falta luz. ¿Es mejor disparar con ISO bajo y aclarar dos pasos en Luminar, o subir el ISO en la cámara?**
 <details><summary>Respuesta</summary>
 
-**Subir el ISO en la cámara.** El JPEG ya está procesado y guarda 8 bits: si lo aclaras después, aparecen ruido y bandas. La "invarianza ISO" solo vale para RAW.
+**Subir el ISO en la cámara.** El JPEG ya está procesado y guarda 8 bits: si lo aclaras después, aparecen ruido y bandas. La «invarianza ISO» solo vale para RAW.
 → [Conceptos 9 · §6](conceptos/09-por-que-funciona.md#6--ruido-iso-y-el-punto-en-que-deja-de-importar)
 </details>
 
@@ -506,7 +506,7 @@ Porque en una de 5 minutos **el cielo y las fachadas se queman**, y no eliges qu
 **A4. Tienes el 11 mm a f/8 y una piedra a 0,5 m. No tienes la tabla. ¿Dónde enfocas? ¿Y si la foto va a ir impresa en grande?**
 <details><summary>Respuesta</summary>
 
-**Al doble de la distancia del objeto más cercano: a 1 m.** Es la regla del doble: lo nítido empieza en la mitad de donde enfocas, y a f/8 la hiperfocal del 11 mm (0,8 m) queda por debajo de 1 m, así que el infinito también sale nítido. Para una copia grande, pásate un poco: a f/8, enfoca donde dice la fila de f/4 (1,5 m). "Nítido" en la hiperfocal es borroso en menos de 0,020 mm, unos 5 píxeles: bien en pantalla, justo al 100 %.
+**Al doble de la distancia del objeto más cercano: a 1 m.** Es la regla del doble: lo nítido empieza en la mitad de donde enfocas, y a f/8 la hiperfocal del 11 mm (0,8 m) queda por debajo de 1 m, así que el infinito también sale nítido. Para una copia grande, pásate un poco: a f/8, enfoca donde dice la fila de f/4 (1,5 m). «Nítido» en la hiperfocal es borroso en menos de 0,020 mm, unos 5 píxeles: bien en pantalla, justo al 100 %.
 → [Conceptos 5 · La hiperfocal](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)
 </details>
 
@@ -520,7 +520,7 @@ La regla del 500 es de la época del carrete y vale **a tamaño pantalla**. La *
 **A6. El ganador absoluto del Wildlife Photographer of the Year 2018 está hecho con un 24 mm. ¿Qué decisión hay detrás y qué te enseña sobre tus fotos de Namibia?**
 <details><summary>Respuesta</summary>
 
-Van Oosten **pasó días con el grupo** hasta predecir dónde se pararían los monos, y se acercó con un **gran angular**: la foto tiene el animal y su bosque. El 95 % de tus fotos del viaje se hicieron con el tele, y ninguna con el Viltrox: cuando un animal esté cerca, prueba el 11 mm o el 25 mm. La decisión que se copia no es "un 24 mm", es **elegir la distancia a propósito**.
+Van Oosten **pasó días con el grupo** hasta predecir dónde se pararían los monos, y se acercó con un **gran angular**: la foto tiene el animal y su bosque. El 95 % de tus fotos del viaje se hicieron con el tele, y ninguna con el Viltrox: cuando un animal esté cerca, prueba el 11 mm o el 25 mm. La decisión que se copia no es «un 24 mm», es **elegir la distancia a propósito**.
 → [Conceptos 11 · Los maestros](conceptos/11-los-maestros.md#the-golden-couple-montes-qinling-china-wpy-2018) · [Conceptos 12 · Tu diagnóstico](conceptos/12-como-mejorar.md#tu-diagnóstico-lo-que-dicen-tus-2731-fotos)
 </details>
 

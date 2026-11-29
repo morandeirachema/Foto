@@ -6,7 +6,11 @@
 
 # 12. Cómo mejorar — tu diagnóstico, tu escalera y tu plan
 
-> 🔴 **Avanzado**, pero empiézalo ya · Da por sabido: haber disparado unas cuantas tardes · Te desbloquea: saber **qué** practicar cada semana, en vez de "hacer más fotos".
+> 🔴 **Avanzado**, pero empiézalo ya · Da por sabido: haber disparado unas cuantas tardes · Te desbloquea: saber **qué** practicar cada semana, en vez de «hacer más fotos».
+
+<!-- indice -->
+**En este capítulo:** [El método: el bucle de una semana](#el-método-el-bucle-de-una-semana) · [Tu diagnóstico: lo que dicen tus 2.731 fotos](#tu-diagnóstico-lo-que-dicen-tus-2731-fotos) · [Los cinco escalones](#los-cinco-escalones-en-este-orden-no-saltes) · [La escalera de cada tema](#la-escalera-de-cada-tema) · [El plan: doce semanas desde casa](#el-plan-doce-semanas-desde-casa) · [Revisar como un editor](#revisar-como-un-editor) · [Ejercicios](#ejercicios) · [Referencias](#referencias)
+<!-- /indice -->
 
 Hacer más fotos no te hace mejor: te hace mejor **hacer fotos distintas y
 mirarlas con criterio**. Este capítulo tiene cuatro piezas: un **método** de
@@ -19,7 +23,7 @@ viaje ha terminado.
 
 ## El método: el bucle de una semana
 
-Sin esto, "practicar" es hacer más fotos iguales. El método es de una noche:
+Sin esto, «practicar» es hacer más fotos iguales. El método es de una noche:
 
 1. **Cada noche, cinco minutos de criba honesta.** Del día entero, marca las
    **tres** que salvarías (con la **`Valoración`** de la cámara o con las
@@ -34,8 +38,8 @@ Sin esto, "practicar" es hacer más fotos iguales. El método es de una noche:
 4. **Las tres buenas, mírales el porqué**: ¿qué hiciste distinto? Luz
    lateral, esperaste el gesto, bajaste el punto de vista, limpiaste el fondo.
    Eso es lo que hay que repetir **a propósito**.
-5. **La pregunta de control** (inspirada en van Oosten: "Anyone could have
-   made this shot, but very few people would have made that same decision"):
+5. **La pregunta de control** (inspirada en van Oosten: «Anyone could have
+   made this shot, but very few people would have made that same decision»):
    ¿qué decisión tomé yo que no habría tomado cualquiera? Si no hay ninguna,
    la foto no es tuya todavía. Las decisiones de los grandes, nombradas una a
    una: [los maestros](11-los-maestros.md).
@@ -85,12 +89,12 @@ está movida o quemada.
 | Escalón | Lo tienes cuando… | Cómo se entrena | La trampa |
 |---|---|---|---|
 | **1 · Nítida** | El ojo del animal (o la cara) aguanta el 100 % en la mayoría de tus fotos | Velocidad según el movimiento ([por qué funciona §9](09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)), AF con el pulgar ([manejo 4](../manejo-a6700/04-configuracion-basica.md#enfoque-con-el-pulgar-back-button-focus)), revisar al 100 % la primera ráfaga ([safari](../manejo-a6700/06-safari-diurno.md#el-af-por-ia-la-cámara-pone-el-punto-tú-verificas)) | Fiarte de la pantalla pequeña |
-| **2 · Bien expuesta** | Miras el histograma antes de que te lo pida nadie y compensas sin pensar | [El histograma](03-histograma.md), [el gris medio](01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) | De noche, creer que "ya lo aclaro luego" (con JPEG, no) |
+| **2 · Bien expuesta** | Miras el histograma antes de que te lo pida nadie y compensas sin pensar | [El histograma](03-histograma.md), [el gris medio](01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) | De noche, creer que «ya lo aclaro luego» (con JPEG, no) |
 | **3 · Limpia** | Antes de disparar ya has mirado el fondo y los bordes, y te has movido medio metro | [Composición §8, los bordes](06-composicion.md#8--revisa-los-bordes-antes-de-disparar), el ejercicio del **fondo primero** ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)), el escenario de la [calle](../manejo-a6700/13-calle-y-arquitectura.md#el-momento-escenario-espera-y-gesto) | Una rama saliendo de una cabeza que solo ves en casa |
 | **4 · Con luz** | Dejas de disparar a mediodía sin remordimiento (o lo haces en blanco y negro, a propósito) y madrugas sin discutirlo | [La luz](01-la-luz.md), la luz de los [edificios](../manejo-a6700/13-calle-y-arquitectura.md#la-luz-de-los-edificios), el ejercicio de las 3 horas ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)) | Creer que la luz buena es solo la dorada: la dura sirve para la calle y la azul para la ciudad |
 | **5 · Con momento** | Esperas el gesto que sabes que va a llegar, con el encuadre ya montado | [Comportamiento que puedes anticipar](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar), [los maestros](11-los-maestros.md#lo-que-tienen-en-común) | Perseguir en vez de esperar |
 
-Para ampliar, la versión del viaje de cada escalón está en a6700-namibia:
+Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en a6700-namibia:
 [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md),
 [mejores horas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/mejores-horas.md) y
 [la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md).
@@ -206,7 +210,7 @@ haber cambiado.
    nítidas al 100 %, cuántas causas de descarte de cada tipo.
 2. **La hoja de la semana (siete días).** Rellénala cada noche.
 3. **La escalera (un mes).** Elige un tema, sube un peldaño y no pases al
-   siguiente hasta poder decir "lo dominas cuando…" en voz alta.
+   siguiente hasta poder decir «lo dominas cuando…» en voz alta.
 
 **Aprobado cuando** sabes decir cuál es tu causa de descarte más frecuente,
 en qué peldaño estás de cada tema y qué vas a practicar la semana que viene.

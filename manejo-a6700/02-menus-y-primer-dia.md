@@ -8,14 +8,18 @@
 
 > 🟢 **Iniciación** · Da por sabido: nada (mejor con el capítulo 1 leído) · Te desbloquea: moverte por la cámara sin buscar a ciegas.
 
+<!-- indice -->
+**En este capítulo:** [Día 0 — de la caja a la primera foto](#día-0--de-la-caja-a-la-primera-foto) · [El mapa: qué es cada cosa](#el-mapa-qué-es-cada-cosa) · [El menú, por dentro](#el-menú-por-dentro) · [El botón Fn: tu pantalla de todos los días](#el-botón-fn-tu-pantalla-de-todos-los-días) · [Mi Menú: tu propio menú, en 2 minutos](#mi-menú-tu-propio-menú-en-2-minutos) · [Reasignar un botón](#reasignar-un-botón-y-el-ejemplo-que-vale-la-noche) · [La pantalla de toma: qué te enseña y qué añadirle](#la-pantalla-de-toma-qué-te-enseña-y-qué-añadirle) · [Reproducción: revisar como es debido](#reproducción-revisar-como-es-debido) · [Volver a empezar: restablecer la cámara](#volver-a-empezar-restablecer-la-cámara) · [Si algo no cuadra…](#si-algo-no-cuadra) · [Referencias](#referencias)
+<!-- /indice -->
+
 El capítulo 1 te explica **qué** poner y el capítulo 4 **qué dejar
 guardado** (y [diales y botones](03-diales-y-botones.md), cómo manejarlo
 sin mirar); los dos dan por sabido algo que nadie te ha contado: **cómo se
-mueve uno por esta cámara**. Cuando una guía dice "en el menú de
-personalización" o "mételo en Mi Menú", eso es un muro si vienes del móvil,
+mueve uno por esta cámara**. Cuando una guía dice «en el menú de
+personalización» o «mételo en Mi Menú», eso es un muro si vienes del móvil,
 donde todo eran tres pantallas de ajustes. Aquí está el mapa: la cámara
 recién sacada de la caja, qué es cada botón, cómo está organizado el menú
-(y por qué a veces un ajuste "no existe"), cómo revisar las fotos de
+(y por qué a veces un ajuste «no existe»), cómo revisar las fotos de
 verdad, y cómo deshacerlo todo si la lías. Media hora, una vez, en casa.
 
 ## Día 0 — de la caja a la primera foto
@@ -44,12 +48,12 @@ nada más hoy**: eso es el capítulo 4.
    `MENU → Ajustes → [Área/fecha] → [Aj. área/fecha/hora]`. Ahora en hora
    de casa; **el día que aterrices, cámbialo a la hora del destino** — ordenar
    miles de fotos por hora depende de esto.
-7. **Formatea la tarjeta EN la cámara** (nunca en el ordenador):
+7. **Formatea la tarjeta en la cámara** (nunca en el ordenador):
    `MENU → Toma → [Soporte] → [Formatear]`. Es la manera de dejarla
    limpia y con el sistema de archivos que la cámara espera. Aviso para
    siempre: formatear **borra todo y no se recupera nada** — incluidas las
    fotos protegidas y las memorias M1–M4 guardadas en la tarjeta. Por eso
-   en el viaje **no se formatea ninguna tarjeta llena**, ni siquiera ya
+   fuera de casa **no se formatea ninguna tarjeta llena**, ni siquiera ya
    volcada: es tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
 8. **Ajusta las dioptrías.** La ruedecita pegada al visor. Mira por el
    visor y gírala hasta que **los números y letras** se vean nítidos. Viene
@@ -66,8 +70,8 @@ nada más hoy**: eso es el capítulo 4.
 | **Selector Foto / Vídeo / S&Q** | Anillo bajo el dial de modos | Cambia entre foto, vídeo y cámara lenta. El vídeo lleva **sus propios ajustes** si marcas las casillas de `Ajust dif imgs fij/víd` ([capítulo 4](04-configuracion-basica.md)) |
 | **Dial delantero** | Delante, bajo el disparador | En M, de fábrica, la **apertura**; el repo lo cambia a **obturación** ([diales y botones](03-diales-y-botones.md)) |
 | **Dial trasero** | Arriba a la derecha, bajo el pulgar | El otro número |
-| **Rueda de control** | La rueda grande del respaldo | Navega por los menús; sus cuatro flechas son atajos (**arriba: DISP**, **derecha: ISO**, **abajo: compensación de exposición**, **izquierda: modo de manejo** — ráfaga y temporizador) y el centro es "aceptar" |
-| **MENU** | Arriba a la izquierda del respaldo | Abre el menú. Y **es también el "atrás"** y el "salir" |
+| **Rueda de control** | La rueda grande del respaldo | Navega por los menús; sus cuatro flechas son atajos (**arriba: DISP**, **derecha: ISO**, **abajo: compensación de exposición**, **izquierda: modo de manejo** — ráfaga y temporizador) y el centro es «aceptar» |
+| **MENU** | Arriba a la izquierda del respaldo | Abre el menú. Y **es también el «atrás»** y el «salir» |
 | **Fn** | Respaldo, a la derecha | La pantalla rápida de **12 ajustes** del día a día |
 | **AF-ON** | Respaldo, bajo el pulgar | Enfocar con el pulgar (el gran ajuste del [capítulo 4](04-configuracion-basica.md)) |
 | **C1, C2, C3** | **C1** en la esquina trasera derecha, junto al enganche de la correa; **C2** arriba, delante del dial de modos; **C3** abajo a la derecha | Botones personalizables. C2 trae `Área de enfoque`. **C3 hace de papelera en reproducción y de Guía en la cámara en el menú** |
@@ -105,7 +109,7 @@ Y cuatro cosas que ahorran mucha desesperación:
 - **MENU es el botón de atrás y el de salir**: pulsándolo vuelves a la
   pantalla anterior y, otra vez, a hacer fotos.
 - **El menú cambia según el selector Foto / Vídeo / S&Q.** Es la causa
-  número uno de "este ajuste no existe en mi cámara": lo estás buscando con
+  número uno de «este ajuste no existe en mi cámara»: lo estás buscando con
   el selector en Vídeo (o al revés). Comprueba primero **en qué modo
   estás**.
 - **La Guía en la cámara**: la a6700 puede **explicarte en pantalla el
@@ -133,7 +137,7 @@ obturador]`, se lee: pulsa MENU, ve a la pestaña **Toma**, busca el grupo
 salen **abreviados** en pantalla (`Obturad./silenc.`, `Rest/guard ajust`,
 `Personal. operac.`): no te asustes, es la misma cosa.
 
-Las rutas que de verdad vas a usar en el viaje (la lista completa, ajuste a
+Las rutas que de verdad vas a usar (la lista completa, ajuste a
 ajuste y con los valores de fauna y de noche, está en
 [la referencia de ajustes](19-ajustes-a6700.md)):
 
@@ -162,15 +166,15 @@ casilla, centro de la rueda, eliges la función nueva, centro otra vez. Con
 el táctil activado hay un atajo: **mantén pulsado el icono** en el propio
 menú Fn y te lleva a cambiarlo. Foto y vídeo guardan **listas distintas**.
 
-Los doce que le rentan a un novato en este viaje: modo de enfoque, área de
+Los doce que más le sirven a quien empieza: modo de enfoque, área de
 enfoque, reconocimiento de sujeto, modo de manejo (ráfaga/temporizador),
 balance de blancos, ISO, medición, calidad de imagen, SteadyShot, Zebra,
 sensibilidad de seguimiento (`Sens. Seguim. AF`) y tipo de obturador.
 
 ## Mi Menú: tu propio menú, en 2 minutos
 
-Es una pestaña vacía que rellenas tú, y es **la respuesta al "no encuentro
-nada"**: metes ahí los seis u ocho ajustes que tocas de verdad y dejas de
+Es una pestaña vacía que rellenas tú, y es **la respuesta al «no encuentro
+nada»**: metes ahí los seis u ocho ajustes que tocas de verdad y dejas de
 recorrer pestañas.
 
 1. `MENU → Mi Menú → [Ajuste Mi Menú] → [Añadir elemento]`.
@@ -192,7 +196,7 @@ lista de botones (C1, C2, C3, AF-ON, los del objetivo…), eliges uno y le
 asignas una función. Se guarda **por separado** para foto, vídeo y
 reproducción.
 
-Los tres cambios del viaje (el porqué y el paso a paso, en
+Los tres cambios de esta guía (el porqué y el paso a paso, en
 [diales y botones](03-diales-y-botones.md)):
 
 - **Los dos diales intercambiados**: de fábrica el delantero mueve la
@@ -266,8 +270,8 @@ paisaje o astro, donde no hay prisa, puedes dejarla en 2 segundos si te gusta
 
 ## Reproducción: revisar como es debido
 
-Aquí está el gesto que este repo te pide una y otra vez ("verifica al
-100 % que el ojo salió nítido") y que casi nadie sabe hacer:
+Aquí está el gesto que este repo te pide una y otra vez («verifica al
+100 % que el ojo salió nítido») y que casi nadie sabe hacer:
 
 1. Pulsa **▶**. Pasas de foto con la rueda de control o el dial.
 2. **Pulsa AF-ON para ampliar** (la rueda de control cambia el aumento) — y aquí está el truco: la
@@ -313,13 +317,13 @@ por el camino.
 
 **Proteger** (`Reproducc. → [Selección/nota] → [Proteger]`) hace lo contrario
 de borrar: blinda una foto contra un borrado accidental. Útil para las dos o
-tres irrepetibles del viaje.
+tres irrepetibles de cada salida.
 
-**Borrar**: **C3** es la papelera en reproducción. La regla del viaje es
+**Borrar**: **C3** es la papelera en reproducción. La regla de esta guía es
 **no borrar nada en la cámara** — se criba en el ordenador, donde se ve de
 verdad ([edición](../retoques/README.md)).
 
-## La he liado: volver a empezar
+## Volver a empezar: restablecer la cámara
 
 `MENU → Ajustes → [Rest/guard ajust] → [Restablecer ajuste]`, con dos
 opciones:
@@ -337,7 +341,7 @@ capítulo 4 desde cero y la guardas sabiendo exactamente qué hay dentro.
 | Problema | Es… | Haces… |
 |---|---|---|
 | Giro el dial delantero y se mueve la apertura | Es el reparto de fábrica | Intercámbialos: [diales y botones](03-diales-y-botones.md), paso 1 |
-| "Ese ajuste no existe en mi cámara" | El selector **Foto / Vídeo / S&Q** está en otro modo: el menú cambia con él | Pon el selector en Foto y vuelve a buscar |
+| «Ese ajuste no existe en mi cámara» | El selector **Foto / Vídeo / S&Q** está en otro modo: el menú cambia con él | Pon el selector en Foto y vuelve a buscar |
 | No encuentro un ajuste corriente | Está en el **Fn** casi seguro | Pulsa Fn antes de bucear en el menú |
 | Me pierdo cada vez que entro al menú | No has hecho tu **Mi Menú** | Diez minutos hoy, y `[Mostrar de Mi Menú] → Activar` |
 | **No dispara y no sé por qué** | Sin tarjeta · tarjeta **bloqueada (LOCK)** · tarjeta llena · buffer volcando tras una ráfaga · tapa del objetivo puesta · objetivo mal montado | Por ese orden: mira la ranura, la pestañita lateral de la SD, el hueco libre, espera unos segundos, quita la tapa, remonta el objetivo |

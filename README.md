@@ -79,7 +79,7 @@ El **índice de cada sección** tiene la lista de capítulos con lo que resuelve
 | [NOVEDADES](NOVEDADES.md) | Qué ha cambiado y cuándo |
 | [`informes/`](informes/README.md) y [`notas-de-investigacion/`](notas-de-investigacion/README.md) | De dónde sale cada dato: las auditorías, las verificaciones y sus notas |
 | [`sources/`](sources/) | El material de origen: la edición completa en PDF de a6700-namibia (264 páginas), que es **cómo está configurada tu cámara** |
-| [`pdf/`](pdf/) y [`tools/`](tools/) | Los PDF generados, sus estilos y los scripts que los generan y comprueban el repo |
+| [`pdf/`](pdf/README.md) y [`tools/`](tools/) | Los PDF generados ([qué es cada uno](pdf/README.md)), sus estilos y los scripts que los generan y comprueban el repo |
 
 ## 🎯 Sobre la precisión
 

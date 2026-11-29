@@ -8,7 +8,7 @@
 
 > 🟢 **Iniciación** · Da por sabido: [la luz](01-la-luz.md) · Te desbloquea: entender qué hace cada número de la cámara, elegir cuál tocar y saber qué precio pagas con cada uno.
 
-**Qué resuelve.** "Exponer" es decidir **cuánta luz** llega al sensor. Con poca, la foto sale oscura; con demasiada, se quema. La cámara tiene **tres controles** para regularla, y los tres hacen **algo más** además de cambiar la claridad. Saber qué es ese "algo más" es lo que separa disparar en automático de decidir tú la foto. Este capítulo lo explica sin depender de ninguna cámara; cómo se hace en la a6700 está en el [capítulo 1 de manejo](../manejo-a6700/01-de-movil-a-la-a6700.md).
+**Qué resuelve.** «Exponer» es decidir **cuánta luz** llega al sensor. Con poca, la foto sale oscura; con demasiada, se quema. La cámara tiene **tres controles** para regularla, y los tres hacen **algo más** además de cambiar la claridad. Saber qué es ese «algo más» es lo que separa disparar en automático de decidir tú la foto. Este capítulo lo explica sin depender de ninguna cámara; cómo se hace en la a6700 está en el [capítulo 1 de manejo](../manejo-a6700/01-de-movil-a-la-a6700.md).
 
 ## Los tres controles, en una tabla
 

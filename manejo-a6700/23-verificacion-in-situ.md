@@ -8,6 +8,10 @@
 
 > ✅ **Hoja de campo** · Da por sabido: la [configuración básica](04-configuracion-basica.md) · Te desbloquea: llegar a cada momento del día con la cámara lista, y diagnosticar una avería en el campo.
 
+<!-- indice -->
+**En este capítulo:** [El día que llegue la cámara](#1--el-día-que-llegue-la-cámara-15-min-una-sola-vez) · [El día que llegue el tele](#2--el-día-que-llegue-el-tele-20-min-una-sola-vez) · [Cada mañana antes de arrancar](#3--cada-mañana-antes-de-arrancar-2-min) · [Al llegar a una escena de fauna](#4--al-llegar-a-una-escena-de-fauna-10-s-de-memoria) · [Tras la primera ráfaga — ¿está saliendo bien de verdad?](#5--tras-la-primera-ráfaga-15-s--está-saliendo-bien-de-verdad) · [Amanecer de paisaje — antes de disparar](#6--amanecer-de-paisaje--antes-de-disparar) · [Antes de la sesión de astro](#7--antes-de-la-sesión-de-astro-5-min-en-orden) · [Durante la noche de astro](#8--durante-la-noche-de-astro-cada-20-fotos-o-20-min) · [Al llegar al mirador de la charca](#9--al-llegar-al-mirador-de-la-charca-10-min) · [Salida nocturna con foco](#10--salida-nocturna-con-foco-antes-de-subir-al-vehículo) · [Cada noche antes de dormir](#11--cada-noche-antes-de-dormir-15-min) · [Antes de una serie larga](#12--antes-de-una-serie-larga-time-lapse-o-estelas-apiladas) · [Señales de alarma — diagnóstico rápido](#señales-de-alarma--diagnóstico-rápido)
+<!-- /indice -->
+
 Repasos por momento del día, con el **porqué** de cada comprobación: si
 entiendes qué vigila cada punto, sabrás improvisar cuando algo no cuadre.
 Cada sección acaba en segundos; el orden importa. Imprímela junto a la
@@ -24,7 +28,7 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
   del destino**. *Por qué:* ordenarás miles de fotos por hora de captura, y deben
   encajar con las del móvil.
 - [ ] **Prueba de polvo**: foto al cielo liso a f/11 y revisa en pantalla con
-  zoom. Motas oscuras = polvo en sensor. *Qué hacer:* nada en el viaje — se
+  zoom. Motas oscuras = polvo en sensor. *Qué hacer:* nada fuera de casa — se
   clonan en edición en un clic. Solo importa saber que están.
 - [ ] **La tarjeta**: formatéala **en la cámara** (nunca en el ordenador) y
   haz una foto de prueba. *Por qué:* la a6700 tiene una sola ranura — esa
@@ -39,8 +43,8 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
 - [ ] **Firmware al día**: el de la cámara y el de los objetivos (el Viltrox, por su USB-C; el del
   70-350 también: su dueño dio permiso; se
   actualizan con el objetivo montado, conectando la cámara al ordenador
-  desde <https://www.sony.es/electronics/support>). *Por qué:* en el viaje no
-  habrá wifi para esto, y un firmware viejo de objetivo puede dar AF errático.
+  desde <https://www.sony.es/electronics/support>). *Por qué:* de viaje no
+  suele haber wifi para esto, y un firmware viejo de objetivo puede dar AF errático.
 - [ ] **Creators' App emparejada** con el móvil, en casa y con wifi.
   *Por qué:* allí no hay cobertura para descargar ni configurar nada.
 
@@ -60,7 +64,7 @@ en lugar de descubrirlos en el safari:
   debe leerse; blando solo a un lado no (elemento descentrado → díselo al
   dueño y trabaja a 300 mm).
 - [ ] **Estabilizador (OSS)**: interruptor en ON, media pulsación — la
-  imagen del visor debe "asentarse". Foto a 350 mm a 1/100 apoyado: nítida =
+  imagen del visor debe «asentarse». Foto a 350 mm a 1/100 apoyado: nítida =
   el OSS trabaja.
 - [ ] **AF consistente**: 10 fotos seguidas al mismo objeto reenfocando
   desde lejos cada vez. ¿Las 10 igual de nítidas? *Por qué es tajante:* en
@@ -71,7 +75,7 @@ en lugar de descubrirlos en el safari:
 - [ ] **Bloqueo de zoom**: recoge a 70 mm, échalo, y comprueba que el zoom
   no se desliza al colgar la cámara boca abajo.
 - [ ] Actualiza su **firmware** con él montado en la cámara
-  (<https://www.sony.es/electronics/support>, busca "SEL70350G"). *Su dueño ya
+  (<https://www.sony.es/electronics/support>, busca «SEL70350G»). *Su dueño ya
   dio permiso.*
 - [ ] **Antes de usarlo**: fotografía el objetivo por todos lados (marcas, rozaduras, el estado del cristal). Cinco minutos que
   evitan una conversación incómoda a la vuelta. Y ponle **filtro
@@ -80,7 +84,7 @@ en lugar de descubrirlos en el safari:
 Y el mismo repaso, más corto, **el día que llegue el 11 mm**: anillos
 suaves, cristal limpio a contraluz, una foto a f/8 a un edificio lejano
 (esquinas al 100 %: deben aguantar) y otra a f/1.8 a un punto de luz de
-noche — si las "estrellas" de las esquinas salen con alas muy marcadas y
+noche — si las «estrellas» de las esquinas salen con alas muy marcadas y
 asimétricas, ese ejemplar está descentrado.
 
 ## 3 · Cada mañana antes de arrancar (2 min)
@@ -101,7 +105,7 @@ asimétricas, ese ejemplar está descentrado.
   - **Bloqueo de zoom**: echado al caminar (solo engancha a 70 mm), suelto
     al llegar
   - El **botón de retención de foco** cae bajo la mano izquierda: si el AF
-    se queda "congelado", mira si lo estás pulsando
+    se queda «congelado», mira si lo estás pulsando
 - [ ] Lente frontal: pera primero, microfibra si hace falta. Nunca en seco
   con arena encima (raya el cristal).
 - [ ] Bean bag en la ventanilla, cámara encendida en el regazo, tapa quitada.
@@ -125,7 +129,7 @@ asimétricas, ese ejemplar está descentrado.
 
 ## 5 · Tras la primera ráfaga (15 s) — ¿está saliendo bien de verdad?
 
-El repaso que separa "creo que la tengo" de "la tengo":
+El repaso que separa «creo que la tengo» de «la tengo»:
 
 - [ ] ▶ y **zoom al máximo sobre el ojo** (pulsa AF-ON y ajusta el aumento con la rueda: amplía sobre
   donde enfocó; el dial salta de foto sin perder el zoom). Lo que buscas:
@@ -133,9 +137,9 @@ El repaso que separa "creo que la tengo" de "la tengo":
   - Ojo blando pero otra zona nítida → el reconocimiento enganchó a otra
     cosa (el lomo, la hierba, otro animal): antes de la siguiente ráfaga,
     mira **qué** marca el recuadro; si insiste, pasa a punto único.
-  - Todo blando con "arrastre" o bordes dobles → trepidación: obturación
+  - Todo blando con «arrastre» o bordes dobles → trepidación: obturación
     arriba o apóyate.
-  - Todo blando uniforme y "lechoso" a lo lejos a mediodía → heat haze, no
+  - Todo blando uniforme y «lechoso» a lo lejos a mediodía → heat haze, no
     es tu cámara: acércate o espera.
 - [ ] **Histograma**: nada empotrado en el borde derecho (destellos del agua
   no cuentan). Animal oscuro sobre suelo claro → dos jorobas: la derecha
@@ -184,7 +188,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
   la Vía Láctea para componer, sin fotos de prueba a ciegas.
 - [ ] **Enfoque a estrella**: lupa (`Amplific. enfoque`) sobre la estrella más
   brillante → anillo despacio hasta el punto **más pequeño** (si engorda, te
-  pasaste; el peaking chispea al rozar el foco) → **cinta en el anillo**.
+  pasaste; el *peaking* chispea al rozar el foco) → **cinta en el anillo**.
 - [ ] Foto de prueba 20 s · ISO 1600 · temporizador 2 s. Histograma: una
   montaña en el primer tercio, **despegada** del borde izquierdo. Pegada →
   ISO 3200 (no más segundos: trazas).
@@ -223,7 +227,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
 - [ ] Cuando llegue el animal: ráfagas de 3–4 en sus momentos quietos
   (cabeza agachada bebiendo), varias tandas — de cada tanda se salva una.
 
-## 10 · Game drive nocturno con foco (antes de subir al vehículo)
+## 10 · Salida nocturna con foco (antes de subir al vehículo)
 
 - [ ] Sin trípode: se queda en el campamento. **OSS en ON** y SteadyShot
   también.
@@ -243,7 +247,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
   al Mac, carpeta del día **arrastrada** (copiar, nunca *mover*). Comprueba
   que **coincide el número de archivos** y abre 2–3 fotos del final del día
   en el destino; apunta el **espacio libre del Mac**. *Por qué es sagrado:*
-  con una sola ranura, este volcado ES la segunda copia del viaje. Una
+  con una sola ranura, este volcado **es** la segunda copia. Una
   tarjeta solo se formatea si está llena, es la más antigua y sus días están
   verificados en el Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)); la llena
   se etiqueta y se guarda **lejos del Mac**.
@@ -292,7 +296,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
 | Ves… | Es… | Haces… |
 |---|---|---|
 | **No dispara y no sé por qué** | Por orden de frecuencia: sin tarjeta · SD con la **pestañita LOCK** subida · tarjeta llena · tapa del objetivo puesta · cámara en **MF** | Ranura, pestañita, hueco libre, tapa, interruptor AF/MF del objetivo |
-| Error o "objetivo no reconocido" | Fallo de comunicación cuerpo-objetivo | Apaga, desmonta, microfibra por los contactos dorados, remonta |
+| Error o «objetivo no reconocido» | Fallo de comunicación cuerpo-objetivo | Apaga, desmonta, microfibra por los contactos dorados, remonta |
 | De repente no enfoca nada | El interruptor **AF/MF del objetivo** se movió, o tienes pulsado su botón de retención de foco | Interruptor a AF, mano fuera del botón, y comprueba el modo en pantalla |
 | Enfoca lentísimo recorriendo todo el rango | Poco contraste en lo que apuntas (este tele no tiene limitador) | Apunta a un borde con contraste, o punto único; con hierba por medio, DMF |
 | El zoom se desliza solo al colgarla | Bloqueo de zoom suelto | Recoge a 70 mm y échalo (solo engancha ahí) |
@@ -300,11 +304,11 @@ El repaso que separa "creo que la tengo" de "la tengo":
 | **Franjas horizontales** en las fotos de noche | Focos LED + obturador electrónico | Pasa a obturador mecánico |
 | Estrellas como rayitas | Demasiados segundos | 20 → 15 |
 | Estrellas como bolas | Enfoque movido | Repetir enfoque a estrella y cinta |
-| Manchas fijas en todos los cielos a f/8+ | Polvo en el sensor | Ignorar en el viaje; clonar en edición |
+| Manchas fijas en todos los cielos a f/8+ | Polvo en el sensor | Ignorarlo fuera de casa; clonar en edición |
 | Zebra por media escena | Zonas quemadas | Baja exposición / compensa − / puntual |
 | Visor borroso pero fotos nítidas | Dioptrías movidas | Ruedecita del visor |
 | El visor no se enciende al acercar el ojo | La pantalla desplegada desactiva el sensor de ojo | Pliega la pantalla contra el cuerpo |
-| La cámara "no responde" tras una ráfaga larga | Buffer volcando a tarjeta | Espera unos segundos; no apagues ni saques la tarjeta |
+| La cámara «no responde» tras una ráfaga larga | Buffer volcando a tarjeta | Espera unos segundos; no apagues ni saques la tarjeta |
 
 <!-- nav -->
 [← Anterior](22-chuleta.md) · [Índice](README.md)

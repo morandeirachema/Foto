@@ -36,7 +36,7 @@ Tras un safari puedes volver con miles de fotos. Editarlas una a una es inviable
 3. El preset se guarda en la pestaña **My Presets**, donde puedes renombrarlo. Su menú permite **Edit**, **Rename**, **Delete** y **Show in Finder**.
 
 **Consejos:**
-- Crea presets **de base**, no de "look". Por ejemplo, "Safari amanecer ISO alto" (Noiseless AI, Accent AI suave) o "Noche estrellada" (Noiseless AI, Blacks abajo, Details bajo).
+- Crea presets **de base**, no de estilo. Por ejemplo, «Safari amanecer ISO alto» (Noiseless AI, Accent AI suave) o «Noche estrellada» (Noiseless AI, Blacks abajo, Details bajo).
 - Un preset es un **punto de partida**: aplícalo y ajusta.
 - **Crop AI** no se guarda en los presets.
 
@@ -49,7 +49,7 @@ Una serie de fotos de viaje se ve profesional cuando las fotos **parecen de la m
 - Si mezclas color y blanco y negro, **agrupa**: un bloque de blanco y negro, no fotos sueltas.
 - **Color Transfer** puede igualar la paleta de una foto con la de otra (no funciona con fotos en blanco y negro).
 
-**Truco:** mira todas las fotos del álbum juntas en el catálogo. La que "salta" por más saturada, más oscura o de otro color es la que hay que corregir.
+**Truco:** mira todas las fotos del álbum juntas en el catálogo. La que «salta» por más saturada, más oscura o de otro color es la que hay que corregir.
 
 ## 11.4. Tus fotos del viaje: de la tarjeta a la selección
 

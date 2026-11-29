@@ -12,14 +12,14 @@
 
 ## 1 · La distancia focal y el ángulo de visión
 
-La **distancia focal** (en milímetros) indica cuánto "abarca" un objetivo:
+La **distancia focal** (en milímetros) indica cuánto «abarca» un objetivo:
 - **Focal corta** (gran angular: 11 mm en la a6700): mucho ángulo, cabe mucha escena. Para paisaje, cielo e interiores.
-- **Focal media** ("normal": 25 mm en la a6700): un ángulo parecido al de una mirada atenta. Para calle, retrato y escenas de viaje.
+- **Focal media** («normal»: 25 mm en la a6700): un ángulo parecido al de una mirada atenta. Para calle, retrato y escenas de viaje.
 - **Focal larga** (teleobjetivo: 70–350 mm): poco ángulo, acerca lo lejano. Para fauna y detalles.
 
 **Lo que la focal no hace:** no cambia la perspectiva. Solo decide **cuánto recortas** de lo que hay delante (punto 3).
 
-## 2 · El factor de recorte y la "focal equivalente"
+## 2 · El factor de recorte y la «focal equivalente»
 
 Las focales se suelen comparar con el formato de 35 mm (*full frame*). El sensor de la a6700 (APS-C) es más pequeño y **recorta** la imagen: ve como si la focal fuera **1,5 veces** mayor.
 
@@ -29,12 +29,12 @@ Las focales se suelen comparar con el formato de 35 mm (*full frame*). El sensor
 | Viltrox 25 mm | 25 mm | **37,5 mm**: normal |
 | Sony E 70-350 mm | 70–350 mm | **105–525 mm**: tele |
 
-El móvil, como referencia: su cámara principal ronda los 24 mm equivalentes ([manejo, capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md#traducción-de-zooms-del-móvil-a-los-objetivos-del-viaje)).
+El móvil, como referencia: su cámara principal ronda los 24 mm equivalentes ([manejo, capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md#traducción-de-zooms-del-móvil-a-tus-objetivos)).
 
 ## 3 · La perspectiva: la hace la distancia
 
 La **perspectiva** (el tamaño relativo entre lo cercano y lo lejano) depende **solo de dónde estás**:
-- **Cerca del sujeto** (con gran angular, para que quepa): lo cercano sale enorme y lo lejano diminuto. Las líneas parecen alejarse con fuerza. Es la perspectiva "dramática".
+- **Cerca del sujeto** (con gran angular, para que quepa): lo cercano sale enorme y lo lejano diminuto. Las líneas parecen alejarse con fuerza. Es la perspectiva «dramática».
 - **Lejos del sujeto** (con tele, para que llene el encuadre): sujeto y fondo parecen **del mismo tamaño y pegados**. Es la famosa **compresión** del tele.
 
 **Comprobación:** si haces la misma foto con el gran angular desde lejos y recortas el centro, obtienes la misma perspectiva que con el tele desde ese sitio. La focal solo encuadra; **la distancia decide la perspectiva**. Lo desarrolla [por qué funciona, §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia).
@@ -63,12 +63,12 @@ La **distancia** es la palanca más fuerte: a la mitad de distancia, la profundi
 
 **En una frase:** la **hiperfocal** es la distancia a la que tienes que enfocar para que salga nítido **todo**, desde **la mitad de esa distancia hasta el infinito**. Con el 11 mm a f/8 es ~0,8 m: enfocas ahí y queda nítido desde ~0,4 m hasta las estrellas.
 
-### Por qué existe: "nítido" es un tamaño, no un sí o un no
+### Por qué existe: «nítido» es un tamaño, no un sí o un no
 
 Solo **un plano** queda enfocado de verdad: el de la distancia a la que enfocas. Un punto que está delante o detrás no se dibuja como un punto, sino como un **circulito** borroso. Mientras ese circulito sea más pequeño de lo que el ojo distingue al mirar la foto, lo ves nítido. Ese tamaño límite se llama **círculo de confusión**.
 
-- **En tu a6700 es de 0,020 mm** (el valor estándar para un sensor APS-C, el que usan todas las cifras de este repo). Tus píxeles miden 0,0038 mm, así que **"nítido" quiere decir "borroso en menos de unos 5 píxeles"**.
-- **Por eso "nítido" depende de cómo mires la foto.** En el móvil, en la pantalla entera o en una copia de hasta A4 vista a un palmo, 5 píxeles no se ven. Al 100 % en el ordenador, o en una copia de 60 cm vista de cerca, sí.
+- **En tu a6700 es de 0,020 mm** (el valor estándar para un sensor APS-C, el que usan todas las cifras de este repo). Tus píxeles miden 0,0038 mm, así que **«nítido» quiere decir «borroso en menos de unos 5 píxeles»**.
+- **Por eso «nítido» depende de cómo mires la foto.** En el móvil, en la pantalla entera o en una copia de hasta A4 vista a un palmo, 5 píxeles no se ven. Al 100 % en el ordenador, o en una copia de 60 cm vista de cerca, sí.
 
 Ahora la idea clave. Si enfocas al **infinito**, lo lejano es perfecto, pero desperdicias toda la nitidez que había **más allá** del infinito, que no existe. Si enfocas **un poco más cerca**, el infinito sigue dentro de la zona nítida (su circulito sigue por debajo de 0,020 mm) y la zona nítida **gana metros por delante**. El punto exacto en que el infinito queda justo en el borde de la zona nítida es la hiperfocal, y por la geometría del objetivo lo nítido empieza **justo en la mitad** de esa distancia.
 
@@ -120,7 +120,7 @@ Ninguno de tus objetivos tiene escala de distancias, así que la distancia se po
 
 ### Las tres trampas
 
-- **"Nítido" no es "lo más nítido posible".** La hiperfocal deja el infinito en el **borde** de la zona nítida: aceptable, no perfecto. Para una copia grande o si vas a mirar al 100 %, **enfoca donde dice la fila de dos pasos más abierta**: a f/8, enfoca a la distancia de f/4 (1,5 m con el 11 mm). Lo nítido empieza entonces en ~0,75 m, y el fondo y el horizonte ganan detalle.
+- **«Nítido» no es «lo más nítido posible».** La hiperfocal deja el infinito en el **borde** de la zona nítida: aceptable, no perfecto. Para una copia grande o si vas a mirar al 100 %, **enfoca donde dice la fila de dos pasos más abierta**: a f/8, enfoca a la distancia de f/4 (1,5 m con el 11 mm). Lo nítido empieza entonces en ~0,75 m, y el fondo y el horizonte ganan detalle.
 - **Si te quedas corto, lo que sufre es el fondo.** Enfocar **por delante** de la hiperfocal saca el infinito de la zona nítida y las montañas se ablandan. Enfocar un poco **por detrás** solo te cuesta unos centímetros delante. En la duda, **pásate, no te quedes corto**.
 - **No sirve para todo.** Si lo importante es una cara o un animal, se enfoca a la cara o al animal. La hiperfocal es para cuando **todo** importa: un paisaje con algo cerca, una calle donde no sabes dónde aparecerá la gente ([enfoque por zonas](../manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)) o la noche.
 
@@ -128,7 +128,7 @@ Ninguno de tus objetivos tiene escala de distancias, así que la distancia se po
 
 Enfocado al **infinito** (a una estrella, con la lupa), lo nítido **empieza en la hiperfocal** de esa apertura y llega hasta las estrellas: **3,4 m** con el 11 mm a f/1.8 (redondea a 4 m para ir con margen) y **18 m** con el 25 mm a f/1.7. Un árbol a 10 m sale nítido con el 11 mm y blando con el 25 mm. **Cuanto más larga la focal, más lejos tiene que estar el primer plano** ([enfocar el 11 mm](../manejo-a6700/05-enfocar-el-11mm.md)).
 
-## 6 · Tres causas de "foto borrosa"
+## 6 · Tres causas de «foto borrosa»
 
 | Causa | Cómo se reconoce | Solución |
 |---|---|---|

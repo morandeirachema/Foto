@@ -51,29 +51,31 @@ flowchart LR
 
 ## 📚 Todos los capítulos
 
-| Parte | Capítulo | Contenido |
-|---|---|---|
-| | [Introducción](00-introduccion.md) | Cómo está organizada y cómo leerla |
-| **I · Fundamentos** | [1. Conceptos básicos](01-conceptos-basicos.md) | JPEG frente a RAW, zonas de brillo, histograma, balance de blancos, contraste, ruido, color |
-| | [2. Luminar por dentro](02-luminar-por-dentro.md) | Catálogo, categorías de herramientas, copias virtuales, máscaras, capas |
-| | [3. Las herramientas, una a una](03-herramientas-una-a-una.md) | Dónde está cada herramienta, qué hace, **con qué número empezar**, el límite en JPEG y cómo saber que te has pasado |
-| **II · El método** | [4. El flujo base: 10 pasos](04-flujo-base.md) | El esqueleto de cualquier edición y la ruta según lo que hay en la foto |
-| | [5. Ajustes locales](05-ajustes-locales.md) | Aclarar u oscurecer solo una parte: ojos, sombras, cielo, sujeto y fondo. Qué, cómo y qué significa |
-| | [6. Herramientas avanzadas](06-herramientas-avanzadas.md) | Curves, Supercontrast, Color Harmony, Dodge & Burn, Light Depth, Black & White, Landscape, Creative |
-| **III · Por tipo de foto** | [7. Safari 🦁](07-safari.md) | Ruido, contraluz, luz dura, el animal como protagonista, casos concretos |
-| | [8. Paisaje y ciudad 🏜️](08-paisaje.md) | Cielo y suelo, profundidad, dunas, atardecer, montaña, agua, hora azul; **calle y arquitectura**: verticales, blanco y negro, interiores |
-| | [9. Noche 🌌](09-noche.md) | Vía Láctea, apilar una serie, contaminación lumínica, luces artificiales, charca con focos, fuego, luna |
-| **IV · Más allá de una foto** | [10. Recetas completas](10-recetas.md) ⚠️ | Cinco casos de principio a fin (*provisional*) |
-| | [11. Trabajar en serie](11-trabajar-en-serie.md) | Sync Adjustments, presets propios, coherencia |
-| | [12. Varias fotos en una](12-varias-fotos.md) | HDR Merge, Panorama Stitching, Focus Stacking, Upscale, herramientas generativas |
-| | [13. Exportar](13-exportar.md) | Formatos, tamaños por uso, impresión |
-| | [14. Ética y ubicación](14-etica.md) | Qué es manipular, concursos, GPS y fauna amenazada |
-| | [15. Disparar mejores JPEG](15-disparar-mejores-jpeg.md) | Ajustes de cámara para la próxima vez (y que sea RAW) |
-| **V · Referencia** | [16. Errores y lista](16-errores-y-lista.md) | Errores típicos, lista de comprobación imprimible y la prueba "¿me he pasado?" |
-| | [17. Atajos de teclado](17-atajos.md) | Atajos de macOS verificados |
-| | [18. Glosario](18-glosario.md) | Términos básicos |
-| | [19. Preguntas frecuentes](19-preguntas-frecuentes.md) | Dudas habituales |
-| | [20. Fuentes](20-fuentes.md) | Documentación oficial de Skylum consultada |
+| Parte | Capítulo | Nivel | Contenido |
+|---|---|:---:|---|
+| | [Introducción](00-introduccion.md) | | Cómo está organizada y cómo leerla |
+| **I · Fundamentos** | [1. Conceptos básicos](01-conceptos-basicos.md) | 🟢 | JPEG frente a RAW, zonas de brillo, histograma, balance de blancos, contraste, ruido, color |
+| | [2. Luminar por dentro](02-luminar-por-dentro.md) | 🟢 | Catálogo, categorías de herramientas, copias virtuales, máscaras, capas |
+| | [3. Las herramientas, una a una](03-herramientas-una-a-una.md) | 🟢 → 🔵 | Dónde está cada herramienta, qué hace, **con qué número empezar**, el límite en JPEG y cómo saber que te has pasado |
+| **II · El método** | [4. El flujo base: 10 pasos](04-flujo-base.md) | 🔵 | El esqueleto de cualquier edición y la ruta según lo que hay en la foto |
+| | [5. Ajustes locales](05-ajustes-locales.md) | 🔵 | Aclarar u oscurecer solo una parte: ojos, sombras, cielo, sujeto y fondo. Qué, cómo y qué significa |
+| | [6. Herramientas avanzadas](06-herramientas-avanzadas.md) | 🔴 | Curves, Supercontrast, Color Harmony, Dodge & Burn, Light Depth, Black & White, Landscape, Creative |
+| **III · Por tipo de foto** | [7. Safari 🦁](07-safari.md) | 🔵 | Ruido, contraluz, luz dura, el animal como protagonista, casos concretos |
+| | [8. Paisaje y ciudad 🏜️](08-paisaje.md) | 🔵 | Cielo y suelo, profundidad, dunas, atardecer, montaña, agua, hora azul; **calle y arquitectura**: verticales, blanco y negro, interiores |
+| | [9. Noche 🌌](09-noche.md) | 🔵 → 🔴 | Vía Láctea, apilar una serie, contaminación lumínica, luces artificiales, charca con focos, fuego, luna |
+| **IV · Más allá de una foto** | [10. Recetas completas](10-recetas.md) ⚠️ | 🔵 | Cinco casos de principio a fin (*provisional*) |
+| | [11. Trabajar en serie](11-trabajar-en-serie.md) | 🔵 | Sync Adjustments, presets propios, coherencia |
+| | [12. Varias fotos en una](12-varias-fotos.md) | 🔴 | HDR Merge, Panorama Stitching, Focus Stacking, Upscale, herramientas generativas |
+| | [13. Exportar](13-exportar.md) | 🔵 | Formatos, tamaños por uso, impresión |
+| | [14. Ética y ubicación](14-etica.md) | 🟢 | Qué es manipular, concursos, GPS y fauna amenazada |
+| | [15. Disparar mejores JPEG](15-disparar-mejores-jpeg.md) | 🔵 | Ajustes de cámara para la próxima vez (y que sea RAW) |
+| **V · Referencia** | [16. Errores y lista](16-errores-y-lista.md) | ✅ | Errores típicos, lista de comprobación imprimible y la prueba «¿me he pasado?» |
+| | [17. Atajos de teclado](17-atajos.md) | 📋 | Atajos de macOS verificados |
+| | [18. Glosario](18-glosario.md) | 📋 | Términos básicos |
+| | [19. Preguntas frecuentes](19-preguntas-frecuentes.md) | 📋 | Dudas habituales |
+| | [20. Fuentes](20-fuentes.md) | ✅ | Documentación oficial de Skylum consultada |
+
+**Niveles:** 🟢 iniciación (nunca has editado una foto) · 🔵 básico (el método y las recetas) · 🔴 avanzado · ✅ lista o fuentes · 📋 referencia.
 
 ## ⌨️ Los diez atajos que más vas a usar
 

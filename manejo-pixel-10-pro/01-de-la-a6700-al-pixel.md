@@ -21,11 +21,11 @@ De las especificaciones técnicas que publica Google para el Pixel 10 Pro
 
 | | |
 |---|---|
-| **Gran angular** (la principal, «1x») | 50 MP · ƒ/1,68 · 82° · sensor de 1/1,3" · estabilización óptica |
-| **Ultra gran angular** («0,5x») | 48 MP · ƒ/1,7 · 123° · sensor de 1/2,55" · enfoque automático y **Enfoque macro** |
-| **Teleobjetivo** («5x») | 48 MP · ƒ/2,8 · 22° · zoom óptico de 5 aumentos · sensor de 1/2,55" · estabilización óptica |
+| **Gran angular** (la principal, «1x») | 50 MP · f/1.68 · 82° · sensor de 1/1,3" · estabilización óptica |
+| **Ultra gran angular** («0,5x») | 48 MP · f/1.7 · 123° · sensor de 1/2,55" · enfoque automático y **Enfoque macro** |
+| **Teleobjetivo** («5x») | 48 MP · f/2.8 · 22° · zoom óptico de 5 aumentos · sensor de 1/2,55" · estabilización óptica |
 | **Zoom** | «Calidad óptica» a 0,5, 1, 2, 5 y 10 aumentos · **Zoom Pro** hasta 100 aumentos |
-| **Frontal** | 42 MP · ƒ/2,2 · 103° · enfoque automático |
+| **Frontal** | 42 MP · f/2.2 · 103° · enfoque automático |
 | **Pantalla** | 6,3" OLED, hasta 3.300 nits de brillo máximo |
 | **Batería** | 4.870 mAh (típica) · carga por USB-C y Qi2 |
 | **Cuerpo** | 207 g · IP68 (agua y polvo; Google avisa de que no es permanente) · USB-C 3.2 |

@@ -55,7 +55,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 | **Luces** | Zonas claras con detalle | Highlights |
 | **Blancos** | El punto más claro | Whites |
 
-**Por qué importa:** cuando una foto "está mal", casi siempre es porque una zona está demasiado clara u oscura respecto a las demás. En vez de subir o bajar toda la foto, tocas **solo la zona que falla**.
+**Por qué importa:** cuando una foto «está mal», casi siempre es porque una zona está demasiado clara u oscura respecto a las demás. En vez de subir o bajar toda la foto, tocas **solo la zona que falla**.
 
 **Cada zona en la escena real:**
 
@@ -70,7 +70,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 ## 1.3. El histograma y el aviso de recorte
 
 - El **histograma** es una gráfica del brillo: **izquierda oscuro, derecha claro**.
-- Si la "montaña" toca el borde derecho, hay **luces quemadas**; si toca el izquierdo, **negros empastados**.
+- Si la «montaña» toca el borde derecho, hay **luces quemadas**; si toca el izquierdo, **negros empastados**.
 - El **aviso de recorte** pinta en la foto las zonas quemadas o empastadas. En Luminar se activa y desactiva con **`J`**.
 - **Dónde está en Luminar:** menú **View > Show Histogram**. Un **clic sobre el histograma** alterna entre la vista conjunta y los canales **rojo, verde y azul** por separado. Los **dos triángulos** de las esquinas superiores activan los avisos: el izquierdo pinta en azul los negros puros y el derecho, en rojo, los blancos puros.
 - **Mira los canales por separado cuando domina un color** (dunas rojas, un atardecer, un animal bajo un foco naranja). Si el canal rojo ya toca el borde derecho, no añadas calidez ni saturación: ese color no tiene más margen.
@@ -83,7 +83,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 - **Temperature:** azul ↔ amarillo. Corrige una luz demasiado fría o cálida.
 - **Tint:** verde ↔ magenta. Corrige dominantes raras.
 - **Cuentagotas** (**`W`**, con Develop → Color abierto): haces clic en algo que debería ser **gris o blanco neutro** y Luminar corrige el resto.
-- **Importante:** no se trata de dejar todo "neutro", sino de que el color sea **creíble**. Un atardecer tiene que ser cálido; una noche, ligeramente fría.
+- **Importante:** no se trata de dejar todo «neutro», sino de que el color sea **creíble**. Un atardecer tiene que ser cálido; una noche, ligeramente fría.
 
 **Dónde hacer clic con el cuentagotas (y dónde no):**
 
@@ -103,7 +103,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 
 - **Contraste global:** separa más las zonas claras de las oscuras en toda la foto (**Smart Contrast**, curva en S).
 - **Contraste local** (**Structure AI**, **Details**): aumenta el contraste **dentro de cada zona pequeña**. Hace que se vean las texturas: el pelo de un animal, la corteza de un árbol, las ondas de una duna.
-- **El exceso de contraste local** es el error más típico de la edición moderna: halos, aspecto "HDR" y fotos sucias.
+- **El exceso de contraste local** es el error más típico de la edición moderna: halos, aspecto «HDR» y fotos sucias.
 
 **Las tres escalas del contraste en Luminar.** La herramienta **Details** las separa:
 
@@ -113,7 +113,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 | **Media** | Arrugas de la piel del elefante, corteza, ondas de duna | Medium Details |
 | **Grande** | Contornos de los objetos, volumen | Large Details |
 
-El **halo** aparece cuando el contraste local es demasiado fuerte: alrededor de un animal oscuro sobre un cielo claro sale una "aura" clara. Si lo ves, baja **Large Details** o **Structure AI**, o protege el cielo con una máscara.
+El **halo** aparece cuando el contraste local es demasiado fuerte: alrededor de un animal oscuro sobre un cielo claro sale una «aura» clara. Si lo ves, baja **Large Details** o **Structure AI**, o protege el cielo con una máscara.
 
 ## 1.6. Ruido y nitidez: siempre van juntos
 

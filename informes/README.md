@@ -4,6 +4,7 @@ Los informes de las investigaciones y auditorías del repo, del más reciente al
 
 | Fecha | Informe | De qué trata |
 |---|---|---|
+| 30 nov. 2026 | [Auditoría de estilo y orden](auditoria-de-estilo.md) | Guías para cualquier salida, sin datos sin fuente, tipografía y nombres coherentes, «En este capítulo» en los capítulos largos, fuentes de retoques por apartados e índice de `pdf/` |
 | 29 nov. 2026 | [Auditoría para que sea más fácil](auditoria-de-facilidad.md) | Portada corta, un solo orden de secciones, PENDIENTES por lo que necesitas en la mano, la misma plantilla en todos los capítulos y los saltos de página falsos de los PDF |
 | 28 nov. 2026 | [Auditoría para consultar y revisar](auditoria-de-consulta.md) | Estructura de los capítulos, enlaces externos, recuentos, marcas desfasadas, nombres de lugar y destinos nuevos; qué se arregló y qué queda |
 | 28 nov. 2026 | [Huecos y reordenación](huecos-y-reordenacion.md) | Los huecos de safari, calle, arquitectura, time-lapse y astro; la reordenación por temas; los capítulos de los maestros y de cómo mejorar |
