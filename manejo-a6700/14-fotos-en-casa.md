@@ -8,6 +8,10 @@
 
 > 🟢 **Iniciación** → 🔵 básico en las últimas ideas · Da por sabido: los tres números ([capítulo 1](01-de-movil-a-la-a6700.md)) · Te desbloquea: practicar la luz, la exposición, el enfoque y la composición cualquier tarde, con lo que hay en casa, y llegar a la próxima salida con las manos entrenadas.
 
+<!-- indice -->
+**En este capítulo:** [La ventana: la luz que lo explica todo](#1--la-ventana-la-luz-que-lo-explica-todo) · [Clave baja: fondo negro sin estudio](#2--clave-baja-fondo-negro-sin-estudio) · [Clave alta: blanco sobre blanco](#3--clave-alta-blanco-sobre-blanco) · [Bokeh de luces de Navidad](#4--bokeh-de-luces-de-navidad) · [Congelar una salpicadura](#5--congelar-una-salpicadura) · [Gotas y refracción](#6--gotas-y-refracción) · [Pintar con luz](#7--pintar-con-luz) · [La ventana como mirador: estelas y time-lapse](#8--la-ventana-como-mirador-estelas-y-time-lapse) · [Persianas y sombras duras](#9--persianas-y-sombras-duras) · [Miniaturas a su altura](#10--miniaturas-a-su-altura) · [Retrato y autorretrato con luz de ventana](#11--retrato-y-autorretrato-con-luz-de-ventana) · [El balance de blancos como pincel](#12--el-balance-de-blancos-como-pincel) · [Varias fotos para una: HDR y apilado de enfoque](#13--varias-fotos-para-una-hdr-y-apilado-de-enfoque) · [El plan: cuatro semanas, dos tardes por semana](#el-plan-cuatro-semanas-dos-tardes-por-semana) · [Si sale mal…](#si-sale-mal) · [Referencias](#referencias)
+<!-- /indice -->
+
 En casa tienes lo que fuera no tienes: **controlas la luz, el tiempo y el
 sujeto**. La fruta no se va, la ventana está siempre en el mismo sitio y
 puedes repetir la misma foto veinte veces cambiando una sola cosa. Así se
@@ -98,7 +102,7 @@ objeto y más lejos están las luces, más grandes los círculos.
 
 **Variante:** recorta una forma pequeña (un corazón, una estrella de 1 cm)
 en el centro de un círculo de cartulina negra y ponlo delante del objetivo.
-El bokeh toma esa forma.
+El *bokeh* toma esa forma.
 
 **Entrenas:** la profundidad de campo y la distancia entre el sujeto y el
 fondo ([conceptos, óptica](../conceptos/05-optica.md)).
@@ -129,14 +133,14 @@ anticipado. Y el precio de la velocidad: más ISO, más ruido.
 llover) y, detrás, a medio metro, algo de color (una flor, una pantalla).
 
 **Ajustes:** A · f/4 · ISO AUTO · MF con lupa (`Amplific. enfoque`, C3) y
-peaking.
+*peaking*.
 
 **Cómo:** cada gota funciona como una lente: dentro se ve la imagen de
 detrás, **del revés**. Con el Viltrox, a 0,3 m, solo llegas a gotas grandes;
 con el 70-350 a 350 mm (si lo tienes), mucho más cerca. Enfoca **a la gota**,
 no al fondo.
 
-**Entrenas:** el enfoque fino con lupa y peaking ([capítulo 5](05-enfocar-el-11mm.md)).
+**Entrenas:** el enfoque fino con lupa y *peaking* ([capítulo 5](05-enfocar-el-11mm.md)).
 
 **Aprobado cuando** hay una gota nítida con la imagen dentro.
 

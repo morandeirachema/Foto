@@ -65,11 +65,11 @@ De las especificaciones técnicas que publica Google para el Pixel 10 Pro
 
 | | |
 |---|---|
-| **Gran angular** (la principal, «1x») | 50 MP · ƒ/1,68 · 82° · sensor de 1/1,3" · estabilización óptica |
-| **Ultra gran angular** («0,5x») | 48 MP · ƒ/1,7 · 123° · sensor de 1/2,55" · enfoque automático y **Enfoque macro** |
-| **Teleobjetivo** («5x») | 48 MP · ƒ/2,8 · 22° · zoom óptico de 5 aumentos · sensor de 1/2,55" · estabilización óptica |
+| **Gran angular** (la principal, «1x») | 50 MP · f/1.68 · 82° · sensor de 1/1,3" · estabilización óptica |
+| **Ultra gran angular** («0,5x») | 48 MP · f/1.7 · 123° · sensor de 1/2,55" · enfoque automático y **Enfoque macro** |
+| **Teleobjetivo** («5x») | 48 MP · f/2.8 · 22° · zoom óptico de 5 aumentos · sensor de 1/2,55" · estabilización óptica |
 | **Zoom** | «Calidad óptica» a 0,5, 1, 2, 5 y 10 aumentos · **Zoom Pro** hasta 100 aumentos |
-| **Frontal** | 42 MP · ƒ/2,2 · 103° · enfoque automático |
+| **Frontal** | 42 MP · f/2.2 · 103° · enfoque automático |
 | **Pantalla** | 6,3" OLED, hasta 3.300 nits de brillo máximo |
 | **Batería** | 4.870 mAh (típica) · carga por USB-C y Qi2 |
 | **Cuerpo** | 207 g · IP68 (agua y polvo; Google avisa de que no es permanente) · USB-C 3.2 |
@@ -265,7 +265,7 @@ no baile. Aun así, apoya los codos; a 20x el móvil tiembla como un tele.
 
 Por defecto el teléfono elige la cámara por ti. Con poca luz puede darte un
 recorte de la principal cuando has pedido 5x, porque el tele es menos
-luminoso (ƒ/2,8 contra ƒ/1,68). Si quieres decidir tú:
+luminoso (f/2.8 contra f/1.68). Si quieres decidir tú:
 
 1. `Ajustes → [Pro]`.
 2. Junto a `Selección de lente`, toca `Manual`.
@@ -288,7 +288,7 @@ salvará cambiando de lente cuando falte luz.
 ## Sujetar el móvil como una cámara
 
 - Dos manos, codos pegados al cuerpo o apoyados en la ventanilla.
-- A partir de 5x, apóyate en algo: un muro, el bean bag, el marco de la puerta.
+- A partir de 5x, apóyate en algo: un muro, el *bean bag*, el marco de la puerta.
 - Espera a que el círculo de enfoque se asiente antes de disparar. A 10x
   tarda un momento.
 - Con sol fuerte no verás la pantalla: brillo al máximo y la mano de visera.
@@ -497,7 +497,7 @@ la del móvil es la que enseñas esa misma noche.
 
 Siendo honesto: saldrán estrellas y la banda de la Vía Láctea, con un
 procesado fuerte y poco margen para editar. No esperes el detalle de una
-toma de 20 segundos a f/1,8 con un sensor APS-C.
+toma de 20 segundos a f/1.8 con un sensor APS-C.
 
 ## Si sale mal…
 

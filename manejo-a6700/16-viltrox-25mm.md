@@ -4,11 +4,11 @@
 
 *Parte III · Equipo y objetivos*
 
-# 16. El Viltrox AF 25 mm F1.7 Air — el objetivo "normal" del kit
+# 16. El Viltrox AF 25 mm F1.7 Air — el objetivo «normal» del kit
 
 > 🔵 **Básico** · Da por sabido: el [capítulo 4](04-configuracion-basica.md) y [Enfocar el 11 mm](05-enfocar-el-11mm.md) (la lupa y el *peaking*) · Te desbloquea: el hueco entre el 11 mm y el 70-350 (retrato, calle, interiores y poca luz) y saber manejar un objetivo **sin interruptor AF/MF**.
 
-**Qué resuelve.** Con el 11 mm (16,5 mm equivalentes) y el 70-350 prestado (105–525 mm equivalentes) queda un hueco justo donde vive la fotografía de viaje "a la altura de los ojos": personas, calles, mesas, interiores. El Viltrox 25 mm F1.7 lo cubre: **37,5 mm equivalentes**, mucha luz (f/1.7) y 170 g. La diferencia práctica con los dos Sony del kit (tu 11 mm y el 70-350 **prestado**) es una: **no tiene interruptor AF/MF**. El enfoque manual se elige **en la cámara**, y eso cambia la noche.
+**Qué resuelve.** Con el 11 mm (16,5 mm equivalentes) y el 70-350 prestado (105–525 mm equivalentes) queda un hueco justo donde vive la fotografía de viaje «a la altura de los ojos»: personas, calles, mesas, interiores. El Viltrox 25 mm F1.7 lo cubre: **37,5 mm equivalentes**, mucha luz (f/1.7) y 170 g. La diferencia práctica con los dos Sony del kit (tu 11 mm y el 70-350 **prestado**) es una: **no tiene interruptor AF/MF**. El enfoque manual se elige **en la cámara**, y eso cambia la noche.
 
 > Esta guía da por hecho que tu Viltrox es el **AF 25 mm F1.7 Air** con montura E. Si el tuyo es otro modelo, las cifras de la ficha pueden cambiar.
 
@@ -26,7 +26,7 @@
 | Filtro | **52 mm** (el 11 mm es de 55 y el 70-350 de 67: ningún filtro sirve para los tres) |
 | Peso y tamaño | 170 g · unos 64 × 54 mm |
 | Estabilizador | No: lo pone el IBIS de la cámara |
-| Sellado | No tiene juntas de sellado, según la review de Digital Camera World (algún vendedor dice lo contrario: trátalo como **no sellado** y protégelo del polvo) |
+| Sellado | No tiene juntas de sellado, según el análisis de Digital Camera World (algún vendedor dice lo contrario: trátalo como **no sellado** y protégelo del polvo) |
 | Firmware | Puerto **USB-C** en la montura, para actualizarlo |
 
 ## Receta rápida
@@ -46,13 +46,13 @@ Con el 11 mm y el 70-350, el interruptor del barrilete **manda** sobre el menú.
 - **Pasar a MF:** `Enfoque → [AF/MF] → [Modo de enfoque]` → **`Enfoque man.`** Es lo que tienes que hacer de noche: `Verificac. luminosa` (C1) **solo funciona en MF**.
 - **Volver a AF:** el mismo sitio → `AF continuo` (AF-C) o `AF toma sencilla` (AF-S).
 - **Más rápido, con un botón:** asigna **`Alter. select. AF/MF`** (alterna AF y MF con cada pulsación) o **`Reten. select. AF/MF`** (MF solo mientras mantienes pulsado) a un botón libre, en `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]`. Ambos nombres están verificados ([verificación de los menús](21-verificacion-de-menus.md)). C1 y C3 ya están ocupados por la botonera del repo ([diales y botones](03-diales-y-botones.md)), así que elige otro.
-- **Al volver a un Sony**, recuerda que su interruptor vuelve a mandar. Si la cámara "no enfoca" tras cambiar de objetivo, mira primero el interruptor del Sony y luego `Modo de enfoque`.
+- **Al volver a un Sony**, recuerda que su interruptor vuelve a mandar. Si la cámara «no enfoca» tras cambiar de objetivo, mira primero el interruptor del Sony y luego `Modo de enfoque`.
 
 > **Ojo con MR2.** La receta de astro (MR2) está pensada para el 11 mm, que pasa a MF con su interruptor. Con el Viltrox montado, al cargar MR2 comprueba en pantalla que la cámara está de verdad en MF; si no, pon `Modo de enfoque` en `Enfoque man.`.
 
 ## El enfoque, situación a situación
 
-**De día:** igual que con cualquier objetivo. Enfoque con el pulgar (**AF-ON**, [enfocar el 11 mm](05-enfocar-el-11mm.md)) y el reconocimiento de motivo: `Humano` para personas, `Animal` o `Ave` para fauna. La review de Digital Camera World describe el AF como "no especialmente rápido, pero suficiente" y preciso de forma constante. Para acción rápida (niños o animales corriendo), pruébalo antes de fiarte.
+**De día:** igual que con cualquier objetivo. Enfoque con el pulgar (**AF-ON**, [enfocar el 11 mm](05-enfocar-el-11mm.md)) y el reconocimiento de motivo: `Humano` para personas, `Animal` o `Ave` para fauna. El análisis de Digital Camera World describe el AF como «no especialmente rápido, pero suficiente» y preciso de forma constante. Para acción rápida (niños o animales corriendo), pruébalo antes de fiarte.
 
 **Hiperfocal** (con el mismo círculo de confusión que el resto del repo, explicado en [óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)): con 25 mm hace falta cerrar mucho más que con el 11 mm para tener todo nítido. Para la calle, el uso práctico es el [enfoque por zonas](13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas).
 
@@ -73,7 +73,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 - **Tiempo máximo sin trazos (regla del 500, aproximada):** 500 ÷ 37,5 ≈ **13 s**. Empieza en **10–13 s**, frente a los 20 s del 11 mm. Con la misma apertura, menos segundos dan menos luz: compensa con **ISO 3200**.
 - **Para qué sirve:** un trozo de cielo **más cerrado** (el núcleo de la Vía Láctea, una constelación) o una **panorámica** de varias tomas que luego une Luminar (**Panorama Stitching**, [retoques 12.2](../retoques/12-varias-fotos.md)).
 - **Para qué no:** la postal con todo el cielo y un árbol cerca. Ahí manda el 11 mm.
-- **Comprueba las esquinas** en tu primera noche: amplía al 100 % una estrella de la esquina. Si sale con "alitas" o alargada, cierra a f/2.8. Las fuentes consultadas para esta guía no evalúan su comportamiento en astro, así que compruébalo tú.
+- **Comprueba las esquinas** en tu primera noche: amplía al 100 % una estrella de la esquina. Si sale con «alitas» o alargada, cierra a f/2.8. Las fuentes consultadas para esta guía no evalúan su comportamiento en astro, así que compruébalo tú.
 
 ## Antes de usarlo en serio
 
@@ -112,7 +112,7 @@ fotos nítidas y sabes cuándo el 25 mm es mejor elección que el 11 mm.
 ## Referencias
 
 - Viltrox (fabricante; ficha del objetivo y descargas de firmware): <https://viltrox.com/>
-- Review y ficha técnica, Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
+- Análisis y ficha técnica, Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
 - Ficha en B&H: <https://www.bhphotovideo.com/c/product/1876138-REG/viltrox_af_25_1_7_e_af_25mm_f_1_7_e.html/overview>
 - Profundidad de campo e hiperfocal, con calculadora: <https://www.dofmaster.com/dofjs.html>
 - Guía de ayuda a6700, `Modo de enfoque` y asignación de AF/MF: <https://helpguide.sony.net/ilc/2320/v1/es/>

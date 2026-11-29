@@ -20,7 +20,7 @@ Estas herramientas están en la pestaña **Extra**. La documentación de Skylum 
   - **Auto Alignment:** alinea las tomas si disparaste a mano.
   - **Ghost Reduction:** corrige lo que se movió entre tomas (hierba, agua, personas). Eliges la foto de referencia y la intensidad.
   - **Chromatic Aberration Reduction:** quita los bordes de color.
-- **Resultado:** un **TIFF** en la carpeta HDR, que luego editas como cualquier foto. El aspecto "HDR" exagerado viene de la edición posterior, no de la fusión: edita con suavidad.
+- **Resultado:** un **TIFF** en la carpeta HDR, que luego editas como cualquier foto. El aspecto «HDR» exagerado viene de la edición posterior, no de la fusión: edita con suavidad.
 - **Con fauna, casi nunca:** los animales se mueven entre una toma y otra.
 
 ## 12.2. Panorama Stitching

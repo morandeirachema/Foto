@@ -12,7 +12,7 @@
 
 | Error | Cómo se reconoce | Solución en Luminar |
 |---|---|---|
-| **Exceso de saturación** | Colores "fosforito", pieles naranjas | Vibrance en vez de Saturation; HSL a la baja |
+| **Exceso de saturación** | Colores «fosforito», pieles naranjas | Vibrance en vez de Saturation; HSL a la baja |
 | **Exceso de contraste local** | Halos, aspecto HDR sucio | Bajar Structure AI y Large Details; máscara para el cielo |
 | **Sombras abiertas de más** | Foto gris y plana, ruido | Menos Shadows; Blacks abajo |
 | **Reducción de ruido excesiva** | Pelo, piel o estrellas de plástico | Bajar Luminosity Denoise; Details con cuidado |
@@ -21,7 +21,7 @@
 | **Bordes de máscara visibles** | Línea alrededor del sujeto | Feather, Shift Edge; revisar con `/` |
 | **Color poco creíble** | Atardecer neutro, noche naranja | Recordar cómo era la luz real |
 | **Pantalla demasiado brillante** | Las fotos se ven oscuras en otras pantallas | Brillo de pantalla moderado |
-| **Viñeteado evidente** | Esquinas negras "de filtro" | Vignette suave |
+| **Viñeteado evidente** | Esquinas negras «de filtro» | Vignette suave |
 | **Dehaze fuerte en toda la foto** | Colores pesados, sin profundidad | Dehaze más bajo o con máscara |
 | **Fotos de una serie que no casan** | Una más saturada u oscura que las demás | Sync Adjustments y revisión conjunta |
 | **Editar cansado** | Al día siguiente todo parece exagerado | Descansar y bajar lo que sobre |
@@ -74,7 +74,7 @@ REVISIÓN Y SALIDA
 
 ## 16.3. ¿Me he pasado? La prueba de dos minutos
 
-Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta un poco más". Por eso no sirve preguntarte si te gusta; sirven **pruebas que no dependen de tu ojo cansado**. Haz estas cinco, en orden, antes de exportar cualquier foto.
+Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre «falta un poco más». Por eso no sirve preguntarte si te gusta; sirven **pruebas que no dependen de tu ojo cansado**. Haz estas cinco, en orden, antes de exportar cualquier foto.
 
 | # | Prueba | Cómo | Te has pasado si… |
 |---|---|---|---|
@@ -90,15 +90,15 @@ Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta 
 
 | Mira… | Te has pasado si… | Qué bajar |
 |---|---|---|
-| **El pelaje o la piel del animal** | Naranja o amarillo "de dibujos animados"; el pelo parece alambre, o cera | Saturation o Vibrance; Structure AI y Details; Luminosity Denoise |
+| **El pelaje o la piel del animal** | Naranja o amarillo «de dibujos animados»; el pelo parece alambre, o cera | Saturation o Vibrance; Structure AI y Details; Luminosity Denoise |
 | **Los ojos** | Son lo más brillante de la foto, con el blanco puro o aspecto de cristal | **Strength** de Dodge & Burn, o borra parte de lo pintado |
 | **El sujeto contra el fondo** | Parece una **pegatina**: borde claro u oscuro, o el fondo mucho más oscuro o borroso de lo creíble | La diferencia entre la máscara y su inversa; sube **Feather** |
 | **El cielo de día** | Azul marino o turquesa, más oscuro que el suelo; escalones en el degradado; una franja clara sobre el horizonte o la duna | Luminancia y saturación del azul; Dehaze; la fuerza de la máscara del cielo |
 | **La arena y las dunas** | Naranja fosforito y sin ondas: el color ha tapado el relieve | Saturación del naranja y del rojo |
 | **La hierba y los árboles** | Verde neón o amarillo limón | Saturación del verde y del amarillo en HSL |
-| **Las sombras** | Grises y lechosas, con manchas de color; toda la foto tiene aspecto "HDR" | Shadows; Accent AI; Structure AI |
+| **Las sombras** | Grises y lechosas, con manchas de color; toda la foto tiene aspecto «HDR» | Shadows; Accent AI; Structure AI |
 | **Los blancos** (nubes, pelaje claro, sal) | Se han vuelto **grises** | Highlights menos abajo; Whites un poco arriba |
-| **El cielo nocturno** | Azul saturado; estrellas con un anillo oscuro o claro; el fondo tiene "gusanos" o manchas; la Vía Láctea parece pintada | Temperature; Dehaze y Structure AI del núcleo; Noiseless AI |
+| **El cielo nocturno** | Azul saturado; estrellas con un anillo oscuro o claro; el fondo tiene «gusanos» o manchas; la Vía Láctea parece pintada | Temperature; Dehaze y Structure AI del núcleo; Noiseless AI |
 | **El fuego y las luces** | La llama es gris; todo es de un único naranja | Highlights menos abajo; saturación del naranja |
 | **Los bordes de la foto** | La viñeta se ve como un círculo oscuro | Vignette |
 | **La foto junto a sus vecinas** | Destaca en la serie por color o contraste | Iguala con Sync Adjustments y revisa |
@@ -107,9 +107,9 @@ Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta 
 
 1. **Entre dos valores, el menor.** En un JPEG, cada ajuste fuerte saca ruido, bandas o halos.
 2. **Un solo protagonista por foto.** Si has subido el color, deja tranquilo el contraste; si has trabajado el sujeto, no toques también el cielo.
-3. **Enséñala en el móvil a alguien.** Si lo primero que dice es "qué colores" y no "qué leona", el retoque se nota más que la foto.
+3. **Enséñala en el móvil a alguien.** Si lo primero que dice es «qué colores» y no «qué leona», el retoque se nota más que la foto.
 
-Para lo que cada herramienta hace cuando te pasas, mira la columna "te has pasado si…" de [las herramientas, una a una](03-herramientas-una-a-una.md).
+Para lo que cada herramienta hace cuando te pasas, mira la columna «te has pasado si…» de [las herramientas, una a una](03-herramientas-una-a-una.md).
 
 <!-- nav -->
 [← Anterior](15-disparar-mejores-jpeg.md) · [Índice](README.md) · [Siguiente →](17-atajos.md)

@@ -15,13 +15,13 @@
 | **Ruido** | Amanecer y atardecer, teleobjetivo, velocidad alta → ISO alto |
 | **Animal oscuro, cielo quemado** | Animales a contraluz o con el cielo detrás |
 | **Luz dura de mediodía** | Sombras negras bajo los ojos y la tripa, contraste excesivo |
-| **Calima, polvo y aire caliente** | Fotos "lavadas", con poco contraste y menos nitidez a distancia |
+| **Calima, polvo y aire caliente** | Fotos «lavadas», con poco contraste y menos nitidez a distancia |
 | **Animal pequeño en el encuadre** | Estaba lejos → hay que recortar mucho |
 | **Ligero movimiento** | Desde el vehículo, con el animal en movimiento o con poca luz |
 | **Fondo que distrae** | Ramas, hierba, vehículos, otros animales |
 | **Dominante de color** | Luz anaranjada al amanecer, tierra roja que lo tiñe todo |
 | **Manchas oscuras en el cielo** | Polvo en el sensor o en el objetivo |
-| **Imagen que "ondula"** | Aire caliente sobre el suelo: el animal lejano se ve blando y deformado |
+| **Imagen que «ondula»** | Aire caliente sobre el suelo: el animal lejano se ve blando y deformado |
 
 ## 7.2. Paso a paso
 
@@ -128,7 +128,7 @@
 
 **Elefantes y rinocerontes:**
 - **Structure AI** +20/+30 y **Medium Details**: la textura de la piel es su mayor atractivo.
-- Si están cubiertos de barro rojizo, no lo "corrijas": es parte de la escena.
+- Si están cubiertos de barro rojizo, no lo «corrijas»: es parte de la escena.
 
 **Polvo levantado por los animales:**
 - Es atmósfera, sobre todo a contraluz. No uses **Dehaze**: lo eliminaría.

@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Construye una sección del repo (conceptos, manejo-a6700, retoques o manejo-pixel-10-pro) a partir de sus capítulos:
-#   1. actualiza el bloque de navegación anterior/índice/siguiente de cada capítulo (<carpeta>/NN-*.md),
-#   2. une todos los capítulos (sin la navegación) en <carpeta>/guia-completa.md,
+#   1. actualiza el bloque de navegación anterior/índice/siguiente de cada capítulo (<carpeta>/NN-*.md)
+#      y, en los capítulos largos, la línea «En este capítulo» (tools/indices.py),
+#   2. une todos los capítulos (sin la navegación ni «En este capítulo») en <carpeta>/guia-completa.md,
 #   3. convierte ese archivo en un PDF A4, pdf/guia-<carpeta>.pdf, con pandoc y Chrome sin interfaz.
 #      En el PDF, los diagramas Mermaid se sustituyen por una nota breve (GitHub sí los dibuja).
 # Uso: ./pdf/generar-guia.sh <carpeta> [--no-pdf]
@@ -23,9 +24,11 @@ CHROME="${CHROME:-/Applications/Google Chrome.app/Contents/MacOS/Google Chrome}"
 chapters=("$dir"/[0-9][0-9]-*.md)
 n=${#chapters[@]}
 
+strip_indice() { sed '/^<!-- indice -->$/,/^<!-- \/indice -->$/d' | cat -s; }
 strip_nav() { sed '/^<!-- nav -->$/,/^<!-- \/nav -->$/d' "$1" | sed -e :a -e '/^\n*$/{$d;N;ba' -e '}' | sed '/./,$!d'; }
 
-# 1. Navegación
+# 1. Índice de los capítulos largos y navegación
+python3 tools/indices.py "$dir"
 for ((i = 0; i < n; i++)); do
   f=${chapters[$i]}
   prev=""; next=""
@@ -41,7 +44,7 @@ done
   echo "<!-- Archivo generado por pdf/generar-guia.sh a partir de $dir/. No lo edites a mano. -->"
   echo
   for ((i = 0; i < n; i++)); do
-    strip_nav "${chapters[$i]}"
+    strip_nav "${chapters[$i]}" | strip_indice
     ((i < n - 1)) && printf '\n---\n\n'
   done
 } > "$GUIDE_MD"

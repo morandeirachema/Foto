@@ -8,7 +8,7 @@
 
 ---
 
-Este repo tiene más de sesenta capítulos. Esta ruta recorre las tres secciones de la cámara: [conceptos](conceptos/README.md), [manejo de la a6700](manejo-a6700/README.md) y [retoques con Luminar](retoques/README.md) (el [Pixel 10 Pro](manejo-pixel-10-pro/README.md) va aparte). Esta página es el **orden** para leerlos si empiezas de cero. Avanza por etapas: no pases a la siguiente hasta poder responder a las preguntas de **"Lo dominas cuando…"** de la etapa en la que estás.
+Este repo tiene más de sesenta capítulos. Esta ruta recorre las tres secciones de la cámara: [conceptos](conceptos/README.md), [manejo de la a6700](manejo-a6700/README.md) y [retoques con Luminar](retoques/README.md) (el [Pixel 10 Pro](manejo-pixel-10-pro/README.md) va aparte). Esta página es el **orden** para leerlos si empiezas de cero. Avanza por etapas: no pases a la siguiente hasta poder responder a las preguntas de **«Lo dominas cuando…»** de la etapa en la que estás.
 
 ```mermaid
 flowchart LR
@@ -43,11 +43,11 @@ flowchart LR
 | 🧠 Entender | **La luz**: cuánta, dura o suave, de dónde, de qué color | [Conceptos 1 · La luz](conceptos/01-la-luz.md) |
 | 🧠 Entender | **La exposición**: velocidad, apertura e ISO, el **paso** y qué precio tiene cada control | [Conceptos 2 · La exposición](conceptos/02-exposicion.md) · en la cámara: [Manejo 1](manejo-a6700/01-de-movil-a-la-a6700.md#los-3-números-y-qué-hacen-en-la-práctica) |
 | 🧠 Entender | **El histograma**: juzgar la exposición sin fiarte de la pantalla | [Conceptos 3 · El histograma](conceptos/03-histograma.md) |
-| 🧠 Entender | **La medición**: por qué la cámara "se equivoca" con fondos claros u oscuros (con el experimento del folio blanco) | [Conceptos 1 · El gris medio](conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) · [Manejo 1 · Medición](manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla) |
-| 🧠 Entender | **JPEG y RAW**: qué guarda cada uno y por qué importa | [Retoques 1.1](retoques/01-conceptos-basicos.md#11-qué-tiene-de-especial-un-jpeg) · [Manejo 1 · RAW](manejo-a6700/01-de-movil-a-la-a6700.md#raw-y-cómo-pasar-fotos-al-móvil-en-el-viaje) |
+| 🧠 Entender | **La medición**: por qué la cámara «se equivoca» con fondos claros u oscuros (con el experimento del folio blanco) | [Conceptos 1 · El gris medio](conceptos/01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) · [Manejo 1 · Medición](manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla) |
+| 🧠 Entender | **JPEG y RAW**: qué guarda cada uno y por qué importa | [Retoques 1.1](retoques/01-conceptos-basicos.md#11-qué-tiene-de-especial-un-jpeg) · [Manejo 1 · RAW](manejo-a6700/01-de-movil-a-la-a6700.md#raw-y-cómo-pasar-fotos-al-móvil-fuera-de-casa) |
 | 📷 Hacer | Moverte por los **menús** y los **botones** | [Manejo 2](manejo-a6700/02-menus-y-primer-dia.md) · [Manejo 3](manejo-a6700/03-diales-y-botones.md) |
 | 📷 Hacer | **Enfocar**: autofoco con el pulgar, lupa, *peaking* e hiperfocal | [Manejo 1 · Enfoque](manejo-a6700/01-de-movil-a-la-a6700.md#enfoque-lo-mínimo-que-hay-que-saber) · [Conceptos 5 · La hiperfocal](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito) · [Manejo 5 · Enfocar el 11 mm](manejo-a6700/05-enfocar-el-11mm.md) |
-| 📷 Hacer | **Practicar en casa**: luz de ventana, clave alta y baja, bokeh, salpicaduras, pintar con luz | [Manejo 14 · Fotos en casa](manejo-a6700/14-fotos-en-casa.md) |
+| 📷 Hacer | **Practicar en casa**: luz de ventana, clave alta y baja, *bokeh*, salpicaduras, pintar con luz | [Manejo 14 · Fotos en casa](manejo-a6700/14-fotos-en-casa.md) |
 | 🎨 Retocar | Cómo funciona **Luminar** por dentro | [Retoques 2](retoques/02-luminar-por-dentro.md) |
 | 🎨 Retocar | **Las herramientas, una a una**: dónde está cada una, qué hace y con qué número empezar | [Retoques 3](retoques/03-herramientas-una-a-una.md) |
 
@@ -92,7 +92,7 @@ flowchart LR
 
 **Practica:**
 - [Balance de blancos](conceptos/04-balance-de-blancos.md#ejercicio-10-minutos) (10 min) · [Configurar la cámara](manejo-a6700/04-configuracion-basica.md#ejercicio-una-tarde-en-casa) (una tarde).
-- [Óptica: perspectiva, profundidad y bokeh](conceptos/05-optica.md#ejercicio-una-tarde) · [Composición: diez fotos de un solo sujeto](conceptos/06-composicion.md#ejercicio-una-tarde).
+- [Óptica: perspectiva, profundidad y *bokeh*](conceptos/05-optica.md#ejercicio-una-tarde) · [Composición: diez fotos de un solo sujeto](conceptos/06-composicion.md#ejercicio-una-tarde).
 - [El cuaderno de composición](conceptos/08-cuaderno-de-composicion.md): 20 ejercicios en escalera ([PDF para imprimir](pdf/cuaderno-de-composicion.pdf)).
 - [Las dos tardes del atlas de encuadres](conceptos/07-atlas-de-encuadres.md#ejercicio-dos-tardes).
 - [Estrellas en tres noches](manejo-a6700/09-estrellas-con-tierra.md).
@@ -141,10 +141,10 @@ flowchart LR
 - [Copia la decisión, no la foto](conceptos/11-los-maestros.md#ejercicio-copia-la-decisión-no-la-foto-una-tarde-por-tema) (una tarde por tema).
 
 **Lo dominas cuando…**
-- [ ] Explicas por qué f/16 no da una foto "más nítida" que f/8, y cuándo cerrar más.
+- [ ] Explicas por qué f/16 no da una foto «más nítida» que f/8, y cuándo cerrar más.
 - [ ] Sabes cuándo subir el ISO es gratis y cuándo cuesta, y lo aplicas de noche.
 - [ ] Calculas, con la tabla de hiperfocal, dónde enfocar un paisaje para que todo salga nítido.
-- [ ] Ves la diferencia entre "acercarse con el tele" y "alejarse con el tele" en una foto de un animal en su paisaje.
+- [ ] Ves la diferencia entre «acercarse con el tele» y «alejarse con el tele» en una foto de un animal en su paisaje.
 - [ ] Usas curvas y Dodge & Burn para dirigir la mirada, no solo para corregir.
 - [ ] Juntas varias fotos en una (estelas apiladas, HDR o apilado de enfoque) y sabes decir cuándo una sola foto no basta.
 - [ ] Sabes decir por qué una foto tuya es correcta pero no buena, y qué cambiarías la próxima vez.
@@ -157,7 +157,7 @@ flowchart LR
 
 ## Etapa 4 · Seguir mejorando
 
-No es "hacer más fotos": es subir **un escalón cada vez** (**nítida → bien expuesta → limpia → con luz → con momento**). Todo está en [Cómo mejorar](conceptos/12-como-mejorar.md):
+No es «hacer más fotos»: es subir **un escalón cada vez** (**nítida → bien expuesta → limpia → con luz → con momento**). Todo está en [Cómo mejorar](conceptos/12-como-mejorar.md):
 
 - **Tu diagnóstico**: lo que dicen tus 2.731 fotos de Namibia (95 % con el tele, la noche oscura, la charca lenta) y qué practicar por eso ([diagnóstico](conceptos/12-como-mejorar.md#tu-diagnóstico-lo-que-dicen-tus-2731-fotos)).
 - **El método de una semana**: la criba de tres, la causa de una palabra y la pregunta de control ([el método](conceptos/12-como-mejorar.md#el-método-el-bucle-de-una-semana)).

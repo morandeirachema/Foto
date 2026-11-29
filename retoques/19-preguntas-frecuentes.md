@@ -27,7 +27,7 @@ Bájala, o quítala y hazlo a mano. Las herramientas de IA son atajos, no obliga
 Algunas dependen de tu versión o licencia (por ejemplo, las versiones *Improved* requieren Luminar for Desktop 1.29.0 o posterior y una licencia que las incluya). Consulta la documentación oficial (sección 20).
 
 **¿Cómo sé si me he pasado editando?**
-Tres pruebas: compara con **`\`**; mira la miniatura junto a otras fotos sin editar; y vuelve a mirarla al día siguiente. Si "salta" por artificial, baja.
+Tres pruebas: compara con **`\`**; mira la miniatura junto a otras fotos sin editar; y vuelve a mirarla al día siguiente. Si «salta» por artificial, baja.
 
 <!-- nav -->
 [← Anterior](18-glosario.md) · [Índice](README.md) · [Siguiente →](20-fuentes.md)

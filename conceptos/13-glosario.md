@@ -21,9 +21,9 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 |---|---|
 | **Velocidad de obturación** | Cuánto tiempo entra la luz en el sensor (1/1000 s, 1/60 s, 20 s…). Rápida congela el movimiento; lenta deja entrar más luz pero mueve la foto ([capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md)) |
 | **Paso** (*stop*) | El doble o la mitad de luz. La unidad de todo el sistema: un paso más de obturación, de apertura o de ISO son lo mismo en luz |
-| **EV** | *Exposure Value*. En la práctica, un sinónimo de "paso": "+1 EV" es "un paso más claro" |
+| **EV** | *Exposure Value*. En la práctica, un sinónimo de «paso»: «+1 EV» es «un paso más claro» |
 | **Exposición equivalente** | Combinaciones distintas de los tres números que dan la misma claridad — y fotos distintas |
-| **Compensación de exposición** | Decirle a la cámara "más claro / más oscuro" que lo que ella cree. En la a6700 funciona **también en M con ISO Auto** (±5 EV) |
+| **Compensación de exposición** | Decirle a la cámara «más claro / más oscuro» que lo que ella cree. En la a6700 funciona **también en M con ISO Auto** (±5 EV) |
 | **Medición** | Cómo mide la cámara la luz: **Multi** (toda la escena; la *matricial* de otras marcas), **puntual** (solo un punto), **puntual vinculada** (ese punto es el de enfoque) |
 | **ETTR** (*expose to the right*) | Exponer lo más a la derecha posible del histograma sin quemar, porque el RAW guarda mucha más información en las altas luces |
 | **Histograma** | El gráfico de cuánta foto hay en cada nivel de brillo: izquierda sombras, derecha luces. La única forma honesta de juzgar la exposición ([chuleta](03-histograma.md)) |
@@ -51,7 +51,7 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 
 | Término | Qué es |
 |---|---|
-| **Focal** | Los milímetros del objetivo: cuánto "acerca" y cuánto ángulo abarca |
+| **Focal** | Los milímetros del objetivo: cuánto «acerca» y cuánto ángulo abarca |
 | **Equivalente** (factor 1,5) | Tu sensor es APS-C: multiplica por 1,5 para comparar con el móvil o con formato completo. 11 mm = 16,5 eq · 70-350 = 105–525 eq |
 | **Apertura** (número f) | El tamaño del agujero por el que entra la luz. Número **pequeño** = agujero grande = más luz |
 | **Apertura variable** | Los zoom baratos y ligeros pierden luz al alargarse: el 70-350 va de f/4.5 a f/6.3 según la focal |
@@ -59,11 +59,11 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | **Hiperfocal** | La distancia a la que enfocar para que todo salga nítido desde su mitad hasta el infinito. Con el 11 mm a f/8: enfoca a 0,8 m; con el 25 mm a f/8, a 3,9 m ([explicada a fondo](05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)) |
 | **Enfoque por zonas** | Dejar el enfoque puesto a una distancia y cerrar el diafragma para que todo lo que pase por una franja salga nítido. Con el 25 mm a f/8 enfocado a 3 m: de 1,7 a 12,7 m ([calle](../manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)) |
 | **Regla del doble** | Sin tabla: enfoca al doble de la distancia de lo más cercano que quieres nítido, y cierra hasta que su hiperfocal quede por debajo |
-| **Círculo de confusión** | El tamaño a partir del cual un punto desenfocado "se nota". En la a6700 se usa 0,020 mm, unos 5 píxeles: nítido en pantalla y en copias pequeñas, justo al 100 % |
+| **Círculo de confusión** | El tamaño a partir del cual un punto desenfocado «se nota». En la a6700 se usa 0,020 mm, unos 5 píxeles: nítido en pantalla y en copias pequeñas, justo al 100 % |
 | **Verticales que se caen** | Las aristas de un edificio que se juntan hacia arriba porque la cámara apunta hacia arriba. Es perspectiva, no defecto del objetivo: cámara a nivel, o **Develop → Transform → Vertical** en Luminar |
 | **Difracción** | El emborronado que aparece al cerrar mucho el diafragma. En tu cámara se nota desde f/11; f/16 es pérdida clara |
-| **Compresión de perspectiva** | Que el fondo parezca "pegado" al sujeto. **La hace la distancia**, no el teleobjetivo |
-| **Coma** | Estrellas de las esquinas con "alitas" a máxima apertura. Se corrige cerrando un tercio o dos tercios |
+| **Compresión de perspectiva** | Que el fondo parezca «pegado» al sujeto. **La hace la distancia**, no el teleobjetivo |
+| **Coma** | Estrellas de las esquinas con «alitas» a máxima apertura. Se corrige cerrando un tercio o dos tercios |
 | **Viñeteo** | Esquinas más oscuras que el centro. Se corrige en revelado en dos clics |
 | **OSS / IBIS / SteadyShot** | Estabilizador: **OSS** en el objetivo, **IBIS** en el cuerpo. Los dos **OFF** sobre trípode |
 

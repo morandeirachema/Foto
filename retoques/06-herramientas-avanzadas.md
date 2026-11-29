@@ -15,14 +15,14 @@ No son imprescindibles, pero dan un control que las herramientas básicas no tie
 - **Eje horizontal:** el brillo **original**, de oscuro (izquierda) a claro (derecha).
 - **Eje vertical:** el brillo **resultante**.
 - **Línea recta en diagonal:** la foto sin cambios.
-- **Mueve** un punto y mira la foto. Lo habitual en una curva es que subir aclare y bajar oscurezca, pero la documentación de Skylum lo describe al revés ("drag down to lighten"): compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Luminar admite hasta **10 puntos**.
+- **Mueve** un punto y mira la foto. Lo habitual en una curva es que subir aclare y bajar oscurezca, pero la documentación de Skylum lo describe al revés («drag down to lighten»): compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Luminar admite hasta **10 puntos**.
 - Selector de curva: **White** (brillo general), **Red**, **Green** y **Blue**.
 
 **Las cuatro curvas más útiles:**
 
 | Curva | Forma | Efecto | Cuándo |
 |---|---|---|---|
-| **S suave** | Un punto un poco abajo en las sombras y otro un poco arriba en las luces | Más contraste sin tocar los extremos | Contraste "limpio", casi siempre |
+| **S suave** | Un punto un poco abajo en las sombras y otro un poco arriba en las luces | Más contraste sin tocar los extremos | Contraste «limpio», casi siempre |
 | **S invertida** | Al revés | Menos contraste | Luz de mediodía muy dura |
 | **Negros levantados** | El extremo izquierdo, hacia arriba | Negros grisáceos, aspecto de película | Estilo; con cuidado en JPEG |
 | **Medios arriba** | Un solo punto en el centro, hacia arriba | Aclara sin tocar blancos ni negros | Foto algo oscura sin quemar el cielo |

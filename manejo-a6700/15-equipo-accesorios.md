@@ -4,28 +4,34 @@
 
 *Parte III · Equipo y objetivos*
 
-# 15. Equipo y accesorios para la a6700 (enfoque budget)
+# 15. Equipo y accesorios para la a6700 — con presupuesto ajustado
 
 > 🔵 **Básico** · Da por sabido: nada · Te desbloquea: saber qué comprar, qué no, y por qué.
 
-El kit del primer viaje (Namibia, noviembre de 2026): se empezó casi de cero y el kit son
-**dos compras y un préstamo** — el cuerpo y el gran angular de astro y
-paisaje, comprados, y el tele de fauna, prestado — elegidos para cubrir safari, charcas nocturnas y cielo con el
-mínimo dinero razonable. La cuarta cámara-que-ya-tienes, el **Pixel 10 Pro**,
-cubre el hueco de en medio
-([su guía](../manejo-pixel-10-pro/README.md)). Ventaja de la montura E de Sony: es la
+<!-- indice -->
+**En este capítulo:** [El cuerpo: Sony a6700](#el-cuerpo-sony-a6700) · [Astrofotografía y paisaje: el Sony E 11mm F1.8](#astrofotografía-y-paisaje-el-sony-e-11mm-f18) · [Objetivo para fauna: el tele](#objetivo-para-fauna-el-tele) · [Accesorios](#accesorios) · [Polvo en el sensor: comprobarlo y limpiarlo](#polvo-en-el-sensor-comprobarlo-y-limpiarlo) · [Referencias](#referencias)
+<!-- /indice -->
+
+El kit del primer viaje (Namibia, noviembre de 2026) se montó casi de cero con
+**dos compras y un préstamo**: el cuerpo y el gran angular de astro y
+paisaje, comprados, y el tele de fauna, prestado. Se eligieron para cubrir
+safari, charcas nocturnas y cielo con el mínimo dinero razonable. El
+**Pixel 10 Pro**, que ya tenías, cubre el hueco de en medio
+([su guía](../manejo-pixel-10-pro/README.md)), y el **Viltrox 25 mm** tiene
+[su capítulo](16-viltrox-25mm.md). Ventaja de la montura E de Sony: es la
 que más fabricantes terceros tiene (Sigma, Tamron, Samyang, Viltrox…) y un
 mercado de segunda mano enorme (<https://www.mpb.com/>), donde casi todo baja
 un 20–40 %.
 
-**El kit del viaje, en una línea**: a6700 (~1.000–1.500 €) + 11mm F1.8
+**El kit del primer viaje, en una línea**: a6700 (~1.000–1.500 €) + 11mm F1.8
 (~400–600 €) + 70-350 G OSS (~850–900 €) ≈ **2.250–3.000 € nuevo** (precios orientativos de noviembre de 2026), o unos
 1.800–2.100 € comprando las dos ópticas de segunda mano en mpb.
 
-> **Estado a 25 de octubre de 2026**: el cuerpo, el **11 mm**, el **70-350**
+> **Estado del kit el 25 de octubre de 2026**, antes del primer viaje (si ha
+> cambiado, apúntalo en [PENDIENTES § 5](../PENDIENTES.md#5--datos-y-decisiones)): el cuerpo, el **11 mm**, el **70-350**
 > (prestado, ya probado, con fechas, seguro y firmware hablados con su
-> dueño; viaja **sin filtro**), el trípode, el bean bag, el frontal, el
-> power bank, las **dos tarjetas V60 de 128 GB**, el lector UHS-II, el
+> dueño; viaja **sin filtro**), el trípode, el *bean bag*, el frontal, el
+> *power bank*, las **dos tarjetas V60 de 128 GB**, el lector UHS-II, el
 > **MacBook Neo** que hace las copias, el SSD de 500 GB (opcional), las tres
 > baterías con su cargador, el kit de limpieza, los adaptadores tipo M y la
 > cinta ya están en casa. **No queda nada imprescindible por comprar**: el
@@ -54,17 +60,17 @@ esta y no otra:
   estabiliza también el 11 mm, que no lleva estabilizador propio.
 - **Intervalómetro integrado**: los timelapses y star trails del
   [capítulo 10](10-astrofotografia.md) sin comprar ni un cable.
-- **26 Mpx APS-C**: margen de recorte en edición, y su recorte 1.5x
+- **26 Mpx APS-C**: margen de recorte en edición, y su recorte 1,5x
   multiplica el alcance aparente de cualquier tele.
 
 Dos peculiaridades que se asumen (y que esta guía ya tiene en cuenta):
 
 - **Una sola ranura de tarjeta** (SD UHS-II): no hay copia automática en
-  segunda tarjeta. La segunda copia del viaje es el **volcado nocturno al
+  segunda tarjeta. La segunda copia, de viaje, es el **volcado nocturno al
   Mac** ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) — con esta cámara no es
   opcional.
 - **La caja no trae cargador**: la batería se carga por USB-C en la propia
-  cámara. Funciona (y un power bank la revive en el campo), y el cargador doble
+  cámara. Funciona (y un *power bank* la revive en el campo), y el cargador doble
   aparte ya está resuelto: cargar dos baterías mientras la cámara sigue
   contigo lo vale.
 
@@ -83,7 +89,7 @@ mpb — es el gran angular nativo de la casa para APS-C
   la cámara, el EXIF sale completo, las correcciones de distorsión y viñeteo
   se aplican solas y el IBIS sabe la focal sin que se la digas. Lleva
   **interruptor AF/MF** y **botón de retención de foco** en el barrilete.
-  Para astro seguirás enfocando a mano (lupa + peaking), pero de día enfoca
+  Para astro seguirás enfocando a mano (lupa + *peaking*), pero de día enfoca
   solo, y eso lo convierte también en el objetivo de paisaje y de
   interiores.
 - **181 g** y rosca de filtro de **55 mm** (ojo: el tele es de 67 — abajo,
@@ -105,7 +111,7 @@ solo.
 |---|---|---|
 | **Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G)** ⭐ | ~850–900 € nuevo (550–650 € en ofertas puntuales) / ~450–520 € usado | **105–525 mm equivalentes en 625 g**: el alcance del safari en un objetivo que se levanta con una mano. Serie G (óptica buena de verdad), motor lineal XD rápido y silencioso, estabilizador OSS, bloqueo de zoom y botón de retención de foco. <https://www.sony.es/lenses/products/sel70350g> |
 | Sony FE 70-300mm G | ~900–1.100 € | Full frame (105–450 eq en esta cámara): más caro, más pesado y con menos alcance. Aquí no compensa |
-| Sigma 150-600mm DG DN OS Sports (E) | ~1.300–1.500 € / menos usado | 600 mm reales (900 eq): mucho más alcance, pero 2,1 kg — pide bean bag para todo. <https://www.sigma-global.com/> |
+| Sigma 150-600mm DG DN OS Sports (E) | ~1.300–1.500 € / menos usado | 600 mm reales (900 eq): mucho más alcance, pero 2,1 kg — pide *bean bag* para todo. <https://www.sigma-global.com/> |
 | Sony FE 200-600mm G | ~1.900 € | El AF de referencia y zoom interno, pero 2,1 kg y fuera de presupuesto |
 | Tamron 150-500mm f/5-6.7 Di III VC VXD | ~1.100–1.400 € | Alternativa intermedia, 1,7 kg. <https://www.tamron.eu/> |
 
@@ -113,8 +119,8 @@ solo.
 retrato apretado de casi todo lo que se acerca a una charca o a una orilla; pesa **625 g**
 —un tercio de lo que pesa un 150-600— y eso cambia el safari entero: se
 levanta con una mano en los cuatro segundos que dura un leopardo, aunque el
-bean bag siga siendo el soporte serio. Su extremo corto de 105 mm eq da el
-"animal en su paisaje" **sin cambiar de objetivo**, que con el polvo de
+*bean bag* siga siendo el soporte serio. Su extremo corto de 105 mm eq da el
+«animal en su paisaje» **sin cambiar de objetivo**, que con el polvo de
 las pistas y una sola bolsa vale oro.
 
 **Dos limitaciones a tener en cuenta**:
@@ -122,7 +128,7 @@ las pistas y una sola bolsa vale oro.
 - **f/6.3 en el extremo largo** es lento para la charca nocturna: allí
   trabajarás a ISO 6400–12800 y salvarás las fotos con reducción de ruido
   por IA (ver [capítulo 7](07-fauna-de-noche.md)). La alternativa
-  luminosa (un 70-200 f/2.8) se sale de presupuesto; el enfoque budget es
+  luminosa (un 70-200 f/2.8) se sale de presupuesto; la opción económica es
   asumir el ISO alto. Consuelo real: por debajo de **200 mm** abre a f/5.6 y
   por debajo de 114 mm a f/5 — encuadrar un poco más ancho es luz gratis.
 - **Empieza en 70 mm** (105 eq): entre el 11 mm y el tele queda un hueco que
@@ -133,7 +139,7 @@ las pistas y una sola bolsa vale oro.
 
 Y algo que **no** tiene: modo macro. Su ampliación máxima es 0,23x a 350 mm
 — vale para texturas y flores grandes, no para insectos; el macro de verdad
-de este viaje lo hace el móvil, que enfoca a 3 cm
+lo hace el móvil, que enfoca a 3 cm
 ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
 
 ## Accesorios
@@ -149,7 +155,7 @@ La etiqueta **V** es la velocidad de **escritura sostenida** garantizada
 (V30 = 30 MB/s, V60 = 60, V90 = 90). Y el detalle que casi nadie explica: en
 la práctica **casi todas las V30 del mercado son UHS-I** (bus limitado a ~104 MB/s) y
 **las V60 y V90 son UHS-II** (bus de hasta 312 MB/s). La a6700 es UHS-II, así
-que la pregunta real no es "¿V30 o V60?" sino "¿UHS-I o UHS-II?".
+que la pregunta real no es «¿V30 o V60?» sino «¿UHS-I o UHS-II?».
 
 **Cómo saber qué tarjeta tienes en la mano** (vale para las que ya tengas por
 casa): dale la vuelta y **cuenta las filas de contactos dorados**. Dos filas =
@@ -171,7 +177,7 @@ existe el búfer, y lo que decide la tarjeta es **cuánto tarda en vaciarlo**:
 Y un dato de la propia cámara que conviene tener en la cabeza: el búfer son
 unas **1.000 fotos en JPEG, 59 en RAW comprimido y solo 23 en RAW comprimido
 sin pérdida** — que es el formato que usa este repo. **23 fotos son unos dos
-segundos** (en RAW sin pérdida la ráfaga va a ~10 fps). O sea: la regla de "ráfagas de 1–2 segundos" no es
+segundos** (en RAW sin pérdida la ráfaga va a ~10 fps). O sea: la regla de «ráfagas de 1–2 segundos» no es
 estilística, es que **el búfer se llena justo ahí**.
 
 **La decisión**: el escenario que lo paga es la charca. Los rinocerontes
@@ -186,12 +192,12 @@ frenan.
   viaje entero dos veces), un **lector de tarjetas UHS-II USB-C** (25–40 €:
   uno UHS-I barato es 3–4 veces más lento y alarga el volcado de cada noche)
   y, **opcional y recomendado**, un **SSD portátil USB-C** — el de 500 GB que
-  ya tienes da dos copias de todo el viaje (si comprases uno: Samsung T7 o
+  ya tienes da dos copias de todo un viaje (si comprases uno: Samsung T7 o
   SanDisk Extreme de 1 TB, 90–150 €). La cuenta en fotos y el paso a paso,
   en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
 - **2 baterías NP-FZ100 extra** (originales de segunda mano o compatibles de
   marca conocida) + **cargador doble por USB (~30–40 €)**: la caja no trae
-  cargador. La cámara carga por USB-C — un power bank la revive en el campo
+  cargador. La cámara carga por USB-C — un *power bank* la revive en el campo
   — pero el cargador doble deja las tres baterías listas cada noche sin
   secuestrar la cámara.
 - **Adaptadores de enchufe del destino + una regleta europea pequeña**:
@@ -203,17 +209,17 @@ frenan.
 - **Trípode**: uno de viaje estable es suficiente (K&F Concept, Manfrotto
   Element, ~100–150 €). Imprescindible para astro y charca nocturna.
 - **Bean bag — qué es**: un saco de tela con cremallera relleno de legumbres
-  o arroz (piensa en un cojín pequeño y denso, tipo saco de "peluche pesado").
+  o arroz (piensa en un cojín pequeño y denso, tipo saco de «peluche pesado»).
   Se pone **a caballo sobre la ventanilla medio subida** y el objetivo se
   apoya encima: el relleno se moldea a la forma del tele, absorbe la
   vibración y da una estabilidad que un trípode no puede dar dentro de un
-  coche. Es EL soporte del safari a 525 mm equivalentes. Cómo se usa:
+  coche. Es **el** soporte del safari a 525 mm equivalentes. Cómo se usa:
   ventanilla a media altura, saco encima, objetivo descansando sobre él y
   presiona la cámara suavemente hacia abajo mientras disparas. Cuesta
-  15–25 € vacío (busca "camera bean bag"), o hazlo tú: una funda pequeña de
+  15–25 € vacío (busca «camera *bean bag*»), o hazlo tú: una funda pequeña de
   cojín con cremallera. Viaja **vacío** (pesa 1,5–2 kg lleno) y se rellena
   allí con arroz o alubias del primer supermercado; se vacía antes de volver.
-- **Filtros: en este viaje no va ninguno** (decisión del 25 de octubre). El
+- **Filtros: en el primer viaje no se llevó ninguno** (decisión del 25 de octubre). El
   70-350 prestado se protege con el parasol siempre puesto, la tapa entre
   escenas y la pera antes de tocar el cristal. Por si algún día los compras,
   el **anillo que ahorra dinero**: los objetivos
@@ -235,7 +241,7 @@ frenan.
   una mirrorless el sensor queda a la vista al desmontar.
 - **Frontal con luz roja** para no arruinar la visión nocturna (ni la de los
   vecinos de mirador).
-- **Prismáticos 8x42 (budget)**: en safari se mira mucho más de lo que se
+- **Prismáticos 8x42 (gama económica)**: en safari se mira mucho más de lo que se
   dispara, y unos prismáticos ahorran cientos de levantamientos del tele
   (y en el coche rinden en pareja: uno busca, otro fotografía). Para
   empezar, 8x42 mejor que 10x42: más campo para encontrar al animal, más
@@ -270,8 +276,8 @@ Las fotos de Namibia tienen **una mancha gris en el cielo, siempre en el mismo s
 - Mercado de segunda mano de confianza: <https://www.mpb.com/>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
 - Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G), ficha oficial: <https://www.sony.es/lenses/products/sel70350g>
-- Viltrox AF 25 mm F1.7 Air, review de Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
-- Reviews de referencia de los dos objetivos Sony (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/> · <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
+- Viltrox AF 25 mm F1.7 Air, análisis de Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
+- Análisis de referencia de los dos objetivos Sony (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/> · <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
 - Soporte oficial Sony (a6700 y firmware de objetivos): <https://www.sony.es/electronics/support>
 
 <!-- nav -->

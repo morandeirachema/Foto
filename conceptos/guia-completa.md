@@ -37,7 +37,7 @@
 - **Cada capítulo abre con su nivel:** 🟢 **Iniciación** (nunca has manejado una cámara en serio) · 🔵 **Básico** (las recetas) · 🔴 **Avanzado** (el porqué, y la foto que no es correcta sino buena). Debajo indica qué da por sabido y qué te desbloquea.
 - **Cada capítulo (salvo el glosario) termina con un ejercicio** de una tarde o menos, con criterio de aprobado.
 - **Los ejemplos salen de viajes reales** (safari, paisaje y cielos nocturnos), pero los conceptos valen en cualquier sitio.
-- **"Capítulo N"** en un capítulo de conceptos se refiere a [Manejo de la a6700](../manejo-a6700/00-introduccion.md), salvo que el enlace diga otra cosa.
+- **«Capítulo N»** en un capítulo de conceptos se refiere a [Manejo de la a6700](../manejo-a6700/00-introduccion.md), salvo que el enlace diga otra cosa.
 - **El orden de todo el repo**, combinando conceptos con la cámara y el retoque, está en la [ruta de aprendizaje](../RUTA.md), con una [autoevaluación](../AUTOEVALUACION.md) por etapa.
 
 ---
@@ -72,10 +72,10 @@ La cámara necesita una **cantidad** concreta de luz para que la foto no salga n
 
 La cámara no sabe qué estás fotografiando. Mide cuánta luz llega y la ajusta para que **la escena, en conjunto, quede gris medio**. Casi siempre acierta, porque casi todas las escenas mezclan claros y oscuros. Falla cuando **una zona muy clara o muy oscura ocupa casi todo el encuadre**:
 
-| Lo que llena el encuadre | Lo que "piensa" la cámara | Lo que hace | Cómo sale | Tu corrección |
+| Lo que llena el encuadre | Lo que «piensa» la cámara | Lo que hace | Cómo sale | Tu corrección |
 |---|---|---|---|---|
-| **Algo muy claro** (nieve, arena, cielo, agua al sol) | "Sobra luz" | Oscurece | La nieve sale gris, el animal sale negro | **Suma: +0,7 a +1** |
-| **Algo muy oscuro** (noche, agua en sombra, fondo negro) | "Falta luz" | Aclara | Lo iluminado se quema: la garza blanca, el rinoceronte en el foco | **Resta: −0,7 a −1** |
+| **Algo muy claro** (nieve, arena, cielo, agua al sol) | «Sobra luz» | Oscurece | La nieve sale gris, el animal sale negro | **Suma: +0,7 a +1** |
+| **Algo muy oscuro** (noche, agua en sombra, fondo negro) | «Falta luz» | Aclara | Lo iluminado se quema: la garza blanca, el rinoceronte en el foco | **Resta: −0,7 a −1** |
 
 **La regla más corta: corrige lo que ves en el sujeto.** ¿Sale **quemado** (demasiado blanco, sin detalle)? → **−**. ¿Sale **oscuro**? → **+**. La compensación mueve la foto en la dirección que quieres.
 
@@ -119,11 +119,11 @@ Después de verlo una vez, no se olvida: **la cámara lo pone todo gris; tú le 
 
 **Qué significa para la foto:** el volumen que vemos en una foto plana (que solo tiene dos dimensiones) **lo crean las sombras**. Sin sombras no hay relieve; con demasiadas, no hay detalle. Por eso la luz lateral y baja es la favorita del paisaje, y la frontal, la más segura pero la más sosa.
 
-**Con contraluz, la cámara se equivoca:** ve mucha luz de fondo y oscurece la foto. El sujeto sale negro. O lo aceptas (silueta) o compensas la exposición hacia arriba y dejas que el fondo se queme ([capítulo 1 de manejo, "Medición"](../manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla)).
+**Con contraluz, la cámara se equivoca:** ve mucha luz de fondo y oscurece la foto. El sujeto sale negro. O lo aceptas (silueta) o compensas la exposición hacia arriba y dejas que el fondo se queme ([capítulo 1 de manejo, «Medición»](../manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla)).
 
 ## 4 · De qué color es
 
-La luz "blanca" no existe en la práctica: cada fuente tiene su color, medido como **temperatura de color** en grados **Kelvin (K)**. Las cifras bajas son cálidas (naranjas) y las altas, frías (azuladas). El ojo humano se adapta y casi no lo nota; la cámara, sí.
+La luz «blanca» no existe en la práctica: cada fuente tiene su color, medido como **temperatura de color** en grados **Kelvin (K)**. Las cifras bajas son cálidas (naranjas) y las altas, frías (azuladas). El ojo humano se adapta y casi no lo nota; la cámara, sí.
 
 | Luz | Color | En la foto |
 |---|---|---|
@@ -134,7 +134,7 @@ La luz "blanca" no existe en la práctica: cada fuente tiene su color, medido co
 | Sombra con cielo azul | Fría | Azulada |
 | Después de la puesta (hora azul) | Muy fría | Azul intenso |
 
-**Qué significa para la foto:** el **balance de blancos** le dice a la cámara (o a Luminar) qué luz debe tomar como "blanca". No se trata de dejarlo todo neutro, sino de que sea **creíble**: un atardecer tiene que seguir siendo cálido. Los valores por escena, en [Balance de blancos](04-balance-de-blancos.md); cómo corregirlo al retocar, en [retoques 1.4](../retoques/01-conceptos-basicos.md).
+**Qué significa para la foto:** el **balance de blancos** le dice a la cámara (o a Luminar) qué luz debe tomar como «blanca». No se trata de dejarlo todo neutro, sino de que sea **creíble**: un atardecer tiene que seguir siendo cálido. Los valores por escena, en [Balance de blancos](04-balance-de-blancos.md); cómo corregirlo al retocar, en [retoques 1.4](../retoques/01-conceptos-basicos.md).
 
 **Dos luces de distinto color en la misma foto** (un fuego y la luna, una farola y el cielo) nunca quedan neutras a la vez. Elige cuál debe parecer normal y deja la otra con su color.
 
@@ -181,7 +181,7 @@ Con esas cinco respuestas sabes qué foto te da esa luz, qué ajuste tendrás qu
 
 > 🟢 **Iniciación** · Da por sabido: [la luz](01-la-luz.md) · Te desbloquea: entender qué hace cada número de la cámara, elegir cuál tocar y saber qué precio pagas con cada uno.
 
-**Qué resuelve.** "Exponer" es decidir **cuánta luz** llega al sensor. Con poca, la foto sale oscura; con demasiada, se quema. La cámara tiene **tres controles** para regularla, y los tres hacen **algo más** además de cambiar la claridad. Saber qué es ese "algo más" es lo que separa disparar en automático de decidir tú la foto. Este capítulo lo explica sin depender de ninguna cámara; cómo se hace en la a6700 está en el [capítulo 1 de manejo](../manejo-a6700/01-de-movil-a-la-a6700.md).
+**Qué resuelve.** «Exponer» es decidir **cuánta luz** llega al sensor. Con poca, la foto sale oscura; con demasiada, se quema. La cámara tiene **tres controles** para regularla, y los tres hacen **algo más** además de cambiar la claridad. Saber qué es ese «algo más» es lo que separa disparar en automático de decidir tú la foto. Este capítulo lo explica sin depender de ninguna cámara; cómo se hace en la a6700 está en el [capítulo 1 de manejo](../manejo-a6700/01-de-movil-a-la-a6700.md).
 
 ## Los tres controles, en una tabla
 
@@ -286,7 +286,7 @@ En todos los modos salvo M puro, la cámara decide la exposición **midiendo la 
 El histograma es la única medición fiable (la pantalla engaña al sol y de
 noche). Regla universal: **el borde derecho es sagrado** — lo que lo toca es
 blanco quemado irrecuperable; el izquierdo perdona más, porque el RAW levanta
-sombras. A partir de ahí, cada escenario tiene su forma "buena".
+sombras. A partir de ahí, cada escenario tiene su forma «buena».
 
 ## Acabas de disparar: qué mirar en 10 segundos
 
@@ -324,7 +324,7 @@ todas), cuatro miradas en este orden:
 |---|---|---|
 | Fauna y aves | El **ojo al 100 %**; el fondo claro, sin tocar la derecha | `Punto` en el ojo; +0,7 con fondo claro |
 | Fauna de noche con focos | **Franjas** al 100 %; el animal sin quemar; el color | Obturador mecánico; −0,7; Kelvin |
-| Estrellas | **Una estrella al 100 %**: un punto; la montaña en el primer tercio | Reenfocar con la lupa; ISO 3200 |
+| Estrellas | **Una estrella al 100 %**: un punto; la montaña en el primer tercio | Reenfocar con la lupa; si sale oscura, ISO 1600 → 3200 |
 | Estelas y hora azul | Los **edificios** nítidos al 100 %; el cielo sin tocar la derecha | Temporizador de 2 s; menos tiempo o ND |
 | Calle | La persona **dentro de la zona**: ¿nítida? | Zona a otra distancia, o f/11 |
 | Arquitectura | Las **verticales** contra la cuadrícula; las ventanas que parpadean | El nivel; horquillado |
@@ -363,7 +363,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 ```
 
 - Montaña que **usa casi todo el ancho** sin tocar bordes: la escena tiene
-  negros, medios y blancos. Es el histograma "de libro".
+  negros, medios y blancos. Es el histograma «de libro».
 - Amanecer con el cielo encendido y el suelo en sombra, o un interior con
   ventanas: si para no quemar la derecha
   tienes que empotrar la izquierda (no cabe todo), la escena supera al sensor
@@ -384,8 +384,8 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 - Gran masa **pegada a la izquierda** (la noche alrededor: es negro real,
   déjalo negro) + una **joroba pequeña hacia el centro-derecha**: el animal
   bajo el foco. Esa joroba es lo único que importa.
-- Error típico: subir la exposición "porque el histograma está muy a la
-  izquierda" → el animal se quema. La masa izquierda **debe** estar ahí.
+- Error típico: subir la exposición «porque el histograma está muy a la
+  izquierda» → el animal se quema. La masa izquierda **debe** estar ahí.
 - Vigila solo que la joroba del animal no toque el borde derecho (la piel
   mojada bajo el foco quema rápido: −0,7/−1 si hace falta).
 
@@ -435,7 +435,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 ```
 
 - **Casi todo amontonado a la derecha, sin llegar a tocar el borde.** Es el
-  histograma que parece "mal expuesto" y no lo es: una llanura de sal o
+  histograma que parece «mal expuesto» y no lo es: una llanura de sal o
   de arena blanca **es** blanca.
 - El medidor querrá oscurecerlo hasta gris: compensa **+2/3 a +1** y
   comprueba con el **Zebra 100+** que el suelo raya solo en los brillos
@@ -483,7 +483,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 | Silueta y contraluz | Dos picos, valle en medio | **−1 / −1.7** |
 | Ave contra cielo claro | Pico del cielo a la derecha | **+1** |
 | Retrato de persona | La piel en el centro-derecha | **+0.7 / +1** |
-| Paisaje "de libro" | Usa todo el ancho | 0 |
+| Paisaje «de libro» | Usa todo el ancho | 0 |
 | Paisaje que no cabe | Empotrado en **ambos** bordes → horquilla | ±2 EV |
 | Charca de noche | Masa pegada a la izquierda + joroba pequeña | 0 de partida; **−0,7/−1** si el animal iluminado se quema |
 | Astro | Una montaña en el primer tercio, despegada | Subir ISO, no segundos |
@@ -531,26 +531,26 @@ práctica: **de día, un preajuste fijo; de noche, Kelvin a mano.**
 
 ## Cómo se cambia en la a6700
 
-- Botón **Fn → Balance de blancos**: elige preajuste (☀️ `Luz diurna`, que esta guía llama "Luz de día",
+- Botón **Fn → Balance de blancos**: elige preajuste (☀️ `Luz diurna`, que esta guía llama «Luz de día»,
   ⛅ `Nublado`, 🏠 `Sombra`…) o `Tem.col./filtro` (K) y gira el dial trasero.
   Los Kelvin que esta guía da para los preajustes son aproximados: Sony no
   publica la cifra de cada uno.
-- Bonus del visor electrónico: **ves el color antes de disparar** — el valor
+- Ventaja del visor electrónico: **ves el color antes de disparar** — el valor
   de K se afina mirando el resultado en pantalla, no adivinando y revisando.
 
 ## Tabla por escena
 
 | Escena | WB | Por qué |
 |---|---|---|
-| Safari a pleno sol | **Luz de día (5200 K)** | El estándar; deja los tonos como son |
-| Nublado / cielo de tormenta | **Nublado (6000 K)** | Quita el azulado de la luz tapada |
-| Animal en sombra (bajo un árbol, hide) | **Sombra (7000 K)** | La sombra abierta es muy azul |
-| **Amanecer y atardecer** | **Fijo en Luz de día (5200 K)** — nunca AWB | El AWB "corrige" el dorado y te roba justo lo que viniste a buscar; con 5200 K fijo, la luz cálida se queda en la foto |
-| Contraluz con polvo dorado | Luz de día (5200 K), o Nublado si lo quieres aún más cálido | Mismo motivo: conservar el oro |
+| Safari a pleno sol | **Luz de día (≈ 5200 K)** | El estándar; deja los tonos como son |
+| Nublado / cielo de tormenta | **Nublado (≈ 6000 K)** | Quita el azulado de la luz tapada |
+| Animal en sombra (bajo un árbol, en un *hide*) | **Sombra (≈ 7000 K)** | La sombra abierta es muy azul |
+| **Amanecer y atardecer** | **Fijo en Luz de día (≈ 5200 K)** — nunca AWB | El AWB «corrige» el dorado y te roba justo lo que viniste a buscar; con Luz de día fija, la luz cálida se queda en la foto |
+| Contraluz con polvo dorado | Luz de día (≈ 5200 K), o Nublado si lo quieres aún más cálido | Mismo motivo: conservar el oro |
 | Charca nocturna con focos | **K a mano: empieza en 3500** y ajusta por prueba entre **2800–4000** | Cada campamento tiene focos distintos (los de sodio, de unos 2000–2700 K, seguirán naranjas incluso al mínimo: baja a 2800 y asume el tono, o pasa a blanco y negro; ver la prueba de color del [capítulo 7](../manejo-a6700/07-fauna-de-noche.md)) |
-| Game drive con foco | **K ≈ 3200–3800** | Focos halógenos, cálidos |
+| Salida nocturna con foco | **K ≈ 3200–3800** | Focos halógenos, cálidos |
 | Astro / Vía Láctea | **K = 3900** (rango útil 3800–4200) | Cielo neutro sin ponerse naranja ni azul eléctrico |
-| Mirador con focos rojos | Da igual el valor: la luz ES roja | No luches contra ella: asume la foto monocroma rojiza o pasa a B/N en edición |
+| Mirador con focos rojos | Da igual el valor: la luz **es** roja | No luches contra ella: asume la foto monocroma rojiza o pasa a B/N en edición |
 
 ## Dos avisos
 
@@ -586,14 +586,14 @@ justo lo que has ido a fotografiar.
 
 ## 1 · La distancia focal y el ángulo de visión
 
-La **distancia focal** (en milímetros) indica cuánto "abarca" un objetivo:
+La **distancia focal** (en milímetros) indica cuánto «abarca» un objetivo:
 - **Focal corta** (gran angular: 11 mm en la a6700): mucho ángulo, cabe mucha escena. Para paisaje, cielo e interiores.
-- **Focal media** ("normal": 25 mm en la a6700): un ángulo parecido al de una mirada atenta. Para calle, retrato y escenas de viaje.
+- **Focal media** («normal»: 25 mm en la a6700): un ángulo parecido al de una mirada atenta. Para calle, retrato y escenas de viaje.
 - **Focal larga** (teleobjetivo: 70–350 mm): poco ángulo, acerca lo lejano. Para fauna y detalles.
 
 **Lo que la focal no hace:** no cambia la perspectiva. Solo decide **cuánto recortas** de lo que hay delante (punto 3).
 
-## 2 · El factor de recorte y la "focal equivalente"
+## 2 · El factor de recorte y la «focal equivalente»
 
 Las focales se suelen comparar con el formato de 35 mm (*full frame*). El sensor de la a6700 (APS-C) es más pequeño y **recorta** la imagen: ve como si la focal fuera **1,5 veces** mayor.
 
@@ -603,12 +603,12 @@ Las focales se suelen comparar con el formato de 35 mm (*full frame*). El sensor
 | Viltrox 25 mm | 25 mm | **37,5 mm**: normal |
 | Sony E 70-350 mm | 70–350 mm | **105–525 mm**: tele |
 
-El móvil, como referencia: su cámara principal ronda los 24 mm equivalentes ([manejo, capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md#traducción-de-zooms-del-móvil-a-los-objetivos-del-viaje)).
+El móvil, como referencia: su cámara principal ronda los 24 mm equivalentes ([manejo, capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md#traducción-de-zooms-del-móvil-a-tus-objetivos)).
 
 ## 3 · La perspectiva: la hace la distancia
 
 La **perspectiva** (el tamaño relativo entre lo cercano y lo lejano) depende **solo de dónde estás**:
-- **Cerca del sujeto** (con gran angular, para que quepa): lo cercano sale enorme y lo lejano diminuto. Las líneas parecen alejarse con fuerza. Es la perspectiva "dramática".
+- **Cerca del sujeto** (con gran angular, para que quepa): lo cercano sale enorme y lo lejano diminuto. Las líneas parecen alejarse con fuerza. Es la perspectiva «dramática».
 - **Lejos del sujeto** (con tele, para que llene el encuadre): sujeto y fondo parecen **del mismo tamaño y pegados**. Es la famosa **compresión** del tele.
 
 **Comprobación:** si haces la misma foto con el gran angular desde lejos y recortas el centro, obtienes la misma perspectiva que con el tele desde ese sitio. La focal solo encuadra; **la distancia decide la perspectiva**. Lo desarrolla [por qué funciona, §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia).
@@ -637,12 +637,12 @@ La **distancia** es la palanca más fuerte: a la mitad de distancia, la profundi
 
 **En una frase:** la **hiperfocal** es la distancia a la que tienes que enfocar para que salga nítido **todo**, desde **la mitad de esa distancia hasta el infinito**. Con el 11 mm a f/8 es ~0,8 m: enfocas ahí y queda nítido desde ~0,4 m hasta las estrellas.
 
-### Por qué existe: "nítido" es un tamaño, no un sí o un no
+### Por qué existe: «nítido» es un tamaño, no un sí o un no
 
 Solo **un plano** queda enfocado de verdad: el de la distancia a la que enfocas. Un punto que está delante o detrás no se dibuja como un punto, sino como un **circulito** borroso. Mientras ese circulito sea más pequeño de lo que el ojo distingue al mirar la foto, lo ves nítido. Ese tamaño límite se llama **círculo de confusión**.
 
-- **En tu a6700 es de 0,020 mm** (el valor estándar para un sensor APS-C, el que usan todas las cifras de este repo). Tus píxeles miden 0,0038 mm, así que **"nítido" quiere decir "borroso en menos de unos 5 píxeles"**.
-- **Por eso "nítido" depende de cómo mires la foto.** En el móvil, en la pantalla entera o en una copia de hasta A4 vista a un palmo, 5 píxeles no se ven. Al 100 % en el ordenador, o en una copia de 60 cm vista de cerca, sí.
+- **En tu a6700 es de 0,020 mm** (el valor estándar para un sensor APS-C, el que usan todas las cifras de este repo). Tus píxeles miden 0,0038 mm, así que **«nítido» quiere decir «borroso en menos de unos 5 píxeles»**.
+- **Por eso «nítido» depende de cómo mires la foto.** En el móvil, en la pantalla entera o en una copia de hasta A4 vista a un palmo, 5 píxeles no se ven. Al 100 % en el ordenador, o en una copia de 60 cm vista de cerca, sí.
 
 Ahora la idea clave. Si enfocas al **infinito**, lo lejano es perfecto, pero desperdicias toda la nitidez que había **más allá** del infinito, que no existe. Si enfocas **un poco más cerca**, el infinito sigue dentro de la zona nítida (su circulito sigue por debajo de 0,020 mm) y la zona nítida **gana metros por delante**. El punto exacto en que el infinito queda justo en el borde de la zona nítida es la hiperfocal, y por la geometría del objetivo lo nítido empieza **justo en la mitad** de esa distancia.
 
@@ -694,7 +694,7 @@ Ninguno de tus objetivos tiene escala de distancias, así que la distancia se po
 
 ### Las tres trampas
 
-- **"Nítido" no es "lo más nítido posible".** La hiperfocal deja el infinito en el **borde** de la zona nítida: aceptable, no perfecto. Para una copia grande o si vas a mirar al 100 %, **enfoca donde dice la fila de dos pasos más abierta**: a f/8, enfoca a la distancia de f/4 (1,5 m con el 11 mm). Lo nítido empieza entonces en ~0,75 m, y el fondo y el horizonte ganan detalle.
+- **«Nítido» no es «lo más nítido posible».** La hiperfocal deja el infinito en el **borde** de la zona nítida: aceptable, no perfecto. Para una copia grande o si vas a mirar al 100 %, **enfoca donde dice la fila de dos pasos más abierta**: a f/8, enfoca a la distancia de f/4 (1,5 m con el 11 mm). Lo nítido empieza entonces en ~0,75 m, y el fondo y el horizonte ganan detalle.
 - **Si te quedas corto, lo que sufre es el fondo.** Enfocar **por delante** de la hiperfocal saca el infinito de la zona nítida y las montañas se ablandan. Enfocar un poco **por detrás** solo te cuesta unos centímetros delante. En la duda, **pásate, no te quedes corto**.
 - **No sirve para todo.** Si lo importante es una cara o un animal, se enfoca a la cara o al animal. La hiperfocal es para cuando **todo** importa: un paisaje con algo cerca, una calle donde no sabes dónde aparecerá la gente ([enfoque por zonas](../manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)) o la noche.
 
@@ -702,7 +702,7 @@ Ninguno de tus objetivos tiene escala de distancias, así que la distancia se po
 
 Enfocado al **infinito** (a una estrella, con la lupa), lo nítido **empieza en la hiperfocal** de esa apertura y llega hasta las estrellas: **3,4 m** con el 11 mm a f/1.8 (redondea a 4 m para ir con margen) y **18 m** con el 25 mm a f/1.7. Un árbol a 10 m sale nítido con el 11 mm y blando con el 25 mm. **Cuanto más larga la focal, más lejos tiene que estar el primer plano** ([enfocar el 11 mm](../manejo-a6700/05-enfocar-el-11mm.md)).
 
-## 6 · Tres causas de "foto borrosa"
+## 6 · Tres causas de «foto borrosa»
 
 | Causa | Cómo se reconoce | Solución |
 |---|---|---|
@@ -730,7 +730,7 @@ Enfocado al **infinito** (a una estrella, con la lupa), lo nítido **empieza en 
 
 # 6. Composición — lo básico
 
-> 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: hacer encuadres pensados en lugar de "apuntar al centro", y entender por qué algunas fotos se leen de un vistazo y otras no.
+> 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: hacer encuadres pensados en lugar de «apuntar al centro», y entender por qué algunas fotos se leen de un vistazo y otras no.
 
 **Qué resuelve.** Componer es **decidir qué entra en la foto, dónde va y qué se queda fuera**. Una foto técnicamente perfecta puede no decir nada si el encuadre es confuso. Este capítulo da las herramientas básicas. El [atlas de encuadres](07-atlas-de-encuadres.md) las convierte en un repertorio concreto, y [la mirada](10-la-mirada.md) explica cómo se pasa de ahí a la foto buena.
 
@@ -741,10 +741,10 @@ Enfocado al **infinito** (a una estrella, con la lupa), lo nítido **empieza en 
 | **Un sujeto claro** | Saber qué es lo importante antes de disparar | Que el espectador sepa dónde mirar |
 | **Simplificar** | Dejar fuera lo que no aporta | Que nada compita con el sujeto |
 | **Regla de los tercios** | Colocar el sujeto o el horizonte en las líneas que dividen el encuadre en tercios | Encuadres equilibrados y con tensión |
-| **Horizonte** | Recto, y casi nunca en el centro | Que la foto no "se caiga" |
+| **Horizonte** | Recto, y casi nunca en el centro | Que la foto no «se caiga» |
 | **Líneas** | Caminos, ríos, crestas, cercas que llevan la vista | Guiar la mirada hacia el sujeto |
 | **Primer plano, plano medio, fondo** | Capas a distintas distancias | Profundidad en una imagen plana |
-| **Espacio** | Aire hacia donde mira o se mueve el sujeto | Que el sujeto "respire" y la foto tenga dirección |
+| **Espacio** | Aire hacia donde mira o se mueve el sujeto | Que el sujeto «respire» y la foto tenga dirección |
 | **Punto de vista** | La altura y la posición desde la que disparas | Fotos distintas de las que hace todo el mundo |
 | **Los bordes** | Lo que corta el marco | Que no haya cortes torpes ni distracciones en las esquinas |
 
@@ -776,7 +776,7 @@ Una foto es plana. Para que parezca tener fondo, usa **capas**: algo en **primer
 
 ## 6 · Espacio y dirección
 
-Deja **aire hacia donde mira o se mueve** el sujeto. Un animal que mira hacia el borde más cercano parece "chocar" con el marco. La excepción, que se usa a propósito, es el animal que sale del encuadre: transmite huida o final.
+Deja **aire hacia donde mira o se mueve** el sujeto. Un animal que mira hacia el borde más cercano parece «chocar» con el marco. La excepción, que se usa a propósito, es el animal que sale del encuadre: transmite huida o final.
 
 ## 7 · El punto de vista
 
@@ -797,9 +797,9 @@ Es el hábito que más mejora las fotos y el que menos cuesta.
 |---|---|---|
 | No sabes qué mirar | No hay un sujeto claro, o compite con otros elementos | Decide el sujeto; acércate o simplifica |
 | Todo correcto pero soso | Sujeto en el centro, punto de vista de siempre | Tercios, otro punto de vista, otra luz |
-| La foto "se cae" | Horizonte torcido | Endereza al disparar o al recortar |
+| La foto «se cae» | Horizonte torcido | Endereza al disparar o al recortar |
 | Algo distrae en una esquina | No revisaste los bordes | Reencuadra, o recorta y retoca ([retoques 5.6](../retoques/05-ajustes-locales.md)) |
-| El animal "choca" con el borde | Sin espacio hacia donde mira | Deja aire delante |
+| El animal «choca» con el borde | Sin espacio hacia donde mira | Deja aire delante |
 | Foto plana, sin fondo | Sin capas | Busca un primer plano |
 
 ## Ejercicio (una tarde)
@@ -988,9 +988,9 @@ nadie hace y que da textura a la serie.
   animal tiene que estar cerca (la ampliación máxima es 0,23x).
 - **La clave**: llenar el encuadre de **una sola textura**. Sin bordes, sin
   contexto, sin cielo.
-- **Dónde**: elefantes de cerca, la colonia de Cape Cross como masa.
+- **Dónde**: elefantes de cerca, una colonia de lobos marinos como masa.
 - **El error que lo mata**: dejar entrar un trozo de fondo. Rompe la
-  abstracción y vuelve a ser "la pata de un elefante".
+  abstracción y vuelve a ser «la pata de un elefante».
 
 ### 7 · El patrón de grupo
 
@@ -1009,11 +1009,11 @@ Cuando lo que compone no es un animal: es la repetición.
 - **Cámara**: 350 mm comprimiendo desde lejos · 1/1000 · **sin cielo ni
   suelo en el encuadre**.
 - **La clave**: la repetición tiene que ocupar **todo**. Y el candidato a
-  blanco y negro número uno del viaje.
-- **Dónde**: rayas de cebra, la colonia de lobos marinos de Cape Cross, una
-  bandada de flamencos en Walvis Bay.
+  blanco y negro número uno.
+- **Dónde**: rayas de cebra, una colonia de lobos marinos, una bandada de
+  flamencos.
 - **El error que lo mata**: que se vea el borde del grupo. En cuanto aparece
-  el final de la manada, deja de ser patrón y pasa a ser "unas cebras".
+  el final de la manada, deja de ser patrón y pasa a ser «unas cebras».
 
 ### 8 · Las capas
 
@@ -1058,8 +1058,8 @@ decide en un segundo.
   Seguim. AF` a **4–5** · ráfaga Hi+ de 1–2 s.
 - **La clave**: aire **por delante del movimiento**, y muchísimo. Es la foto
   que más se recorta después: encuadra ancho.
-- **Dónde**: springboks saltando, cebras arrancando, peleas de machos en
-  Cape Cross.
+- **Dónde**: springboks saltando, cebras arrancando, peleas de machos en una
+  colonia de lobos marinos.
 - **El error que lo mata**: encuadrar apretado. El animal se sale del marco y
   te quedas con media foto.
 
@@ -1301,7 +1301,7 @@ febrero son las mejores.
 ### 20 · El primer plano cercano
 
 El paisaje nocturno que casi nadie intenta: algo cerca de la lente — a
-más de cuatro metros, que a f/1.8 es "cerca".
+más de cuatro metros, que a f/1.8 es «cerca».
 
 ```
 ┌──────────────────────────────┐
@@ -1378,17 +1378,17 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 
 ---
 
-## Bloque 1 · VER (antes de tocar la cámara)
+## Bloque 1 · Ver (antes de tocar la cámara)
 
 | ☐ | Ejercicio | Aprobado cuando… |
 |---|---|---|
-| ☐ 1 | **La foto de las 3 horas.** Un sitio a 10 min de casa, tres visitas: mediodía, hora dorada y hora azul. Mismo encuadre. | Tienes las tres y sabes decir en una frase qué cambia la luz, no "que es más bonita" |
+| ☐ 1 | **La foto de las 3 horas.** Un sitio a 10 min de casa, tres visitas: mediodía, hora dorada y hora azul. Mismo encuadre. | Tienes las tres y sabes decir en una frase qué cambia la luz, no «que es más bonita» |
 | ☐ 2 | **Dónde está el sol.** Diez fotos ajenas que te gusten; deduce de las sombras de dónde venía la luz. | Aciertas la dirección en 8 de 10 |
 | ☐ 3 | **Lo que no está.** Cinco fotos de [fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md): escribe qué dejaron **fuera** del encuadre. | Cinco frases escritas, una por foto |
 | ☐ 4 | **Tapa el sujeto.** Con el dedo sobre el animal, ¿sigue habiendo foto? Pruébalo con 10 tuyas. | Sabes cuántas de tus 10 se caen enteras (y no te engañas) |
 | ☐ 5 | **El fondo primero.** Una sesión entera eligiendo **el fondo** antes que el sujeto: te colocas y esperas a que algo entre. | Vuelves con 3 fotos hechas así, aunque el sujeto sea un gorrión |
 
-## Bloque 2 · ENCUADRAR
+## Bloque 2 · Encuadrar
 
 | ☐ | Ejercicio | Aprobado cuando… |
 |---|---|---|
@@ -1398,24 +1398,24 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 | ☐ 9 | **Ni una a tu altura.** Una sesión entera sin disparar de pie: todo agachado o apoyado en el suelo. | 20 fotos y ni una desde la altura de tus ojos |
 | ☐ 10 | **Déjalo pequeño.** Cinco fotos donde el sujeto ocupe **menos de un décimo** del encuadre y la foto siga funcionando. | Las cinco, y resististe el impulso de zoomear |
 | ☐ 11 | **Vertical obligatorio.** De cada escena, la horizontal **y** la vertical. Diez parejas. | Diez parejas completas, y en 3 de ellas prefieres la vertical |
-| ☐ 12 | **Corta por dentro.** Cinco retratos apretados cortando frente y orejas, con el ojo nítido al 100 %. | Ninguna es un "casi apretado": o cortas de verdad o no cuenta |
+| ☐ 12 | **Corta por dentro.** Cinco retratos apretados cortando frente y orejas, con el ojo nítido al 100 %. | Ninguna es un «casi apretado»: o cortas de verdad o no cuenta |
 
-## Bloque 3 · ESPERAR
+## Bloque 3 · Esperar
 
 | ☐ | Ejercicio | Aprobado cuando… |
 |---|---|---|
 | ☐ 13 | **Media hora sin disparar.** Elige un animal y obsérvalo 30 min sin cámara. Aprende su ciclo. Luego, 5 fotos. | Puedes predecir lo que va a hacer 5 segundos antes de que lo haga |
 | ☐ 14 | **El gesto anunciado.** Caza tres gestos que **veías venir** (un estiramiento, un bostezo, un salto, un despegue). | Tres, y en las tres estabas ya encuadrado |
-| ☐ 15 | **Treinta segundos más.** Cinco veces: cuando pienses "ya está", quédate medio minuto más y dispara. | Al menos una de esas cinco es mejor que la que ya tenías |
+| ☐ 15 | **Treinta segundos más.** Cinco veces: cuando pienses «ya está», quédate medio minuto más y dispara. | Al menos una de esas cinco es mejor que la que ya tenías |
 | ☐ 16 | **El ave en vuelo.** Reconocimiento **Ave**, 1/2500, preenfoque a un punto de paso. | 3 de cada 10 salen nítidas y con el pájaro entero dentro |
 
-## Bloque 4 · CONTAR
+## Bloque 4 · Contar
 
 | ☐ | Ejercicio | Aprobado cuando… |
 |---|---|---|
 | ☐ 17 | **La secuencia de cinco.** De una escena: escenario, retrato, detalle, gesto y salida. | Las cinco, de la misma escena, en la misma sesión |
 | ☐ 18 | **La criba de tres.** De una salida entera, quédate con 3 y escribe una palabra por descarte. | Solo 3, y las causas contadas al final de la semana |
-| ☐ 19 | **La serie de diez.** Diez fotos que se vean como un conjunto: mismo tratamiento, ordenadas, sin dos parecidas seguidas. | Se la enseñas a alguien y no pregunta "¿y esta por qué?" |
+| ☐ 19 | **La serie de diez.** Diez fotos que se vean como un conjunto: mismo tratamiento, ordenadas, sin dos parecidas seguidas. | Se la enseñas a alguien y no pregunta «¿y esta por qué?» |
 | ☐ 20 | **El ensayo general.** Un día completo en Cabárceno con MR1, la rutina de 10 s y esta lista al lado. | Vuelves con la secuencia de cinco de **tres** escenas distintas |
 
 ---
@@ -1507,22 +1507,22 @@ Un RAW **no reparte la información a partes iguales**. La mitad de todos los
 niveles de tu archivo viven en el paso más luminoso; el siguiente paso tiene
 la mitad, el siguiente la mitad de eso… Traducción: **las sombras son pobres
 en datos y las altas luces son ricas**. Por eso una foto subexpuesta que
-levantas en revelado saca ruido y bandas, y una foto expuesta "hacia la
-derecha" (ETTR) tiene margen de sobra. El beneficio real es que entra más
+levantas en revelado saca ruido y bandas, y una foto expuesta «hacia la
+derecha» (ETTR) tiene margen de sobra. El beneficio real es que entra más
 luz (menos ruido): si la compensación solo sube el ISO, no ganas calidad.
 
 Pero hay un límite duro: **lo quemado no vuelve**. No hay dato que
 recuperar donde el sensor saturó.
 
 **La decisión**: empuja el histograma a la derecha **sin que toque el
-borde**. En la práctica de este viaje:
+borde**. En la práctica, con este equipo:
 
 - Fondo de suelo claro, agua brillante o cielo → **+0.7 / +1** y vigila el **Zebra 100+**:
   si parpadea sobre algo que debe tener detalle, baja.
 - Un animal oscuro sobre fondo claro no es un problema de exposición: es un
   problema de **medición** (medición puntual vinculada al punto de enfoque,
   [AF y exposición a fondo](../manejo-a6700/17-af-y-exposicion-a-fondo.md)).
-- **Dónde NO se aplica**: en astro no hay derecha a la que exponer — el cielo
+- **Dónde no se aplica**: en astro no hay derecha a la que exponer — el cielo
   es oscuro de verdad. Ahí la montaña del histograma va en el **primer
   tercio**, separada del borde izquierdo, y punto.
 
@@ -1551,11 +1551,11 @@ desde su mitad hasta el infinito:
 | **f/8** | **0,8 m** | **~0,40 m hasta ∞** |
 | f/11 | 0,6 m | ~0,30 m hasta ∞ |
 
-Por eso la receta de paisaje del repo dice "f/8, enfoca a ~1 m y pasa a MF":
+Por eso la receta de paisaje del repo dice «f/8, enfoca a ~1 m y pasa a MF»:
 no es magia, es esa fila. Y por eso puedes poner una piedra a medio metro de
 la lente sin perder las dunas del fondo.
 
-> Qué es exactamente "nítido" (el círculo de confusión de 0,020 mm, unos 5
+> Qué es exactamente «nítido» (el círculo de confusión de 0,020 mm, unos 5
 > píxeles), cómo se pone la hiperfocal sin escala de distancias y sus tres
 > trampas: [óptica §5](05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito).
 
@@ -1576,7 +1576,7 @@ también perdona.
 
 ---
 
-## 4 · Difracción: por qué f/16 no es "más nítido"
+## 4 · Difracción: por qué f/16 no es «más nítido»
 
 Al cerrar el diafragma, la luz que pasa por un agujero pequeño se **difracta**
 y cada punto de la imagen se emborrona un poco. Es física, no calidad del
@@ -1591,7 +1591,7 @@ Cuándo empieza a notarse depende del tamaño del píxel. El tuyo mide unas
 - **f/16 y más allá**: pérdida clara. Ganas profundidad y pierdes detalle en
   **toda** la foto.
 
-**La decisión**: el "f/16 de paisaje" que has leído mil veces es herencia del
+**La decisión**: el «f/16 de paisaje» que has leído mil veces es herencia del
 formato completo y de cámaras de menos megapíxeles. En tu equipo, paisaje es
 **f/8 con la hiperfocal puesta**, no f/16. Y si aun así no llega la
 profundidad, la solución no es cerrar más: es **alejar el primer plano** —
@@ -1601,7 +1601,7 @@ que es la palanca fuerte del punto 3.
 
 ## 5 · La compresión no la hace el tele: la hace la distancia
 
-"El teleobjetivo comprime los planos" es una verdad a medias que se repite en
+«El teleobjetivo comprime los planos» es una verdad a medias que se repite en
 todas partes. Lo que comprime es **estar lejos**: si haces la foto desde el
 mismo sitio con 70 mm y recortas hasta el encuadre de 350 mm, la relación
 entre el sujeto y el fondo es **exactamente la misma**. El tele no comprime:
@@ -1609,7 +1609,7 @@ te permite estar lejos y aun así llenar el encuadre.
 
 **Las decisiones que salen de esto**:
 
-- **El órix diminuto en la duna enorme**: eso no es "poner el tele", es
+- **El órix diminuto en la duna enorme**: eso no es «poner el tele», es
   **alejarte** todo lo que puedas y luego encuadrar con el zoom. Desde cerca,
   esa foto no existe con ninguna focal.
 - **El retrato de fauna que no deforma**: no te acerques más — **aléjate y
@@ -1622,9 +1622,9 @@ te permite estar lejos y aun así llenar el encuadre.
 ## 6 · Ruido, ISO y el punto en que deja de importar
 
 El ISO **no añade ruido**: amplifica. El ruido ya estaba, y es sobre todo
-falta de fotones — poca luz. Por eso la frase correcta no es "no subas el
-ISO", sino **"recoge toda la luz que puedas, y luego amplifica lo que haga
-falta"**.
+falta de fotones — poca luz. Por eso la frase correcta no es «no subas el
+ISO», sino **«recoge toda la luz que puedas, y luego amplifica lo que haga
+falta»**.
 
 Tu cámara tiene ISO base **100** (máxima calidad y rango dinámico) y, como
 casi todos los sensores modernos, un **segundo escalón de ganancia** en la
@@ -1638,7 +1638,7 @@ levantar la exposición después en el revelado dan casi el mismo resultado.
 **Las decisiones**:
 
 - **Por debajo de ISO 400, expón bien en cámara.** Ahí la cámara **no** es
-  invariante y subexponer "para levantarlo luego" te cuesta calidad real.
+  invariante y subexponer «para levantarlo luego» te cuesta calidad real.
 - **Por encima de 400, protege las altas luces.** En la charca, si dudas
   entre quemar la orilla iluminada o dejar la foto un poco oscura: **déjala
   oscura y levántala en revelado**. Lo quemado no vuelve; el ruido que añades
@@ -1654,7 +1654,7 @@ levantar la exposición después en el revelado dan casi el mismo resultado.
 La a6700 combina **detección de fase** (rápida, predictiva, la que persigue
 al animal) y **detección de contraste** (fina, la que remata). Ambas
 necesitan lo mismo: **un borde con contraste**. Sobre una panza lisa o un
-cielo uniforme no hay nada que medir, y el objetivo "caza" recorriendo todo
+cielo uniforme no hay nada que medir, y el objetivo «caza» recorriendo todo
 el rango.
 
 Y hay un número que lo explica casi todo: la ficha de Sony da sensibilidad de
@@ -1665,7 +1665,7 @@ es, exactamente, la penumbra de una charca con focos.
 
 **Las decisiones**:
 
-- En la charca, no es que el AF "falle": es que está fuera de su rango.
+- En la charca, no es que el AF «falle»: es que está fuera de su rango.
   **Punto único sobre una zona iluminada y con borde**, o enfoque manual
   prefijado a la orilla. Las dos cosas que dice el capítulo 7, ahora con el
   porqué.
@@ -1683,10 +1683,10 @@ es, exactamente, la penumbra de una charca con focos.
 IBIS), rosca de 55 mm.
 
 - A f/1.8 entra toda la luz del mundo, pero **las esquinas son lo primero que
-  sufre** en astro: las estrellas del borde pueden salir con "alitas" (coma).
+  sufre** en astro: las estrellas del borde pueden salir con «alitas» (coma).
   Si te pasa, cierra a **f/2.2–f/2.8** y sube el ISO un paso: pierdes menos
   que ganas. Compruébalo en casa con la prueba de punto de luz de la
-  [hoja de verificación](../manejo-a6700/23-verificacion-in-situ.md), no en el viaje.
+  [hoja de verificación](../manejo-a6700/23-verificacion-in-situ.md), no de viaje.
 - Para paisaje, f/8 con la hiperfocal de la tabla del punto 3.
 
 **Sony E 70-350mm F4.5-6.3 G OSS** — 105–525 mm equivalentes, y el objetivo
@@ -1696,7 +1696,7 @@ que más vas a usar.
   · f/6.3 (200–350). Recoger el zoom por debajo de 200 mm **es luz gratis**, y
   por debajo de 114 mm, más todavía.
 - A **350 mm y f/6.3** rinde un poco por debajo del centro del rango, pero
-  sigue siendo excelente según la review de Dustin Abbott: no hace falta
+  sigue siendo excelente según el análisis de Dustin Abbott: no hace falta
   evitarlo.
 - **0,23x de ampliación máxima** a 350 mm desde 1,5 m: da para texturas y
   flores grandes. No es macro, y no lo va a ser.
@@ -1716,7 +1716,7 @@ sin estabilizador propio y **sin interruptor AF/MF**.
 
 ## 9 · El tiempo: qué congela y qué dibuja la velocidad
 
-La velocidad de obturación no es solo "cuánta luz": es **cuánto tiempo mira
+La velocidad de obturación no es solo «cuánta luz»: es **cuánto tiempo mira
 la cámara**. Todo lo que se mueve en ese tiempo deja rastro. La cuenta es
 siempre la misma: **cuánto se mueve el sujeto en el sensor durante la
 exposición, medido en píxeles**. Por debajo de unos 5 píxeles (el círculo de
@@ -1796,7 +1796,7 @@ la calculan por ti.
 - Profundidad de campo e hiperfocal, con calculadora: <https://www.dofmaster.com/dofjs.html>
 - Curvas de ruido de lectura y rango dinámico medidos, cámara a cámara (Photons to Photos): <https://www.photonstophotos.net/>
 - Prueba de invarianza ISO de la a6700 hecha por usuarios (foro DPReview): <https://www.dpreview.com/forums/threads/a6700-iso-invariance-test.4740029/>
-- Review de referencia del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
+- Análisis del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
 - Ficha oficial del Sony E 11mm F1.8: <https://www.sony.es/lenses/products/sel11f18>
 
 ---
@@ -1821,8 +1821,8 @@ demás.
 Los grandes de la fauna (Lanting, van Oosten, Brandt, Nichols, du Toit)
 trabajan en sitios muy distintos y convergen en lo mismo:
 
-1. **La foto se planifica antes de que ocurra.** Van Oosten: "la mayoría de
-   mis fotos de Namibia las he previsualizado en casa". Tu versión: una lista
+1. **La foto se planifica antes de que ocurra.** Van Oosten: «la mayoría de
+   mis fotos de Namibia las he previsualizado en casa». Tu versión: una lista
    de tomas para cada destino (qué animal, qué gesto, qué luz), repasada cada
    noche, y el plan por luz y hora de abajo decidido la víspera.
 2. **Volumen en el momento bueno.** Lanting disparó 321 tomas a los mismos árboles
@@ -1831,7 +1831,7 @@ trabajan en sitios muy distintos y convergen en lo mismo:
 3. **Retrato, no solo acción** (Brandt): espera el momento en que el animal
    se queda **quieto y solemne** — la mirada sostenida vale más que cien
    fotos bebiendo. Y dispara **a la altura de su ojo** o más bajo.
-4. **Paciencia como técnica**: los "elefantes fantasma" de Christopher Rimmer
+4. **Paciencia como técnica**: los «elefantes fantasma» de Christopher Rimmer
    salieron de observar la manada dos semanas y esperar a que terminara su
    baño de barro de la tarde. La foto era estar allí.
 
@@ -1894,7 +1894,7 @@ lo que cambia es dónde está **el agua** y dónde está **la luz**:
 4. **El mediodía no se tira**: luz dura sobre un suelo claro es **clave alta en
    blanco y negro**. Mide, compensa **+2/3 a +1** (el medidor oscurece lo
    blanco), deja el fondo blanco puro y convierte en edición ([flujo B/N](../retoques/06-herramientas-avanzadas.md#66-black--white-essentials)).
-   El "defecto" del mediodía se vuelve estilo.
+   El «defecto» del mediodía se vuelve estilo.
 5. **Contraluz con polvo o con agua al atardecer**: sol detrás del animal,
    −1 EV, y el polvo en suspensión o las gotas se encienden doradas.
 
@@ -1940,7 +1940,6 @@ la escalera de cada tema y un plan de doce semanas están en
 4. **El fondo primero.** Una tarde entera eligiendo el **fondo** antes que el
    sujeto: te colocas donde el fondo es limpio y esperas a que algo entre.
    Cuesta y cambia tus fotos para siempre.
-
 
 ## Referencias
 
@@ -2050,7 +2049,6 @@ receta del repo:
 
 ### Los grandes de la fauna
 
-
 #### Frans Lanting · ponerse a su altura
 
 Holandés, décadas en National Geographic y premio a toda una carrera en el
@@ -2082,7 +2080,7 @@ la paciencia valen más que el objetivo**.
 - **Qué se ve:** leonas al anochecer, con los ojos y las orejas escaneando el
   monte, despiertas y listas para cazar.
 - **Por qué es buena:** siguió a la manada **varias semanas**. La foto no es
-  "unas leonas": es **el instante antes de la caza**, que solo se reconoce
+  «unas leonas»: es **el instante antes de la caza**, que solo se reconoce
   después de verlas muchos días.
 - **Por qué funciona:** **momento** anticipado ([la mirada](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar)),
   mirada a la altura del ojo, y la luz baja del anochecer.
@@ -2102,7 +2100,7 @@ la paciencia valen más que el objetivo**.
   diez después, todo al sol: plano.
 - **Por qué funciona:** **contraste de luz** (sujeto en sombra contra un fondo
   iluminado) y **compresión**: usó un **tele largo** desde lejos, y por eso la
-  duna "pega" a los árboles ([por qué funciona §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia)).
+  duna «pega» a los árboles ([por qué funciona §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia)).
 - **La edición:** según National Geographic, la única ayuda técnica fue un
   **filtro degradado de dos pasos** al disparar; **el color no se tocó**. Hizo
   **321 fotos** de los árboles de Sossusvlei y Deadvlei para el reportaje.
@@ -2414,7 +2412,6 @@ es el sitio, la paciencia y el fondo, no el equipo.
 
 ### Los grandes del cielo de noche
 
-
 #### Babak Tafreshi · el cielo encima de un sitio
 
 Fundador de **The World at Night (TWAN)**, el proyecto que reúne a los mejores
@@ -2566,7 +2563,7 @@ Fotógrafo de Tenerife, autor del proyecto *El Cielo de Canarias*. Su lección:
 ##### *Milky Way and Stone Tree*, Tenerife (APOD, 29 de abril de 2013)
 
 **[Ver la foto](https://science.nasa.gov/image-article/apod-2013-april-29-milky-way-and-stone-tree/)** · **Para ti:** ✅ 📷 silueta y Vía Láctea: tu noche 2
-- **Qué se ve:** el Roque Cinchado, el "árbol de piedra", en primer plano,
+- **Qué se ve:** el Roque Cinchado, el «árbol de piedra», en primer plano,
   con la Vía Láctea en arco a la derecha y el Teide al fondo con una nube
   lenticular.
 - **Por qué funciona:** una silueta reconocible y el volcán detrás: dos capas
@@ -2584,7 +2581,7 @@ Fotógrafo de Tenerife, autor del proyecto *El Cielo de Canarias*. Su lección:
 - **Por qué es buena:** iluminó **cada planta con una linterna** durante las
   exposiciones: el suelo tiene color y el cielo sigue negro.
 - **Por qué funciona:** el rojo de las plantas contra el cielo oscuro; la
-  proyección circular hace un "planeta".
+  proyección circular hace un «planeta».
 - **Cópiale la decisión:** **pintar con luz** el primer plano, con la
   linterna en el ajuste más bajo y moviéndola, unos segundos de los 20
   ([fotos en casa, idea 7](../manejo-a6700/14-fotos-en-casa.md#7--pintar-con-luz)).
@@ -2922,7 +2919,7 @@ lección: **elige el punto de vista que explica el edificio**.
 - **Qué se ve:** la terminal de Saarinen iluminada de noche, con forma de
   alas, sus fachadas curvas de cristal y la explanada vacía delante.
 - **Por qué funciona:** el edificio **se ilumina desde dentro** y la noche
-  borra lo demás; la explanada vacía le deja espacio para "despegar".
+  borra lo demás; la explanada vacía le deja espacio para «despegar».
 - **Cópiale la decisión:** fotografía un edificio de noche cuando está
   encendido por dentro, y deja aire delante.
 
@@ -3207,8 +3204,8 @@ en una sola. Su lección: **una serie se puede leer como una imagen**.
 ## Ejercicio: copia la decisión, no la foto (una tarde por tema)
 
 1. **Elige una foto de cada tema** de este capítulo y apúntate su
-   **decisión**, en una frase: "bajó la cámara al agua", "esperó al actor",
-   "puso una persona pequeña".
+   **decisión**, en una frase: «bajó la cámara al agua», «esperó al actor»,
+   «puso una persona pequeña».
 2. **Hazla con tu equipo**, en tu ciudad, con otro sujeto: un charco, una
    escalera, un edificio con alguien dentro, tu calle de noche.
 3. **Ponlas juntas** y contesta las cinco preguntas sobre la tuya.
@@ -3231,7 +3228,7 @@ tres de sus decisiones, y has hecho una foto tuya con cada una.
 
 # 12. Cómo mejorar — tu diagnóstico, tu escalera y tu plan
 
-> 🔴 **Avanzado**, pero empiézalo ya · Da por sabido: haber disparado unas cuantas tardes · Te desbloquea: saber **qué** practicar cada semana, en vez de "hacer más fotos".
+> 🔴 **Avanzado**, pero empiézalo ya · Da por sabido: haber disparado unas cuantas tardes · Te desbloquea: saber **qué** practicar cada semana, en vez de «hacer más fotos».
 
 Hacer más fotos no te hace mejor: te hace mejor **hacer fotos distintas y
 mirarlas con criterio**. Este capítulo tiene cuatro piezas: un **método** de
@@ -3244,7 +3241,7 @@ viaje ha terminado.
 
 ## El método: el bucle de una semana
 
-Sin esto, "practicar" es hacer más fotos iguales. El método es de una noche:
+Sin esto, «practicar» es hacer más fotos iguales. El método es de una noche:
 
 1. **Cada noche, cinco minutos de criba honesta.** Del día entero, marca las
    **tres** que salvarías (con la **`Valoración`** de la cámara o con las
@@ -3259,8 +3256,8 @@ Sin esto, "practicar" es hacer más fotos iguales. El método es de una noche:
 4. **Las tres buenas, mírales el porqué**: ¿qué hiciste distinto? Luz
    lateral, esperaste el gesto, bajaste el punto de vista, limpiaste el fondo.
    Eso es lo que hay que repetir **a propósito**.
-5. **La pregunta de control** (inspirada en van Oosten: "Anyone could have
-   made this shot, but very few people would have made that same decision"):
+5. **La pregunta de control** (inspirada en van Oosten: «Anyone could have
+   made this shot, but very few people would have made that same decision»):
    ¿qué decisión tomé yo que no habría tomado cualquiera? Si no hay ninguna,
    la foto no es tuya todavía. Las decisiones de los grandes, nombradas una a
    una: [los maestros](11-los-maestros.md).
@@ -3310,12 +3307,12 @@ está movida o quemada.
 | Escalón | Lo tienes cuando… | Cómo se entrena | La trampa |
 |---|---|---|---|
 | **1 · Nítida** | El ojo del animal (o la cara) aguanta el 100 % en la mayoría de tus fotos | Velocidad según el movimiento ([por qué funciona §9](09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)), AF con el pulgar ([manejo 4](../manejo-a6700/04-configuracion-basica.md#enfoque-con-el-pulgar-back-button-focus)), revisar al 100 % la primera ráfaga ([safari](../manejo-a6700/06-safari-diurno.md#el-af-por-ia-la-cámara-pone-el-punto-tú-verificas)) | Fiarte de la pantalla pequeña |
-| **2 · Bien expuesta** | Miras el histograma antes de que te lo pida nadie y compensas sin pensar | [El histograma](03-histograma.md), [el gris medio](01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) | De noche, creer que "ya lo aclaro luego" (con JPEG, no) |
+| **2 · Bien expuesta** | Miras el histograma antes de que te lo pida nadie y compensas sin pensar | [El histograma](03-histograma.md), [el gris medio](01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio) | De noche, creer que «ya lo aclaro luego» (con JPEG, no) |
 | **3 · Limpia** | Antes de disparar ya has mirado el fondo y los bordes, y te has movido medio metro | [Composición §8, los bordes](06-composicion.md#8--revisa-los-bordes-antes-de-disparar), el ejercicio del **fondo primero** ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)), el escenario de la [calle](../manejo-a6700/13-calle-y-arquitectura.md#el-momento-escenario-espera-y-gesto) | Una rama saliendo de una cabeza que solo ves en casa |
 | **4 · Con luz** | Dejas de disparar a mediodía sin remordimiento (o lo haces en blanco y negro, a propósito) y madrugas sin discutirlo | [La luz](01-la-luz.md), la luz de los [edificios](../manejo-a6700/13-calle-y-arquitectura.md#la-luz-de-los-edificios), el ejercicio de las 3 horas ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)) | Creer que la luz buena es solo la dorada: la dura sirve para la calle y la azul para la ciudad |
 | **5 · Con momento** | Esperas el gesto que sabes que va a llegar, con el encuadre ya montado | [Comportamiento que puedes anticipar](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar), [los maestros](11-los-maestros.md#lo-que-tienen-en-común) | Perseguir en vez de esperar |
 
-Para ampliar, la versión del viaje de cada escalón está en a6700-namibia:
+Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en a6700-namibia:
 [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md),
 [mejores horas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/mejores-horas.md) y
 [la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md).
@@ -3431,7 +3428,7 @@ haber cambiado.
    nítidas al 100 %, cuántas causas de descarte de cada tipo.
 2. **La hoja de la semana (siete días).** Rellénala cada noche.
 3. **La escalera (un mes).** Elige un tema, sube un peldaño y no pases al
-   siguiente hasta poder decir "lo dominas cuando…" en voz alta.
+   siguiente hasta poder decir «lo dominas cuando…» en voz alta.
 
 **Aprobado cuando** sabes decir cuál es tu causa de descarte más frecuente,
 en qué peldaño estás de cada tema y qué vas a practicar la semana que viene.
@@ -3464,9 +3461,9 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 |---|---|
 | **Velocidad de obturación** | Cuánto tiempo entra la luz en el sensor (1/1000 s, 1/60 s, 20 s…). Rápida congela el movimiento; lenta deja entrar más luz pero mueve la foto ([capítulo 1](../manejo-a6700/01-de-movil-a-la-a6700.md)) |
 | **Paso** (*stop*) | El doble o la mitad de luz. La unidad de todo el sistema: un paso más de obturación, de apertura o de ISO son lo mismo en luz |
-| **EV** | *Exposure Value*. En la práctica, un sinónimo de "paso": "+1 EV" es "un paso más claro" |
+| **EV** | *Exposure Value*. En la práctica, un sinónimo de «paso»: «+1 EV» es «un paso más claro» |
 | **Exposición equivalente** | Combinaciones distintas de los tres números que dan la misma claridad — y fotos distintas |
-| **Compensación de exposición** | Decirle a la cámara "más claro / más oscuro" que lo que ella cree. En la a6700 funciona **también en M con ISO Auto** (±5 EV) |
+| **Compensación de exposición** | Decirle a la cámara «más claro / más oscuro» que lo que ella cree. En la a6700 funciona **también en M con ISO Auto** (±5 EV) |
 | **Medición** | Cómo mide la cámara la luz: **Multi** (toda la escena; la *matricial* de otras marcas), **puntual** (solo un punto), **puntual vinculada** (ese punto es el de enfoque) |
 | **ETTR** (*expose to the right*) | Exponer lo más a la derecha posible del histograma sin quemar, porque el RAW guarda mucha más información en las altas luces |
 | **Histograma** | El gráfico de cuánta foto hay en cada nivel de brillo: izquierda sombras, derecha luces. La única forma honesta de juzgar la exposición ([chuleta](03-histograma.md)) |
@@ -3494,7 +3491,7 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 
 | Término | Qué es |
 |---|---|
-| **Focal** | Los milímetros del objetivo: cuánto "acerca" y cuánto ángulo abarca |
+| **Focal** | Los milímetros del objetivo: cuánto «acerca» y cuánto ángulo abarca |
 | **Equivalente** (factor 1,5) | Tu sensor es APS-C: multiplica por 1,5 para comparar con el móvil o con formato completo. 11 mm = 16,5 eq · 70-350 = 105–525 eq |
 | **Apertura** (número f) | El tamaño del agujero por el que entra la luz. Número **pequeño** = agujero grande = más luz |
 | **Apertura variable** | Los zoom baratos y ligeros pierden luz al alargarse: el 70-350 va de f/4.5 a f/6.3 según la focal |
@@ -3502,11 +3499,11 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | **Hiperfocal** | La distancia a la que enfocar para que todo salga nítido desde su mitad hasta el infinito. Con el 11 mm a f/8: enfoca a 0,8 m; con el 25 mm a f/8, a 3,9 m ([explicada a fondo](05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)) |
 | **Enfoque por zonas** | Dejar el enfoque puesto a una distancia y cerrar el diafragma para que todo lo que pase por una franja salga nítido. Con el 25 mm a f/8 enfocado a 3 m: de 1,7 a 12,7 m ([calle](../manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)) |
 | **Regla del doble** | Sin tabla: enfoca al doble de la distancia de lo más cercano que quieres nítido, y cierra hasta que su hiperfocal quede por debajo |
-| **Círculo de confusión** | El tamaño a partir del cual un punto desenfocado "se nota". En la a6700 se usa 0,020 mm, unos 5 píxeles: nítido en pantalla y en copias pequeñas, justo al 100 % |
+| **Círculo de confusión** | El tamaño a partir del cual un punto desenfocado «se nota». En la a6700 se usa 0,020 mm, unos 5 píxeles: nítido en pantalla y en copias pequeñas, justo al 100 % |
 | **Verticales que se caen** | Las aristas de un edificio que se juntan hacia arriba porque la cámara apunta hacia arriba. Es perspectiva, no defecto del objetivo: cámara a nivel, o **Develop → Transform → Vertical** en Luminar |
 | **Difracción** | El emborronado que aparece al cerrar mucho el diafragma. En tu cámara se nota desde f/11; f/16 es pérdida clara |
-| **Compresión de perspectiva** | Que el fondo parezca "pegado" al sujeto. **La hace la distancia**, no el teleobjetivo |
-| **Coma** | Estrellas de las esquinas con "alitas" a máxima apertura. Se corrige cerrando un tercio o dos tercios |
+| **Compresión de perspectiva** | Que el fondo parezca «pegado» al sujeto. **La hace la distancia**, no el teleobjetivo |
+| **Coma** | Estrellas de las esquinas con «alitas» a máxima apertura. Se corrige cerrando un tercio o dos tercios |
 | **Viñeteo** | Esquinas más oscuras que el centro. Se corrige en revelado en dos clics |
 | **OSS / IBIS / SteadyShot** | Estabilizador: **OSS** en el objetivo, **IBIS** en el cuerpo. Los dos **OFF** sobre trípode |
 

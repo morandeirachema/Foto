@@ -8,6 +8,10 @@
 
 > 🟢 **Iniciación** → 🔵 básico al apilar · Da por sabido: los tres números ([capítulo 1](01-de-movil-a-la-a6700.md)) y montar el trípode · Te desbloquea: la foto nocturna de ciudad con estelas blancas y rojas, en una sola toma larga o juntando varias, y entender de verdad qué hace la velocidad de obturación.
 
+<!-- indice -->
+**En este capítulo:** [Lo que necesitas](#lo-que-necesitas) · [Cuándo](#cuándo) · [La receta de partida: MR2 con dos números cambiados](#la-receta-de-partida-mr2-con-dos-números-cambiados) · [Paso a paso](#paso-a-paso) · [Cuando hay demasiada luz para el tiempo que quieres](#cuando-hay-demasiada-luz-para-el-tiempo-que-quieres) · [Varias fotos para una: apilar las estelas](#varias-fotos-para-una-apilar-las-estelas) · [Variantes](#variantes) · [Si sale mal…](#si-sale-mal) · [Ejercicio](#ejercicio-una-tarde) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 La idea es una sola: **la cámara quieta, los coches moviéndose y una
 exposición larga**. Durante los segundos que dura la foto, el coche cruza el
 encuadre: su carrocería, oscura y en movimiento, casi no deja rastro, pero

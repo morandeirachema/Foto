@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** · Da por sabido: el [capítulo 6](../manejo-a6700/06-safari-diurno.md) · Te desbloquea: mirar lo que tienes delante y saber **qué foto cabe ahí**, en vez de disparar a ver qué sale.
 
+<!-- indice -->
+**En este capítulo:** [Fauna](#fauna) · [Cielo](#cielo) · [Cómo se usa esto en el coche](#cómo-se-usa-esto-en-el-coche) · [Ejercicio](#ejercicio-dos-tardes) · [Referencias](#referencias)
+<!-- /indice -->
+
 Las reglas de composición te dicen qué **no** hacer. Esto es lo contrario: un
 **catálogo de fotos posibles**. Veinte encuadres —catorce de fauna, seis de
 cielo—, cada uno con su diagrama, sus números y el error que lo mata. En el
@@ -173,9 +177,9 @@ nadie hace y que da textura a la serie.
   animal tiene que estar cerca (la ampliación máxima es 0,23x).
 - **La clave**: llenar el encuadre de **una sola textura**. Sin bordes, sin
   contexto, sin cielo.
-- **Dónde**: elefantes de cerca, la colonia de Cape Cross como masa.
+- **Dónde**: elefantes de cerca, una colonia de lobos marinos como masa.
 - **El error que lo mata**: dejar entrar un trozo de fondo. Rompe la
-  abstracción y vuelve a ser "la pata de un elefante".
+  abstracción y vuelve a ser «la pata de un elefante».
 
 ### 7 · El patrón de grupo
 
@@ -194,11 +198,11 @@ Cuando lo que compone no es un animal: es la repetición.
 - **Cámara**: 350 mm comprimiendo desde lejos · 1/1000 · **sin cielo ni
   suelo en el encuadre**.
 - **La clave**: la repetición tiene que ocupar **todo**. Y el candidato a
-  blanco y negro número uno del viaje.
-- **Dónde**: rayas de cebra, la colonia de lobos marinos de Cape Cross, una
-  bandada de flamencos en Walvis Bay.
+  blanco y negro número uno.
+- **Dónde**: rayas de cebra, una colonia de lobos marinos, una bandada de
+  flamencos.
 - **El error que lo mata**: que se vea el borde del grupo. En cuanto aparece
-  el final de la manada, deja de ser patrón y pasa a ser "unas cebras".
+  el final de la manada, deja de ser patrón y pasa a ser «unas cebras».
 
 ### 8 · Las capas
 
@@ -243,8 +247,8 @@ decide en un segundo.
   Seguim. AF` a **4–5** · ráfaga Hi+ de 1–2 s.
 - **La clave**: aire **por delante del movimiento**, y muchísimo. Es la foto
   que más se recorta después: encuadra ancho.
-- **Dónde**: springboks saltando, cebras arrancando, peleas de machos en
-  Cape Cross.
+- **Dónde**: springboks saltando, cebras arrancando, peleas de machos en una
+  colonia de lobos marinos.
 - **El error que lo mata**: encuadrar apretado. El animal se sale del marco y
   te quedas con media foto.
 
@@ -486,7 +490,7 @@ febrero son las mejores.
 ### 20 · El primer plano cercano
 
 El paisaje nocturno que casi nadie intenta: algo cerca de la lente — a
-más de cuatro metros, que a f/1.8 es "cerca".
+más de cuatro metros, que a f/1.8 es «cerca».
 
 ```
 ┌──────────────────────────────┐

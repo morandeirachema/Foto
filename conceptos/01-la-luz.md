@@ -32,10 +32,10 @@ La cámara necesita una **cantidad** concreta de luz para que la foto no salga n
 
 La cámara no sabe qué estás fotografiando. Mide cuánta luz llega y la ajusta para que **la escena, en conjunto, quede gris medio**. Casi siempre acierta, porque casi todas las escenas mezclan claros y oscuros. Falla cuando **una zona muy clara o muy oscura ocupa casi todo el encuadre**:
 
-| Lo que llena el encuadre | Lo que "piensa" la cámara | Lo que hace | Cómo sale | Tu corrección |
+| Lo que llena el encuadre | Lo que «piensa» la cámara | Lo que hace | Cómo sale | Tu corrección |
 |---|---|---|---|---|
-| **Algo muy claro** (nieve, arena, cielo, agua al sol) | "Sobra luz" | Oscurece | La nieve sale gris, el animal sale negro | **Suma: +0,7 a +1** |
-| **Algo muy oscuro** (noche, agua en sombra, fondo negro) | "Falta luz" | Aclara | Lo iluminado se quema: la garza blanca, el rinoceronte en el foco | **Resta: −0,7 a −1** |
+| **Algo muy claro** (nieve, arena, cielo, agua al sol) | «Sobra luz» | Oscurece | La nieve sale gris, el animal sale negro | **Suma: +0,7 a +1** |
+| **Algo muy oscuro** (noche, agua en sombra, fondo negro) | «Falta luz» | Aclara | Lo iluminado se quema: la garza blanca, el rinoceronte en el foco | **Resta: −0,7 a −1** |
 
 **La regla más corta: corrige lo que ves en el sujeto.** ¿Sale **quemado** (demasiado blanco, sin detalle)? → **−**. ¿Sale **oscuro**? → **+**. La compensación mueve la foto en la dirección que quieres.
 
@@ -79,11 +79,11 @@ Después de verlo una vez, no se olvida: **la cámara lo pone todo gris; tú le 
 
 **Qué significa para la foto:** el volumen que vemos en una foto plana (que solo tiene dos dimensiones) **lo crean las sombras**. Sin sombras no hay relieve; con demasiadas, no hay detalle. Por eso la luz lateral y baja es la favorita del paisaje, y la frontal, la más segura pero la más sosa.
 
-**Con contraluz, la cámara se equivoca:** ve mucha luz de fondo y oscurece la foto. El sujeto sale negro. O lo aceptas (silueta) o compensas la exposición hacia arriba y dejas que el fondo se queme ([capítulo 1 de manejo, "Medición"](../manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla)).
+**Con contraluz, la cámara se equivoca:** ve mucha luz de fondo y oscurece la foto. El sujeto sale negro. O lo aceptas (silueta) o compensas la exposición hacia arriba y dejas que el fondo se queme ([capítulo 1 de manejo, «Medición»](../manejo-a6700/01-de-movil-a-la-a6700.md#medición-por-qué-la-cámara-se-equivoca-y-cómo-corregirla)).
 
 ## 4 · De qué color es
 
-La luz "blanca" no existe en la práctica: cada fuente tiene su color, medido como **temperatura de color** en grados **Kelvin (K)**. Las cifras bajas son cálidas (naranjas) y las altas, frías (azuladas). El ojo humano se adapta y casi no lo nota; la cámara, sí.
+La luz «blanca» no existe en la práctica: cada fuente tiene su color, medido como **temperatura de color** en grados **Kelvin (K)**. Las cifras bajas son cálidas (naranjas) y las altas, frías (azuladas). El ojo humano se adapta y casi no lo nota; la cámara, sí.
 
 | Luz | Color | En la foto |
 |---|---|---|
@@ -94,7 +94,7 @@ La luz "blanca" no existe en la práctica: cada fuente tiene su color, medido co
 | Sombra con cielo azul | Fría | Azulada |
 | Después de la puesta (hora azul) | Muy fría | Azul intenso |
 
-**Qué significa para la foto:** el **balance de blancos** le dice a la cámara (o a Luminar) qué luz debe tomar como "blanca". No se trata de dejarlo todo neutro, sino de que sea **creíble**: un atardecer tiene que seguir siendo cálido. Los valores por escena, en [Balance de blancos](04-balance-de-blancos.md); cómo corregirlo al retocar, en [retoques 1.4](../retoques/01-conceptos-basicos.md).
+**Qué significa para la foto:** el **balance de blancos** le dice a la cámara (o a Luminar) qué luz debe tomar como «blanca». No se trata de dejarlo todo neutro, sino de que sea **creíble**: un atardecer tiene que seguir siendo cálido. Los valores por escena, en [Balance de blancos](04-balance-de-blancos.md); cómo corregirlo al retocar, en [retoques 1.4](../retoques/01-conceptos-basicos.md).
 
 **Dos luces de distinto color en la misma foto** (un fuego y la luna, una farola y el cielo) nunca quedan neutras a la vez. Elige cuál debe parecer normal y deja la otra con su color.
 

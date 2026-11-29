@@ -40,8 +40,8 @@ hacer() {
   case "$nombre" in
     chuleta|chuleta-pixel) css+=(--css=pdf/compacto.css) ;;   # deben caber en una cara
   esac
-  # la hoja se imprime sin la navegación del capítulo
-  sed '/^<!-- nav -->$/,/^<!-- \/nav -->$/d' "$fuente" > "$tmp/$nombre.md"
+  # la hoja se imprime sin la navegación ni la línea «En este capítulo»
+  sed '/^<!-- nav -->$/,/^<!-- \/nav -->$/d; /^<!-- indice -->$/,/^<!-- \/indice -->$/d' "$fuente" | cat -s > "$tmp/$nombre.md"
   pandoc "$tmp/$nombre.md" --standalone --embed-resources \
          "${css[@]}" --metadata title="" \
          -o "$tmp/$nombre.html"

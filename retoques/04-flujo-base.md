@@ -44,7 +44,7 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Auto Straighten** nivela el horizonte automáticamente; el deslizador **Straighten** lo ajusta a mano. Estos nombres son los de **Crop AI Improved** (versión 1.29.0 o posterior, con una licencia que lo incluya). En el Crop AI anterior, la nivelación automática se llama **Horizon Alignment**.
 - **Smart Compositions** (Crop AI Improved, según versión y licencia) propone varios recortes e indica la regla usada: tercios, proporción áurea, espiral áurea, triángulo áureo o centrado.
 - **Proporciones:** el Crop AI anterior las lista en el desplegable **Ratio** (Free, Original, Transposed, 1:1, 4:5, 2:3, 4:3, 5:7, 16:9, 16:10, 21:9, entre otras); en Crop AI Improved el control se llama **Aspect Ratio** y Skylum no enumera sus opciones. **`X`** cambia entre horizontal y vertical.
-- **Perspectiva:** si hay árboles o edificios que "caen", usa **Develop → Transform** (Vertical, Horizontal, Aspect).
+- **Perspectiva:** si hay árboles o edificios que «caen», usa **Develop → Transform** (Vertical, Horizontal, Aspect).
 - **Por qué:** un horizonte torcido arruina cualquier foto y el encuadre decide dónde mira el espectador.
 
 ### Paso 4 · Luz: Develop
@@ -64,7 +64,7 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Develop → Color:** haz clic con el cuentagotas (**`W`**) sobre algo neutro (blanco o gris) o ajusta **Temperature** y **Tint**. El desplegable de presets de **White Balance** es, según Skylum, para archivos RAW: con tus JPEG, usa el cuentagotas y los deslizadores.
 - **Mueve poco.** En un JPEG el balance de blancos ya está aplicado: una corrección pequeña funciona; una grande tiñe las luces o las sombras.
 - **Remove Color Cast** (en la herramienta **Color**) es un deslizador que detecta y corrige una dominante. Súbelo poco a poco y quédate con el resultado solo si te convence.
-- **Por qué:** una dominante de color hace que todo parezca "raro" aunque la luz esté bien.
+- **Por qué:** una dominante de color hace que todo parezca «raro» aunque la luz esté bien.
 
 ### Paso 6 · Mejora general: Enhance AI (con moderación)
 
@@ -78,14 +78,14 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Vibrance:** +5 a +20. Sube sobre todo los colores apagados y deja en paz los que ya son intensos. Con piel, arena o pelaje, casi siempre es mejor que **Saturation**, que sube todos los colores por igual.
 - **HSL:** el desplegable cambia entre **Hue**, **Saturation** y **Luminance**. Después ajustas cada color por separado (ver tablas en cada sección).
 - **Hue Shift:** desplaza todos los tonos a la vez. Para correcciones sutiles o efectos fuertes.
-- **El truco de la luminancia:** para que un color "pese" más sin saturarlo, **bájale la luminancia**. Un cielo con el azul en Luminance −15 parece más profundo y natural que con el azul en Saturation +15.
+- **El truco de la luminancia:** para que un color «pese» más sin saturarlo, **bájale la luminancia**. Un cielo con el azul en Luminance −15 parece más profundo y natural que con el azul en Saturation +15.
 - **Por qué:** cada color de la escena necesita algo distinto.
 
 > **Nombres de los colores en HSL.** Esta guía usa los nombres de color habituales (rojo, naranja, amarillo, verde, aguamarina, azul…). La documentación de Skylum no enumera los canales de HSL: si tu versión no muestra exactamente ese color, usa el más próximo.
 
 ### Paso 8 · Textura y nitidez: Structure AI y Details
 
-- **Structure AI:** +10 a +25. Contraste local "inteligente" que protege las caras.
+- **Structure AI:** +10 a +25. Contraste local «inteligente» que protege las caras.
 - **Details:** **Small Details** para pelo y plumas; **Medium Details** para texturas; **Large Details** con mucho cuidado (es el que más halos crea). **Sharpen** bajo.
 - **Details Masking** y **Sharpening Masking:** limitan el enfoque a los bordes y lo apartan de zonas lisas como el cielo. Para **Sharpening Masking**, Skylum recomienda valores de 30–70.
 - **Details Protection** (en Details Masking) evita que las zonas ya detalladas queden sobreprocesadas.
@@ -113,7 +113,7 @@ Aquí se trabaja por zonas: **Dodge & Burn** para aclarar u oscurecer pintando, 
 - **`\`** (mantener) para comparar con el original. Revisa al 100 %, descansa 5 minutos y **baja lo que sobre**. Para saber cuánto sobra: [¿Me he pasado? La prueba de dos minutos](16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos).
 - **Exportar** (**`⇧⌘E`**): sección 13.
 
-**La regla del descanso.** Tras un rato mirando una foto, el ojo se acostumbra a la saturación y al contraste, y siempre parece que "falta un poco más". Por eso las fotos editadas de un tirón suelen verse exageradas al día siguiente. Descansa, vuelve a mirarlas y baja lo que sobre.
+**La regla del descanso.** Tras un rato mirando una foto, el ojo se acostumbra a la saturación y al contraste, y siempre parece que «falta un poco más». Por eso las fotos editadas de un tirón suelen verse exageradas al día siguiente. Descansa, vuelve a mirarlas y baja lo que sobre.
 
 ## ¿Qué hay en tu foto? La ruta según el contenido
 

@@ -6,7 +6,7 @@
 
 # 6. Composición — lo básico
 
-> 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: hacer encuadres pensados en lugar de "apuntar al centro", y entender por qué algunas fotos se leen de un vistazo y otras no.
+> 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: hacer encuadres pensados en lugar de «apuntar al centro», y entender por qué algunas fotos se leen de un vistazo y otras no.
 
 **Qué resuelve.** Componer es **decidir qué entra en la foto, dónde va y qué se queda fuera**. Una foto técnicamente perfecta puede no decir nada si el encuadre es confuso. Este capítulo da las herramientas básicas. El [atlas de encuadres](07-atlas-de-encuadres.md) las convierte en un repertorio concreto, y [la mirada](10-la-mirada.md) explica cómo se pasa de ahí a la foto buena.
 
@@ -17,10 +17,10 @@
 | **Un sujeto claro** | Saber qué es lo importante antes de disparar | Que el espectador sepa dónde mirar |
 | **Simplificar** | Dejar fuera lo que no aporta | Que nada compita con el sujeto |
 | **Regla de los tercios** | Colocar el sujeto o el horizonte en las líneas que dividen el encuadre en tercios | Encuadres equilibrados y con tensión |
-| **Horizonte** | Recto, y casi nunca en el centro | Que la foto no "se caiga" |
+| **Horizonte** | Recto, y casi nunca en el centro | Que la foto no «se caiga» |
 | **Líneas** | Caminos, ríos, crestas, cercas que llevan la vista | Guiar la mirada hacia el sujeto |
 | **Primer plano, plano medio, fondo** | Capas a distintas distancias | Profundidad en una imagen plana |
-| **Espacio** | Aire hacia donde mira o se mueve el sujeto | Que el sujeto "respire" y la foto tenga dirección |
+| **Espacio** | Aire hacia donde mira o se mueve el sujeto | Que el sujeto «respire» y la foto tenga dirección |
 | **Punto de vista** | La altura y la posición desde la que disparas | Fotos distintas de las que hace todo el mundo |
 | **Los bordes** | Lo que corta el marco | Que no haya cortes torpes ni distracciones en las esquinas |
 
@@ -52,7 +52,7 @@ Una foto es plana. Para que parezca tener fondo, usa **capas**: algo en **primer
 
 ## 6 · Espacio y dirección
 
-Deja **aire hacia donde mira o se mueve** el sujeto. Un animal que mira hacia el borde más cercano parece "chocar" con el marco. La excepción, que se usa a propósito, es el animal que sale del encuadre: transmite huida o final.
+Deja **aire hacia donde mira o se mueve** el sujeto. Un animal que mira hacia el borde más cercano parece «chocar» con el marco. La excepción, que se usa a propósito, es el animal que sale del encuadre: transmite huida o final.
 
 ## 7 · El punto de vista
 
@@ -73,9 +73,9 @@ Es el hábito que más mejora las fotos y el que menos cuesta.
 |---|---|---|
 | No sabes qué mirar | No hay un sujeto claro, o compite con otros elementos | Decide el sujeto; acércate o simplifica |
 | Todo correcto pero soso | Sujeto en el centro, punto de vista de siempre | Tercios, otro punto de vista, otra luz |
-| La foto "se cae" | Horizonte torcido | Endereza al disparar o al recortar |
+| La foto «se cae» | Horizonte torcido | Endereza al disparar o al recortar |
 | Algo distrae en una esquina | No revisaste los bordes | Reencuadra, o recorta y retoca ([retoques 5.6](../retoques/05-ajustes-locales.md)) |
-| El animal "choca" con el borde | Sin espacio hacia donde mira | Deja aire delante |
+| El animal «choca» con el borde | Sin espacio hacia donde mira | Deja aire delante |
 | Foto plana, sin fondo | Sin capas | Busca un primer plano |
 
 ## Ejercicio (una tarde)

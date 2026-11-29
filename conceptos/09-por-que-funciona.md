@@ -8,6 +8,10 @@
 
 > 🔴 **Avanzado** · Da por sabido: los capítulos 1 a 9 de [manejo](../manejo-a6700/README.md) y haber disparado unas cuantas tardes · Te desbloquea: inventar **tu** receta cuando la escena no está en ninguna tabla.
 
+<!-- indice -->
+**En este capítulo:** [El paso: la única moneda del sistema](#1--el-paso-la-única-moneda-del-sistema) · [Exponer a la derecha, y por qué el histograma manda](#2--exponer-a-la-derecha-y-por-qué-el-histograma-manda) · [Profundidad de campo: tres palancas, y una pesa más](#3--profundidad-de-campo-tres-palancas-y-una-pesa-más) · [Difracción: por qué f/16 no es «más nítido»](#4--difracción-por-qué-f16-no-es-más-nítido) · [La compresión no la hace el tele: la hace la distancia](#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia) · [Ruido, ISO y el punto en que deja de importar](#6--ruido-iso-y-el-punto-en-que-deja-de-importar) · [El autofoco por dentro](#7--el-autofoco-por-dentro-y-por-qué-muere-en-la-charca) · [Los objetivos, sin marketing](#8--los-objetivos-sin-marketing) · [El tiempo: qué congela y qué dibuja la velocidad](#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) · [Todo el modelo, en una tabla de decisiones](#todo-el-modelo-en-una-tabla-de-decisiones) · [Ejercicios](#ejercicios-tres-tardes) · [Referencias](#referencias)
+<!-- /indice -->
+
 Todo el repo hasta aquí te da recetas: números que funcionan, comprobados,
 para las situaciones que vas a encontrar. Funcionan porque debajo hay un
 modelo — y el día que la escena no encaje en ninguna tabla (y pasará), lo que
@@ -59,22 +63,22 @@ Un RAW **no reparte la información a partes iguales**. La mitad de todos los
 niveles de tu archivo viven en el paso más luminoso; el siguiente paso tiene
 la mitad, el siguiente la mitad de eso… Traducción: **las sombras son pobres
 en datos y las altas luces son ricas**. Por eso una foto subexpuesta que
-levantas en revelado saca ruido y bandas, y una foto expuesta "hacia la
-derecha" (ETTR) tiene margen de sobra. El beneficio real es que entra más
+levantas en revelado saca ruido y bandas, y una foto expuesta «hacia la
+derecha» (ETTR) tiene margen de sobra. El beneficio real es que entra más
 luz (menos ruido): si la compensación solo sube el ISO, no ganas calidad.
 
 Pero hay un límite duro: **lo quemado no vuelve**. No hay dato que
 recuperar donde el sensor saturó.
 
 **La decisión**: empuja el histograma a la derecha **sin que toque el
-borde**. En la práctica de este viaje:
+borde**. En la práctica, con este equipo:
 
 - Fondo de suelo claro, agua brillante o cielo → **+0.7 / +1** y vigila el **Zebra 100+**:
   si parpadea sobre algo que debe tener detalle, baja.
 - Un animal oscuro sobre fondo claro no es un problema de exposición: es un
   problema de **medición** (medición puntual vinculada al punto de enfoque,
   [AF y exposición a fondo](../manejo-a6700/17-af-y-exposicion-a-fondo.md)).
-- **Dónde NO se aplica**: en astro no hay derecha a la que exponer — el cielo
+- **Dónde no se aplica**: en astro no hay derecha a la que exponer — el cielo
   es oscuro de verdad. Ahí la montaña del histograma va en el **primer
   tercio**, separada del borde izquierdo, y punto.
 
@@ -103,11 +107,11 @@ desde su mitad hasta el infinito:
 | **f/8** | **0,8 m** | **~0,40 m hasta ∞** |
 | f/11 | 0,6 m | ~0,30 m hasta ∞ |
 
-Por eso la receta de paisaje del repo dice "f/8, enfoca a ~1 m y pasa a MF":
+Por eso la receta de paisaje del repo dice «f/8, enfoca a ~1 m y pasa a MF»:
 no es magia, es esa fila. Y por eso puedes poner una piedra a medio metro de
 la lente sin perder las dunas del fondo.
 
-> Qué es exactamente "nítido" (el círculo de confusión de 0,020 mm, unos 5
+> Qué es exactamente «nítido» (el círculo de confusión de 0,020 mm, unos 5
 > píxeles), cómo se pone la hiperfocal sin escala de distancias y sus tres
 > trampas: [óptica §5](05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito).
 
@@ -128,7 +132,7 @@ también perdona.
 
 ---
 
-## 4 · Difracción: por qué f/16 no es "más nítido"
+## 4 · Difracción: por qué f/16 no es «más nítido»
 
 Al cerrar el diafragma, la luz que pasa por un agujero pequeño se **difracta**
 y cada punto de la imagen se emborrona un poco. Es física, no calidad del
@@ -143,7 +147,7 @@ Cuándo empieza a notarse depende del tamaño del píxel. El tuyo mide unas
 - **f/16 y más allá**: pérdida clara. Ganas profundidad y pierdes detalle en
   **toda** la foto.
 
-**La decisión**: el "f/16 de paisaje" que has leído mil veces es herencia del
+**La decisión**: el «f/16 de paisaje» que has leído mil veces es herencia del
 formato completo y de cámaras de menos megapíxeles. En tu equipo, paisaje es
 **f/8 con la hiperfocal puesta**, no f/16. Y si aun así no llega la
 profundidad, la solución no es cerrar más: es **alejar el primer plano** —
@@ -153,7 +157,7 @@ que es la palanca fuerte del punto 3.
 
 ## 5 · La compresión no la hace el tele: la hace la distancia
 
-"El teleobjetivo comprime los planos" es una verdad a medias que se repite en
+«El teleobjetivo comprime los planos» es una verdad a medias que se repite en
 todas partes. Lo que comprime es **estar lejos**: si haces la foto desde el
 mismo sitio con 70 mm y recortas hasta el encuadre de 350 mm, la relación
 entre el sujeto y el fondo es **exactamente la misma**. El tele no comprime:
@@ -161,7 +165,7 @@ te permite estar lejos y aun así llenar el encuadre.
 
 **Las decisiones que salen de esto**:
 
-- **El órix diminuto en la duna enorme**: eso no es "poner el tele", es
+- **El órix diminuto en la duna enorme**: eso no es «poner el tele», es
   **alejarte** todo lo que puedas y luego encuadrar con el zoom. Desde cerca,
   esa foto no existe con ninguna focal.
 - **El retrato de fauna que no deforma**: no te acerques más — **aléjate y
@@ -174,9 +178,9 @@ te permite estar lejos y aun así llenar el encuadre.
 ## 6 · Ruido, ISO y el punto en que deja de importar
 
 El ISO **no añade ruido**: amplifica. El ruido ya estaba, y es sobre todo
-falta de fotones — poca luz. Por eso la frase correcta no es "no subas el
-ISO", sino **"recoge toda la luz que puedas, y luego amplifica lo que haga
-falta"**.
+falta de fotones — poca luz. Por eso la frase correcta no es «no subas el
+ISO», sino **«recoge toda la luz que puedas, y luego amplifica lo que haga
+falta»**.
 
 Tu cámara tiene ISO base **100** (máxima calidad y rango dinámico) y, como
 casi todos los sensores modernos, un **segundo escalón de ganancia** en la
@@ -190,7 +194,7 @@ levantar la exposición después en el revelado dan casi el mismo resultado.
 **Las decisiones**:
 
 - **Por debajo de ISO 400, expón bien en cámara.** Ahí la cámara **no** es
-  invariante y subexponer "para levantarlo luego" te cuesta calidad real.
+  invariante y subexponer «para levantarlo luego» te cuesta calidad real.
 - **Por encima de 400, protege las altas luces.** En la charca, si dudas
   entre quemar la orilla iluminada o dejar la foto un poco oscura: **déjala
   oscura y levántala en revelado**. Lo quemado no vuelve; el ruido que añades
@@ -206,7 +210,7 @@ levantar la exposición después en el revelado dan casi el mismo resultado.
 La a6700 combina **detección de fase** (rápida, predictiva, la que persigue
 al animal) y **detección de contraste** (fina, la que remata). Ambas
 necesitan lo mismo: **un borde con contraste**. Sobre una panza lisa o un
-cielo uniforme no hay nada que medir, y el objetivo "caza" recorriendo todo
+cielo uniforme no hay nada que medir, y el objetivo «caza» recorriendo todo
 el rango.
 
 Y hay un número que lo explica casi todo: la ficha de Sony da sensibilidad de
@@ -217,7 +221,7 @@ es, exactamente, la penumbra de una charca con focos.
 
 **Las decisiones**:
 
-- En la charca, no es que el AF "falle": es que está fuera de su rango.
+- En la charca, no es que el AF «falle»: es que está fuera de su rango.
   **Punto único sobre una zona iluminada y con borde**, o enfoque manual
   prefijado a la orilla. Las dos cosas que dice el capítulo 7, ahora con el
   porqué.
@@ -235,10 +239,10 @@ es, exactamente, la penumbra de una charca con focos.
 IBIS), rosca de 55 mm.
 
 - A f/1.8 entra toda la luz del mundo, pero **las esquinas son lo primero que
-  sufre** en astro: las estrellas del borde pueden salir con "alitas" (coma).
+  sufre** en astro: las estrellas del borde pueden salir con «alitas» (coma).
   Si te pasa, cierra a **f/2.2–f/2.8** y sube el ISO un paso: pierdes menos
   que ganas. Compruébalo en casa con la prueba de punto de luz de la
-  [hoja de verificación](../manejo-a6700/23-verificacion-in-situ.md), no en el viaje.
+  [hoja de verificación](../manejo-a6700/23-verificacion-in-situ.md), no de viaje.
 - Para paisaje, f/8 con la hiperfocal de la tabla del punto 3.
 
 **Sony E 70-350mm F4.5-6.3 G OSS** — 105–525 mm equivalentes, y el objetivo
@@ -248,7 +252,7 @@ que más vas a usar.
   · f/6.3 (200–350). Recoger el zoom por debajo de 200 mm **es luz gratis**, y
   por debajo de 114 mm, más todavía.
 - A **350 mm y f/6.3** rinde un poco por debajo del centro del rango, pero
-  sigue siendo excelente según la review de Dustin Abbott: no hace falta
+  sigue siendo excelente según el análisis de Dustin Abbott: no hace falta
   evitarlo.
 - **0,23x de ampliación máxima** a 350 mm desde 1,5 m: da para texturas y
   flores grandes. No es macro, y no lo va a ser.
@@ -268,7 +272,7 @@ sin estabilizador propio y **sin interruptor AF/MF**.
 
 ## 9 · El tiempo: qué congela y qué dibuja la velocidad
 
-La velocidad de obturación no es solo "cuánta luz": es **cuánto tiempo mira
+La velocidad de obturación no es solo «cuánta luz»: es **cuánto tiempo mira
 la cámara**. Todo lo que se mueve en ese tiempo deja rastro. La cuenta es
 siempre la misma: **cuánto se mueve el sujeto en el sensor durante la
 exposición, medido en píxeles**. Por debajo de unos 5 píxeles (el círculo de
@@ -348,7 +352,7 @@ la calculan por ti.
 - Profundidad de campo e hiperfocal, con calculadora: <https://www.dofmaster.com/dofjs.html>
 - Curvas de ruido de lectura y rango dinámico medidos, cámara a cámara (Photons to Photos): <https://www.photonstophotos.net/>
 - Prueba de invarianza ISO de la a6700 hecha por usuarios (foro DPReview): <https://www.dpreview.com/forums/threads/a6700-iso-invariance-test.4740029/>
-- Review de referencia del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
+- Análisis del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
 - Ficha oficial del Sony E 11mm F1.8: <https://www.sony.es/lenses/products/sel11f18>
 
 <!-- nav -->

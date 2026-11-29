@@ -116,7 +116,7 @@ Cómo se hacen estas fotos con la cámara: [manejo 13 · Calle y arquitectura](.
 
 **Verticales y horizonte:**
 - **Horizonte:** **Crop AI** → **Straighten** o **Auto Straighten** (sección 4, paso 3).
-- **Verticales que se caen:** en **Develop**, la sección **Transform** tiene **Vertical** (inclina la foto para enderezar un edificio fotografiado desde la calle), **Horizontal** y **Aspect** (compensa el estiramiento que deja la corrección). Según Skylum son controles manuales ("use these sliders to adjust perspective distortion manually"). Al corregir se pierden los bordes: deja margen al disparar. Skylum dice que los controles de Develop **cambian entre archivos RAW y no RAW** y no aclara si Transform aparece con un JPEG: compruébalo ([PENDIENTES](../PENDIENTES.md)).
+- **Verticales que se caen:** en **Develop**, la sección **Transform** tiene **Vertical** (inclina la foto para enderezar un edificio fotografiado desde la calle), **Horizontal** y **Aspect** (compensa el estiramiento que deja la corrección). Según Skylum son controles manuales («use these sliders to adjust perspective distortion manually»). Al corregir se pierden los bordes: deja margen al disparar. Skylum dice que los controles de Develop **cambian entre archivos RAW y no RAW** y no aclara si Transform aparece con un JPEG: compruébalo ([PENDIENTES](../PENDIENTES.md)).
 - **Barriles y cojines** (líneas rectas que se curvan en los bordes): **Develop → Lens Distortion**. Con el JPEG de la a6700 la cámara ya corrige la distorsión del objetivo, así que normalmente no hace falta.
 - **No lo enderezes todo.** Un contrapicado fuerte hecho a propósito se deja como está.
 

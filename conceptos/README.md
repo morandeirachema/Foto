@@ -14,7 +14,7 @@
 
 ---
 
-Antes de los botones y los deslizadores, **entender**: por qué una foto sale oscura, por qué el cielo se quema, por qué el fondo sale nítido o desenfocado, por qué una imagen "funciona" y otra no. Cada idea termina en una **decisión concreta** que puedes tomar con la cámara en la mano o delante de Luminar, y cada capítulo, en un ejercicio.
+Antes de los botones y los deslizadores, **entender**: por qué una foto sale oscura, por qué el cielo se quema, por qué el fondo sale nítido o desenfocado, por qué una imagen «funciona» y otra no. Cada idea termina en una **decisión concreta** que puedes tomar con la cámara en la mano o delante de Luminar, y cada capítulo, en un ejercicio.
 
 ## 🗺️ De los fundamentos al dominio
 

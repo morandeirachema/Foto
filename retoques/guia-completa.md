@@ -46,7 +46,7 @@
 - **Pensada para JPEG, y es justo lo que tienes:** las fotos de Namibia salieron solo en JPEG por un error de configuración de la cámara. Todo lo de esta guía se aplica tal cual a ellas. Para que no se repita, mira la [configuración básica de la a6700](../manejo-a6700/04-configuracion-basica.md).
 
 - Cada paso indica **qué hacer** en Luminar y **por qué**. Si entiendes el porqué, sabrás adaptarlo a cada foto.
-- Cuando el texto dice "sección 5.3", se refiere al apartado 5.3, dentro del capítulo 5.
+- Cuando el texto dice «sección 5.3», se refiere al apartado 5.3, dentro del capítulo 5.
 - **¿Empiezas de cero en edición?** Lee en orden los capítulos 1 a 5. El 3 es la ficha de cada herramienta, con los números de partida: tenlo abierto mientras editas. El 5 enseña a aclarar u oscurecer solo una parte de la foto (los ojos, una sombra, el cielo), explicando qué haces, cómo y qué significa para la foto.
 - Los **nombres de herramientas, controles y atajos** están comprobados con la documentación oficial de Skylum (sección 20). Se mantienen en inglés, como aparecen en el programa.
 - Los **valores numéricos** son puntos de partida para JPEG propuestos por esta guía, no valores oficiales. Cada foto es distinta: mueve el deslizador mirando la imagen, no el número.
@@ -107,7 +107,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 | **Luces** | Zonas claras con detalle | Highlights |
 | **Blancos** | El punto más claro | Whites |
 
-**Por qué importa:** cuando una foto "está mal", casi siempre es porque una zona está demasiado clara u oscura respecto a las demás. En vez de subir o bajar toda la foto, tocas **solo la zona que falla**.
+**Por qué importa:** cuando una foto «está mal», casi siempre es porque una zona está demasiado clara u oscura respecto a las demás. En vez de subir o bajar toda la foto, tocas **solo la zona que falla**.
 
 **Cada zona en la escena real:**
 
@@ -122,7 +122,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 ## 1.3. El histograma y el aviso de recorte
 
 - El **histograma** es una gráfica del brillo: **izquierda oscuro, derecha claro**.
-- Si la "montaña" toca el borde derecho, hay **luces quemadas**; si toca el izquierdo, **negros empastados**.
+- Si la «montaña» toca el borde derecho, hay **luces quemadas**; si toca el izquierdo, **negros empastados**.
 - El **aviso de recorte** pinta en la foto las zonas quemadas o empastadas. En Luminar se activa y desactiva con **`J`**.
 - **Dónde está en Luminar:** menú **View > Show Histogram**. Un **clic sobre el histograma** alterna entre la vista conjunta y los canales **rojo, verde y azul** por separado. Los **dos triángulos** de las esquinas superiores activan los avisos: el izquierdo pinta en azul los negros puros y el derecho, en rojo, los blancos puros.
 - **Mira los canales por separado cuando domina un color** (dunas rojas, un atardecer, un animal bajo un foco naranja). Si el canal rojo ya toca el borde derecho, no añadas calidez ni saturación: ese color no tiene más margen.
@@ -135,7 +135,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 - **Temperature:** azul ↔ amarillo. Corrige una luz demasiado fría o cálida.
 - **Tint:** verde ↔ magenta. Corrige dominantes raras.
 - **Cuentagotas** (**`W`**, con Develop → Color abierto): haces clic en algo que debería ser **gris o blanco neutro** y Luminar corrige el resto.
-- **Importante:** no se trata de dejar todo "neutro", sino de que el color sea **creíble**. Un atardecer tiene que ser cálido; una noche, ligeramente fría.
+- **Importante:** no se trata de dejar todo «neutro», sino de que el color sea **creíble**. Un atardecer tiene que ser cálido; una noche, ligeramente fría.
 
 **Dónde hacer clic con el cuentagotas (y dónde no):**
 
@@ -155,7 +155,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 
 - **Contraste global:** separa más las zonas claras de las oscuras en toda la foto (**Smart Contrast**, curva en S).
 - **Contraste local** (**Structure AI**, **Details**): aumenta el contraste **dentro de cada zona pequeña**. Hace que se vean las texturas: el pelo de un animal, la corteza de un árbol, las ondas de una duna.
-- **El exceso de contraste local** es el error más típico de la edición moderna: halos, aspecto "HDR" y fotos sucias.
+- **El exceso de contraste local** es el error más típico de la edición moderna: halos, aspecto «HDR» y fotos sucias.
 
 **Las tres escalas del contraste en Luminar.** La herramienta **Details** las separa:
 
@@ -165,7 +165,7 @@ Toda foto se puede dividir por brillo. En **Develop**, Luminar tiene un control 
 | **Media** | Arrugas de la piel del elefante, corteza, ondas de duna | Medium Details |
 | **Grande** | Contornos de los objetos, volumen | Large Details |
 
-El **halo** aparece cuando el contraste local es demasiado fuerte: alrededor de un animal oscuro sobre un cielo claro sale una "aura" clara. Si lo ves, baja **Large Details** o **Structure AI**, o protege el cielo con una máscara.
+El **halo** aparece cuando el contraste local es demasiado fuerte: alrededor de un animal oscuro sobre un cielo claro sale una «aura» clara. Si lo ves, baja **Large Details** o **Structure AI**, o protege el cielo con una máscara.
 
 ## 1.6. Ruido y nitidez: siempre van juntos
 
@@ -342,7 +342,7 @@ Si no conoces Luminar, este es el capítulo de consulta. Para cada herramienta q
 5. Para revisar detalles (ruido, enfoque, bordes), **`⌘1`** amplía al 100 %; **`⌘0`** vuelve a encajar la foto.
 6. Para deshacer, **`⌘Z`**. En Dodge & Burn, la **flecha curva junto al nombre** de la herramienta la devuelve a cero (está documentado para esa herramienta; en las demás, búscalo junto al nombre o usa **`⌘Z`**).
 
-> **Sobre los números de esta guía.** Son **puntos de partida para JPEG**, no valores oficiales: Skylum no publica la escala de cada deslizador. La primera vez que abras una herramienta, mira hasta dónde llega cada deslizador (por ejemplo, de −100 a +100) y anótalo en [PENDIENTES](../PENDIENTES.md). Si un valor de la guía no encaja con tu escala, guíate por la columna "te has pasado si…": esa no depende del número.
+> **Sobre los números de esta guía.** Son **puntos de partida para JPEG**, no valores oficiales: Skylum no publica la escala de cada deslizador. La primera vez que abras una herramienta, mira hasta dónde llega cada deslizador (por ejemplo, de −100 a +100) y anótalo en [PENDIENTES](../PENDIENTES.md). Si un valor de la guía no encaja con tu escala, guíate por la columna «te has pasado si…»: esa no depende del número.
 
 **Cómo mover un deslizador sin pasarte (método para cualquier herramienta):**
 1. Llévalo **muy lejos** a propósito, hasta que el efecto se vea exagerado. Así ves qué hace.
@@ -365,7 +365,7 @@ La herramienta principal. Se usa **sin máscara**, para toda la foto: si le pone
 | **Temperature** | Más azul (−) o más amarillo (+) | ±5 a ±15 | ±25 | Los blancos dejan de parecer blancos, o un atardecer se vuelve gris |
 | **Tint** | Más verde (−) o más magenta (+) | ±5 | ±15 | Las sombras o la piel se tiñen de verde o rosa |
 | **Saturation** | Más color en **todos** los colores | 0 a +10 | +20 | Pieles naranjas, verdes fosforito |
-| **Vibrance** | Más color sobre todo en los **apagados** | +5 a +20 | +30 | Colores "de cartel" |
+| **Vibrance** | Más color sobre todo en los **apagados** | +5 a +20 | +30 | Colores «de cartel» |
 | **Curves** | Contraste por zonas con puntos ([sección 6.1](06-herramientas-avanzadas.md)) | Una S muy suave | — | Negros o blancos sin detalle |
 
 **El cuentagotas** (**`W`**, dentro de Develop → Color): haz clic en algo que deba ser gris o blanco neutro (una nube en sombra, una roca gris) y Luminar ajusta Temperature y Tint por ti.
@@ -388,7 +388,7 @@ La herramienta principal. Se usa **sin máscara**, para toda la foto: si le pone
 
 | Deslizador | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Accent AI** | Ajusta a la vez sombras, luces, contraste, color y detalle | +15 a +35 | +50 | La foto parece "procesada" o chillona |
+| **Accent AI** | Ajusta a la vez sombras, luces, contraste, color y detalle | +15 a +35 | +50 | La foto parece «procesada» o chillona |
 | **Sky Enhancer AI** | Mejora un cielo **de día** (no funciona de noche; en gris si no detecta cielo) | +20 a +40 | +60 | El cielo se ve demasiado azul o aparecen bandas |
 
 Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efectos parecidos.
@@ -400,7 +400,7 @@ Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efec
 | **Vibrance** | Como en Develop | +5 a +15 | Colores de cartel |
 | **Remove Color Cast** | Deslizador que detecta y quita una dominante | Súbelo poco a poco; quédate con el resultado solo si convence | La foto pierde su ambiente (un atardecer neutro) |
 | **HSL → Hue** | Cambia el tono de un color concreto | ±5 a ±10 | Colores imposibles (hierba azulada) |
-| **HSL → Saturation** | Más o menos intensidad de un color concreto | −20 a +10 | Un color "salta" del resto |
+| **HSL → Saturation** | Más o menos intensidad de un color concreto | −20 a +10 | Un color «salta» del resto |
 | **HSL → Luminance** | Aclara u oscurece un color concreto | −20 a +10 | Bandas en el cielo al oscurecer el azul |
 
 **Las tres correcciones de HSL que más usarás:**
@@ -412,10 +412,10 @@ Si usas Accent AI alto, **baja Smart Contrast y Shadows** en Develop: suman efec
 
 | Control | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Structure AI → Amount** | Detalle y claridad: textura del pelo, la roca, las dunas. Según Skylum, "reconoce a las personas" para no sobreprocesar caras y piel. En negativo, suaviza (efecto de desenfoque) | +10 a +25 | +35 | Halos alrededor del sujeto, aspecto "HDR" sucio, ruido en el cielo |
+| **Structure AI → Amount** | Detalle y claridad: textura del pelo, la roca, las dunas. Según Skylum, «reconoce a las personas» para no sobreprocesar caras y piel. En negativo, suaviza (efecto de desenfoque) | +10 a +25 | +35 | Halos alrededor del sujeto, aspecto «HDR» sucio, ruido en el cielo |
 | **Structure AI → Boost** | Realza sobre todo los detalles pequeños; más agresivo que Amount | 0 a +10 | +20 | Grano y textura áspera |
 | **Details → Small Details** | Nitidez de lo muy fino (pelo, plumas) | +10 a +20 | +30 | Grano áspero |
-| **Details → Medium Details** | Nitidez de texturas medias | +5 a +15 | +25 | Aspecto "crujiente" |
+| **Details → Medium Details** | Nitidez de texturas medias | +5 a +15 | +25 | Aspecto «crujiente» |
 | **Details → Large Details** | Contornos grandes | 0 a +10 | +15 | Halo claro alrededor del sujeto |
 | **Details → Sharpen** | Enfoque general | +10 a +20 | +30 | Bordes con línea blanca |
 | **Sharpening Masking** | Limita el enfoque a los bordes | **30–70** (valor que recomienda Skylum) | — | Si lo bajas mucho, se enfoca también el cielo |
@@ -440,13 +440,13 @@ La herramienta de los ajustes locales ([sección 5](05-ajustes-locales.md)).
 | **Brush Size** | Tamaño del pincel (**`[`** **`]`**) | Ojos: más pequeño que el iris. Sombras y cielo: más grande que la zona | — |
 | **Softness** | Lo suave del borde del pincel (**`⇧[`** **`⇧]`**) | **Casi al máximo** | Si es baja, se ven las pinceladas |
 | **Strength** | Cuánto cambia cada pasada | **Empieza en 15** y sube de 5 en 5 si no ves efecto | Manchas con la forma del pincel |
-| **Overall Amount** | La intensidad de todo lo pintado | Al final, baja si se nota | La foto "parece retocada" |
+| **Overall Amount** | La intensidad de todo lo pintado | Al final, baja si se nota | La foto «parece retocada» |
 
 ## 3.9. Acabado: Vignette y Film Grain
 
 | Control | Qué hace | Empieza en | Límite | Te has pasado si… |
 |---|---|---|---|---|
-| **Vignette → Amount** | A la izquierda (−) oscurece los bordes; a la derecha (+) los aclara | −10 a −20 | −30 | Esquinas negras "de filtro" |
+| **Vignette → Amount** | A la izquierda (−) oscurece los bordes; a la derecha (+) los aclara | −10 a −20 | −30 | Esquinas negras «de filtro» |
 | **Vignette → Inner Light** | Aclara la zona central, la que no oscurece el viñeteado | 0 a +10 | +20 | El centro parece iluminado con un foco |
 | **Vignette → Choose Subject** | Centra el viñeteado sobre el sujeto (clic en la foto) | Sobre el animal | — | — |
 | **Film Grain → Amount** | Añade grano fino; disimula las bandas del cielo | 5 a 10 | 15 | Grano visible a tamaño pantalla |
@@ -484,7 +484,7 @@ Las usa la guía en casos concretos. ✳️ = **inventa** contenido: perfecta pa
 | ✳️ **Atmosphere AI** (Landscape) | Añadir niebla o bruma | Modo (**Fog**, **Mist**, **Haze**…), **Amount** | **Amount** 10–20 |
 | **Magic Light AI** (Creative) | Rayos y brillo en bombillas y farolas | **Intensity**, **Size**, **Number of Beams** | **Intensity** 10–20 |
 | **Color Transfer** (Creative) | Igualar la paleta con otra foto | Foto de referencia, **Amount** | **Amount** 30–50 |
-| **Mood (LUT)** (Creative) | Un "look" de color predefinido | LUT, **Amount** | **Amount** 30–50 |
+| **Mood (LUT)** (Creative) | Un estilo de color predefinido | LUT, **Amount** | **Amount** 30–50 |
 | **Matte** (Creative) | Aspecto mate, de película | **Amount**, **Fade** | **Amount** 10–20 |
 | **Toning** (Creative) | Teñir luces y sombras (también en blanco y negro) | **Highlights/Shadows Saturation** y **Hue**, **Balance** | Saturation 10–20 |
 | **Glow** (Creative) | Brillo soñador (incluye **Orton Effect**) | Tipo, **Amount** | **Amount** 10–20, con máscara fuera del sujeto |
@@ -512,7 +512,7 @@ Si solo te quedas con una tabla, que sea esta. Es el punto de partida para un JP
 ## Ejercicio (una tarde)
 
 1. Con una foto cualquiera, abre **Develop** y aplica a cada deslizador el método de 3.1: llévalo al extremo, vuelve a cero y súbelo hasta que la foto mejore.
-2. Anota el **número** en el que te paraste en cada uno y compáralo con la columna "empieza en".
+2. Anota el **número** en el que te paraste en cada uno y compáralo con la columna «empieza en».
 3. Anota también **hasta dónde llega** cada deslizador y apúntalo en [PENDIENTES](../PENDIENTES.md).
 
 **Aprobado cuando** reconoces a simple vista, en una foto ajena, cuándo se ha pasado alguien con Shadows, Structure AI o Saturation.
@@ -561,7 +561,7 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Auto Straighten** nivela el horizonte automáticamente; el deslizador **Straighten** lo ajusta a mano. Estos nombres son los de **Crop AI Improved** (versión 1.29.0 o posterior, con una licencia que lo incluya). En el Crop AI anterior, la nivelación automática se llama **Horizon Alignment**.
 - **Smart Compositions** (Crop AI Improved, según versión y licencia) propone varios recortes e indica la regla usada: tercios, proporción áurea, espiral áurea, triángulo áureo o centrado.
 - **Proporciones:** el Crop AI anterior las lista en el desplegable **Ratio** (Free, Original, Transposed, 1:1, 4:5, 2:3, 4:3, 5:7, 16:9, 16:10, 21:9, entre otras); en Crop AI Improved el control se llama **Aspect Ratio** y Skylum no enumera sus opciones. **`X`** cambia entre horizontal y vertical.
-- **Perspectiva:** si hay árboles o edificios que "caen", usa **Develop → Transform** (Vertical, Horizontal, Aspect).
+- **Perspectiva:** si hay árboles o edificios que «caen», usa **Develop → Transform** (Vertical, Horizontal, Aspect).
 - **Por qué:** un horizonte torcido arruina cualquier foto y el encuadre decide dónde mira el espectador.
 
 ### Paso 4 · Luz: Develop
@@ -581,7 +581,7 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Develop → Color:** haz clic con el cuentagotas (**`W`**) sobre algo neutro (blanco o gris) o ajusta **Temperature** y **Tint**. El desplegable de presets de **White Balance** es, según Skylum, para archivos RAW: con tus JPEG, usa el cuentagotas y los deslizadores.
 - **Mueve poco.** En un JPEG el balance de blancos ya está aplicado: una corrección pequeña funciona; una grande tiñe las luces o las sombras.
 - **Remove Color Cast** (en la herramienta **Color**) es un deslizador que detecta y corrige una dominante. Súbelo poco a poco y quédate con el resultado solo si te convence.
-- **Por qué:** una dominante de color hace que todo parezca "raro" aunque la luz esté bien.
+- **Por qué:** una dominante de color hace que todo parezca «raro» aunque la luz esté bien.
 
 ### Paso 6 · Mejora general: Enhance AI (con moderación)
 
@@ -595,14 +595,14 @@ Este es el esqueleto que usarás en todas las fotos. Las secciones de safari, pa
 - **Vibrance:** +5 a +20. Sube sobre todo los colores apagados y deja en paz los que ya son intensos. Con piel, arena o pelaje, casi siempre es mejor que **Saturation**, que sube todos los colores por igual.
 - **HSL:** el desplegable cambia entre **Hue**, **Saturation** y **Luminance**. Después ajustas cada color por separado (ver tablas en cada sección).
 - **Hue Shift:** desplaza todos los tonos a la vez. Para correcciones sutiles o efectos fuertes.
-- **El truco de la luminancia:** para que un color "pese" más sin saturarlo, **bájale la luminancia**. Un cielo con el azul en Luminance −15 parece más profundo y natural que con el azul en Saturation +15.
+- **El truco de la luminancia:** para que un color «pese» más sin saturarlo, **bájale la luminancia**. Un cielo con el azul en Luminance −15 parece más profundo y natural que con el azul en Saturation +15.
 - **Por qué:** cada color de la escena necesita algo distinto.
 
 > **Nombres de los colores en HSL.** Esta guía usa los nombres de color habituales (rojo, naranja, amarillo, verde, aguamarina, azul…). La documentación de Skylum no enumera los canales de HSL: si tu versión no muestra exactamente ese color, usa el más próximo.
 
 ### Paso 8 · Textura y nitidez: Structure AI y Details
 
-- **Structure AI:** +10 a +25. Contraste local "inteligente" que protege las caras.
+- **Structure AI:** +10 a +25. Contraste local «inteligente» que protege las caras.
 - **Details:** **Small Details** para pelo y plumas; **Medium Details** para texturas; **Large Details** con mucho cuidado (es el que más halos crea). **Sharpen** bajo.
 - **Details Masking** y **Sharpening Masking:** limitan el enfoque a los bordes y lo apartan de zonas lisas como el cielo. Para **Sharpening Masking**, Skylum recomienda valores de 30–70.
 - **Details Protection** (en Details Masking) evita que las zonas ya detalladas queden sobreprocesadas.
@@ -630,7 +630,7 @@ Aquí se trabaja por zonas: **Dodge & Burn** para aclarar u oscurecer pintando, 
 - **`\`** (mantener) para comparar con el original. Revisa al 100 %, descansa 5 minutos y **baja lo que sobre**. Para saber cuánto sobra: [¿Me he pasado? La prueba de dos minutos](16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos).
 - **Exportar** (**`⇧⌘E`**): sección 13.
 
-**La regla del descanso.** Tras un rato mirando una foto, el ojo se acostumbra a la saturación y al contraste, y siempre parece que "falta un poco más". Por eso las fotos editadas de un tirón suelen verse exageradas al día siguiente. Descansa, vuelve a mirarlas y baja lo que sobre.
+**La regla del descanso.** Tras un rato mirando una foto, el ojo se acostumbra a la saturación y al contraste, y siempre parece que «falta un poco más». Por eso las fotos editadas de un tirón suelen verse exageradas al día siguiente. Descansa, vuelve a mirarlas y baja lo que sobre.
 
 ## ¿Qué hay en tu foto? La ruta según el contenido
 
@@ -708,7 +708,7 @@ Hasta ahora, cada ajuste cambiaba **toda** la foto. Este capítulo enseña a cam
 
 **La idea.** Una foto son millones de píxeles, y cada uno tiene un brillo y un color. Un ajuste global cambia todos los píxeles por igual. Un ajuste local cambia solo los píxeles de una zona y deja el resto como estaba.
 
-**La máscara.** Para decirle a Luminar qué zona cambiar se usa una **máscara**: un "mapa" del tamaño de la foto que indica, píxel a píxel, cuánto efecto recibe cada uno.
+**La máscara.** Para decirle a Luminar qué zona cambiar se usa una **máscara**: un «mapa» del tamaño de la foto que indica, píxel a píxel, cuánto efecto recibe cada uno.
 - Donde la máscara está **llena**, el ajuste se aplica entero.
 - Donde está **vacía**, no se aplica nada.
 - En el **borde** de la máscara hay una zona de transición en la que el efecto va de entero a nada. Ese borde suave es lo que hace que el retoque no se note.
@@ -720,7 +720,7 @@ Luminar enseña la máscara como una **capa roja translúcida** sobre la foto: r
 - **En un JPEG el margen es pequeño** ([sección 1.1](01-conceptos-basicos.md)): si aclaras mucho una sombra, aparece el **ruido** que estaba escondido en lo oscuro, y en zonas lisas (cielo, piel) pueden aparecer **bandas**. Lo que está completamente negro o completamente blanco **no tiene detalle que rescatar**: solo se vuelve gris.
 - **Por qué funciona para la mirada:** el ojo del espectador va primero a lo más claro y contrastado ([sección 1.7](01-conceptos-basicos.md)). Aclarar un poco el sujeto y oscurecer un poco el fondo **dirige la mirada** sin que nadie note que has tocado nada.
 
-**La regla de oro:** cambios **pequeños**. Si al comparar con el original (**`\`**) el retoque "salta a la vista", es demasiado.
+**La regla de oro:** cambios **pequeños**. Si al comparar con el original (**`\`**) el retoque «salta a la vista», es demasiado.
 
 ## 5.2. Cómo funcionan las máscaras en Luminar
 
@@ -738,7 +738,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 - **Dodge & Burn** para aclarar u oscurecer zonas **pintando** (5.4 a 5.6). No necesita máscara: el pincel es la máscara.
 - **Otras herramientas, cada una con su máscara**, para lo demás: textura del sujeto, color del fondo, etc. (5.7).
 
-> **¿Se puede añadir Develop dos veces, cada una con su máscara?** La documentación de Skylum dice que sí: en la pestaña **Edits** "puedes añadir la misma herramienta más de una vez", y al hablar de capas, "varias veces y con máscaras distintas". Lo que **no explica son los pasos**. Compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Si se puede, es la forma más precisa de aclarar u oscurecer una zona seleccionada con Mask AI u Object Select AI. Si no, usa los métodos de este capítulo.
+> **¿Se puede añadir Develop dos veces, cada una con su máscara?** La documentación de Skylum dice que sí: en la pestaña **Edits** «puedes añadir la misma herramienta más de una vez», y al hablar de capas, «varias veces y con máscaras distintas». Lo que **no explica son los pasos**. Compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Si se puede, es la forma más precisa de aclarar u oscurecer una zona seleccionada con Mask AI u Object Select AI. Si no, usa los métodos de este capítulo.
 
 **Los tipos de máscara:**
 
@@ -749,10 +749,10 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 | **Linear Gradient** | **`G`** | Arrastras un degradado: líneas superior e inferior para la transición, punto central para moverlo; arrastra justo fuera del punto para rotarlo | Cielo o suelo con horizonte recto |
 | **Mask AI** | **`A`** | Eliges categorías: personas, cielo, edificios, vehículos, agua, plantas, montañas, suelo natural, suelo artificial | Cielo, agua, vegetación… en un clic |
 | **Object Select AI** | — | Pasas el ratón y resalta un objeto; clic para seleccionarlo; **Subtract** para quitar zonas | Un animal, una persona |
-| **Luminosity** | — | Un deslizador elige un rango de brillo (de sombras a luces), con **Feathering** | "Solo las sombras" o "solo las luces" |
-| **Color** | — | Haces clic en un color; un deslizador **Range** decide cuántos tonos parecidos entran | "Solo los verdes", "solo el naranja del vehículo" |
+| **Luminosity** | — | Un deslizador elige un rango de brillo (de sombras a luces), con **Feathering** | «Solo las sombras» o «solo las luces» |
+| **Color** | — | Haces clic en un color; un deslizador **Range** decide cuántos tonos parecidos entran | «Solo los verdes», «solo el naranja del vehículo» |
 
-**Acciones de la máscara:** **Feather** (suaviza el borde) · **Shift Edge** (amplía o encoge el borde) · **Invert** (**`⌘I`**, invierte: el sujeto pasa a ser "todo menos el sujeto") · **Copy** y **Paste** (copian la máscara a otra herramienta) · **Fill** y **Clear** (cubrir toda la foto o borrar la máscara) · **Show** (**`/`**).
+**Acciones de la máscara:** **Feather** (suaviza el borde) · **Shift Edge** (amplía o encoge el borde) · **Invert** (**`⌘I`**, invierte: el sujeto pasa a ser «todo menos el sujeto») · **Copy** y **Paste** (copian la máscara a otra herramienta) · **Fill** y **Clear** (cubrir toda la foto o borrar la máscara) · **Show** (**`/`**).
 
 ## 5.3. Qué herramienta para cada cosa
 
@@ -781,7 +781,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 7. Pinta **solo el iris**, sin tocar el blanco del ojo ni el párpado.
 8. Si te pasas, cambia a **Erase** y pinta encima para quitarlo.
 9. Ajusta el total con **Overall Amount** y sal de la herramienta para aplicar.
-10. Comprueba con **`\`** (mantener): el ojo debe verse "vivo", no "encendido".
+10. Comprueba con **`\`** (mantener): el ojo debe verse «vivo», no «encendido».
 
 **Qué significa técnicamente:** subes el brillo de unas decenas de píxeles. El ojo gana **contraste local** con su entorno, y por eso atrae la mirada. Cada pasada **suma**: tres pasadas suaves equivalen a una más fuerte, pero con más control.
 
@@ -814,7 +814,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 2. **Brush Size:** grande. **Softness:** alta. **Strength:** baja.
 3. Pinta la zona que distrae. Cerca del sujeto (el horizonte, el contorno del animal), reduce el pincel y ve con calma.
 4. Si oscureces el sujeto sin querer, **Erase** sobre él.
-5. Compara con **`\`**: el fondo debe "retirarse", no ennegrecerse.
+5. Compara con **`\`**: el fondo debe «retirarse», no ennegrecerse.
 
 **Alternativas:**
 - **Bordes claros de la foto:** **Vignette** con **Amount** negativo oscurece los bordes de forma uniforme ([sección 4](04-flujo-base.md), paso 10).
@@ -834,7 +834,7 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 3. Pulsa **`/`** y revisa los bordes: orejas, cuernos, bigotes. Corrige con **Feather** o con **Brush** (modo Paint para añadir, Erase para quitar).
 4. En las acciones de la máscara, **Copy**.
 5. Abre la herramienta **Color**. Baja un poco **Saturation**.
-6. En su **Masking**, **Paste** (la misma máscara del animal) y luego **Invert** (**`⌘I`**): ahora la máscara es "todo menos el animal".
+6. En su **Masking**, **Paste** (la misma máscara del animal) y luego **Invert** (**`⌘I`**): ahora la máscara es «todo menos el animal».
 7. Opcional: **Vignette** con **Choose Subject** sobre el animal, para que la luz caiga hacia él.
 
 **Qué significa técnicamente:** **Structure AI** aumenta el **contraste local** (la diferencia entre píxeles vecinos), que es lo que el ojo percibe como textura y nitidez. **Saturation** baja la intensidad del color de los píxeles del fondo, que deja de competir con el sujeto. La máscara compartida (Copy/Paste) garantiza que las dos cosas usan **exactamente el mismo borde**.
@@ -843,11 +843,11 @@ En Luminar no hay un panel de ajustes locales aparte: **cada herramienta tiene s
 
 | Lo que ves | Qué es | Cómo se arregla |
 |---|---|---|
-| Una línea o un "aura" alrededor del sujeto | **Halo**: el borde de la máscara es demasiado duro o no coincide con el sujeto | **Feather** más alto o **Shift Edge**; revisa con **`/`** |
+| Una línea o un «aura» alrededor del sujeto | **Halo**: el borde de la máscara es demasiado duro o no coincide con el sujeto | **Feather** más alto o **Shift Edge**; revisa con **`/`** |
 | Granito de colores en una zona aclarada | **Ruido** que estaba escondido en la sombra | Menos **Strength** o **Overall Amount**; si hace falta, más **Color Denoise** en Noiseless AI ([sección 4](04-flujo-base.md)) |
 | Escalones en un cielo oscurecido | **Bandas**: un JPEG tiene pocos tonos en zonas lisas | Retoque más suave; **Film Grain** (Amount 5–10) para disimularlas |
 | Manchas claras u oscuras con la forma del pincel | Pinceladas con **Softness** baja o **Strength** alta | **Erase**, y repite con más Softness y menos Strength |
-| La foto parece "retocada" | Demasiada diferencia entre zonas | Baja **Overall Amount**; compara con **`\`** |
+| La foto parece «retocada» | Demasiada diferencia entre zonas | Baja **Overall Amount**; compara con **`\`** |
 
 ## 5.9. Ejercicio (una tarde)
 
@@ -879,14 +879,14 @@ No son imprescindibles, pero dan un control que las herramientas básicas no tie
 - **Eje horizontal:** el brillo **original**, de oscuro (izquierda) a claro (derecha).
 - **Eje vertical:** el brillo **resultante**.
 - **Línea recta en diagonal:** la foto sin cambios.
-- **Mueve** un punto y mira la foto. Lo habitual en una curva es que subir aclare y bajar oscurezca, pero la documentación de Skylum lo describe al revés ("drag down to lighten"): compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Luminar admite hasta **10 puntos**.
+- **Mueve** un punto y mira la foto. Lo habitual en una curva es que subir aclare y bajar oscurezca, pero la documentación de Skylum lo describe al revés («drag down to lighten»): compruébalo en tu versión ([PENDIENTES](../PENDIENTES.md)). Luminar admite hasta **10 puntos**.
 - Selector de curva: **White** (brillo general), **Red**, **Green** y **Blue**.
 
 **Las cuatro curvas más útiles:**
 
 | Curva | Forma | Efecto | Cuándo |
 |---|---|---|---|
-| **S suave** | Un punto un poco abajo en las sombras y otro un poco arriba en las luces | Más contraste sin tocar los extremos | Contraste "limpio", casi siempre |
+| **S suave** | Un punto un poco abajo en las sombras y otro un poco arriba en las luces | Más contraste sin tocar los extremos | Contraste «limpio», casi siempre |
 | **S invertida** | Al revés | Menos contraste | Luz de mediodía muy dura |
 | **Negros levantados** | El extremo izquierdo, hacia arriba | Negros grisáceos, aspecto de película | Estilo; con cuidado en JPEG |
 | **Medios arriba** | Un solo punto en el centro, hacia arriba | Aclara sin tocar blancos ni negros | Foto algo oscura sin quemar el cielo |
@@ -1019,13 +1019,13 @@ El blanco y negro no es quitar el color, sino **decidir qué gris recibe cada co
 | **Ruido** | Amanecer y atardecer, teleobjetivo, velocidad alta → ISO alto |
 | **Animal oscuro, cielo quemado** | Animales a contraluz o con el cielo detrás |
 | **Luz dura de mediodía** | Sombras negras bajo los ojos y la tripa, contraste excesivo |
-| **Calima, polvo y aire caliente** | Fotos "lavadas", con poco contraste y menos nitidez a distancia |
+| **Calima, polvo y aire caliente** | Fotos «lavadas», con poco contraste y menos nitidez a distancia |
 | **Animal pequeño en el encuadre** | Estaba lejos → hay que recortar mucho |
 | **Ligero movimiento** | Desde el vehículo, con el animal en movimiento o con poca luz |
 | **Fondo que distrae** | Ramas, hierba, vehículos, otros animales |
 | **Dominante de color** | Luz anaranjada al amanecer, tierra roja que lo tiñe todo |
 | **Manchas oscuras en el cielo** | Polvo en el sensor o en el objetivo |
-| **Imagen que "ondula"** | Aire caliente sobre el suelo: el animal lejano se ve blando y deformado |
+| **Imagen que «ondula»** | Aire caliente sobre el suelo: el animal lejano se ve blando y deformado |
 
 ## 7.2. Paso a paso
 
@@ -1132,7 +1132,7 @@ El blanco y negro no es quitar el color, sino **decidir qué gris recibe cada co
 
 **Elefantes y rinocerontes:**
 - **Structure AI** +20/+30 y **Medium Details**: la textura de la piel es su mayor atractivo.
-- Si están cubiertos de barro rojizo, no lo "corrijas": es parte de la escena.
+- Si están cubiertos de barro rojizo, no lo «corrijas»: es parte de la escena.
 
 **Polvo levantado por los animales:**
 - Es atmósfera, sobre todo a contraluz. No uses **Dehaze**: lo eliminaría.
@@ -1265,7 +1265,7 @@ Cómo se hacen estas fotos con la cámara: [manejo 13 · Calle y arquitectura](.
 
 **Verticales y horizonte:**
 - **Horizonte:** **Crop AI** → **Straighten** o **Auto Straighten** (sección 4, paso 3).
-- **Verticales que se caen:** en **Develop**, la sección **Transform** tiene **Vertical** (inclina la foto para enderezar un edificio fotografiado desde la calle), **Horizontal** y **Aspect** (compensa el estiramiento que deja la corrección). Según Skylum son controles manuales ("use these sliders to adjust perspective distortion manually"). Al corregir se pierden los bordes: deja margen al disparar. Skylum dice que los controles de Develop **cambian entre archivos RAW y no RAW** y no aclara si Transform aparece con un JPEG: compruébalo ([PENDIENTES](../PENDIENTES.md)).
+- **Verticales que se caen:** en **Develop**, la sección **Transform** tiene **Vertical** (inclina la foto para enderezar un edificio fotografiado desde la calle), **Horizontal** y **Aspect** (compensa el estiramiento que deja la corrección). Según Skylum son controles manuales («use these sliders to adjust perspective distortion manually»). Al corregir se pierden los bordes: deja margen al disparar. Skylum dice que los controles de Develop **cambian entre archivos RAW y no RAW** y no aclara si Transform aparece con un JPEG: compruébalo ([PENDIENTES](../PENDIENTES.md)).
 - **Barriles y cojines** (líneas rectas que se curvan en los bordes): **Develop → Lens Distortion**. Con el JPEG de la a6700 la cámara ya corrige la distorsión del objetivo, así que normalmente no hace falta.
 - **No lo enderezes todo.** Un contrapicado fuerte hecho a propósito se deja como está.
 
@@ -1310,7 +1310,7 @@ La fotografía nocturna es la que **más sufre en JPEG**: mucho ruido, sombras m
 **Qué evitar de noche:**
 - **Sky Enhancer AI:** no está pensado para cielos nocturnos.
 - **Dehaze en toda la foto:** dispara el ruido y la dominante.
-- **Structure AI en toda la foto y Details altos:** convierten el ruido en "estrellas falsas".
+- **Structure AI en toda la foto y Details altos:** convierten el ruido en «estrellas falsas».
 
 ## 9.2. Cielo estrellado y Vía Láctea
 
@@ -1380,7 +1380,7 @@ Sequator, que citan muchas guías, solo existe para Windows ([lo dice su página
 4. Guarda el resultado como **TIFF de 16 bits**.
 5. Añade ese TIFF al catálogo de Luminar (admite TIFF de 8 y 16 bits) y edítalo con los pasos de esta sección. Notarás que Noiseless AI casi no hace falta.
 
-Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida incluso en concursos de fotografía de paisaje natural ([normas de los NLPA](https://www.naturallandscapeawards.com/rules/)). Si enseñas la foto, basta con decir "apilado de 10 tomas".
+Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida incluso en concursos de fotografía de paisaje natural ([normas de los NLPA](https://www.naturallandscapeawards.com/rules/)). Si enseñas la foto, basta con decir «apilado de 10 tomas».
 
 ## 9.3. Luces artificiales (lodge, campamento, ciudad)
 
@@ -1393,7 +1393,7 @@ Un apilado de fotos del mismo sitio y del mismo momento es una técnica admitida
 
 ### Animales en una charca iluminada con focos
 
-Es el caso más difícil del viaje: ISO muy alto (hasta 12800), todo teñido de **naranja** por el foco y el fondo negro. **Un color neutro no se puede recuperar de un JPEG así**: bajo esa luz casi toda la información está en el canal rojo y **el canal azul está vacío** (medido en una foto del viaje: rojo 179, verde 65 y azul 1 sobre el elefante). Esto es criterio de esta guía (no hay tutoriales de referencia para este caso), así que pruébalo con una foto y ajusta:
+Es el caso más difícil de las fotos del viaje: ISO muy alto (hasta 12800), todo teñido de **naranja** por el foco y el fondo negro. **Un color neutro no se puede recuperar de un JPEG así**: bajo esa luz casi toda la información está en el canal rojo y **el canal azul está vacío** (medido en una foto del viaje: rojo 179, verde 65 y azul 1 sobre el elefante). Esto es criterio de esta guía (no hay tutoriales de referencia para este caso), así que pruébalo con una foto y ajusta:
 
 1. **Descarta primero las movidas.** Casi todas las fotos de la charca se hicieron por debajo de 1/60 s: un animal que se mueve sale borroso, y eso no tiene arreglo.
 2. **Mira los canales** en el histograma (sección 1.3). Verás el azul pegado a la izquierda: por eso no hay color neutro que recuperar. Si el rojo toca el borde derecho, no subas la exposición ni la saturación.
@@ -1421,7 +1421,7 @@ Es el caso más difícil del viaje: ISO muy alto (hasta 12800), todo teñido de 
 
 ## 9.6. Hora azul y crepúsculo
 
-El mejor momento para la "foto nocturna" con JPEG suele ser **antes** de la noche cerrada, cuando el cielo aún tiene luz azul y el ruido es mucho menor.
+El mejor momento para la «foto nocturna» con JPEG suele ser **antes** de la noche cerrada, cuando el cielo aún tiene luz azul y el ruido es mucho menor.
 - Balance de blancos: deja el azul.
 - **Highlights** −30 en las luces artificiales; **Shadows** +10 a +20.
 - Ruido: a menudo basta con **Denoise** (Luminosity Denoise +10 a +20, Color Denoise +20 a +30).
@@ -1558,7 +1558,7 @@ Tras un safari puedes volver con miles de fotos. Editarlas una a una es inviable
 3. El preset se guarda en la pestaña **My Presets**, donde puedes renombrarlo. Su menú permite **Edit**, **Rename**, **Delete** y **Show in Finder**.
 
 **Consejos:**
-- Crea presets **de base**, no de "look". Por ejemplo, "Safari amanecer ISO alto" (Noiseless AI, Accent AI suave) o "Noche estrellada" (Noiseless AI, Blacks abajo, Details bajo).
+- Crea presets **de base**, no de estilo. Por ejemplo, «Safari amanecer ISO alto» (Noiseless AI, Accent AI suave) o «Noche estrellada» (Noiseless AI, Blacks abajo, Details bajo).
 - Un preset es un **punto de partida**: aplícalo y ajusta.
 - **Crop AI** no se guarda en los presets.
 
@@ -1571,7 +1571,7 @@ Una serie de fotos de viaje se ve profesional cuando las fotos **parecen de la m
 - Si mezclas color y blanco y negro, **agrupa**: un bloque de blanco y negro, no fotos sueltas.
 - **Color Transfer** puede igualar la paleta de una foto con la de otra (no funciona con fotos en blanco y negro).
 
-**Truco:** mira todas las fotos del álbum juntas en el catálogo. La que "salta" por más saturada, más oscura o de otro color es la que hay que corregir.
+**Truco:** mira todas las fotos del álbum juntas en el catálogo. La que «salta» por más saturada, más oscura o de otro color es la que hay que corregir.
 
 ## 11.4. Tus fotos del viaje: de la tarjeta a la selección
 
@@ -1618,7 +1618,7 @@ Estas herramientas están en la pestaña **Extra**. La documentación de Skylum 
   - **Auto Alignment:** alinea las tomas si disparaste a mano.
   - **Ghost Reduction:** corrige lo que se movió entre tomas (hierba, agua, personas). Eliges la foto de referencia y la intensidad.
   - **Chromatic Aberration Reduction:** quita los bordes de color.
-- **Resultado:** un **TIFF** en la carpeta HDR, que luego editas como cualquier foto. El aspecto "HDR" exagerado viene de la edición posterior, no de la fusión: edita con suavidad.
+- **Resultado:** un **TIFF** en la carpeta HDR, que luego editas como cualquier foto. El aspecto «HDR» exagerado viene de la edición posterior, no de la fusión: edita con suavidad.
 - **Con fauna, casi nunca:** los animales se mueven entre una toma y otra.
 
 ## 12.2. Panorama Stitching
@@ -1761,7 +1761,7 @@ Una copia en papel enseña cosas que la pantalla del móvil esconde. Antes de ma
 **Exportar**
 - **Tamaño original**, **calidad máxima** y **sRGB**, salvo que el laboratorio pida otra cosa.
 - **Si imprimes en casa:** desde la versión 1.29.0 ([registro de cambios](https://skylum.com/whats-new/luminar-neo/68)), el menú **Export** tiene **Print…** (*Home Printing*), con perfiles **ICC** de impresora y papel, **Soft Proofing** (simula en pantalla cómo quedarán los colores en ese papel) y **Print Sharpening** (None, Low, Medium o High). Una prueba pequeña en papel sigue siendo la mejor comprobación.
-- **Sharpen** del cuadro de exportación: **moderado** ("bajo" y "moderado" son palabras de esta guía: Skylum no documenta qué niveles ofrece Sharpen al exportar; elige el intermedio de los que veas). La copia pierde algo de nitidez al imprimirse; no lo subas tanto que aparezcan bordes blancos.
+- **Sharpen** del cuadro de exportación: **moderado** («bajo» y «moderado» son palabras de esta guía: Skylum no documenta qué niveles ofrece Sharpen al exportar; elige el intermedio de los que veas). La copia pierde algo de nitidez al imprimirse; no lo subas tanto que aparezcan bordes blancos.
 - Si te quedas corto de píxeles, **Upscale** al final (empieza por 2×) y revisa al 100 %.
 
 **Imprimir**
@@ -1786,7 +1786,7 @@ Una copia en papel enseña cosas que la pantalla del móvil esconde. Antes de ma
 
 > 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: saber qué es corregir y qué es manipular, y qué hacer con el GPS y la fauna amenazada.
 
-> **Tus fotos, tu decisión.** Estas normas son para **concursos** y para fotos que publiques **como documento** ("esto pasó así"). En tu álbum personal puedes usar **todas** las herramientas, también las generativas: borrar un cable, cambiar un cielo quemado o ampliar el lienzo. Lo único que pide la honestidad es **no presentar como real lo que has inventado**. Cómo sacar el máximo partido a un JPEG difícil, en [Rescatar un JPEG difícil](04-flujo-base.md#rescatar-un-jpeg-difícil).
+> **Tus fotos, tu decisión.** Estas normas son para **concursos** y para fotos que publiques **como documento** («esto pasó así»). En tu álbum personal puedes usar **todas** las herramientas, también las generativas: borrar un cable, cambiar un cielo quemado o ampliar el lienzo. Lo único que pide la honestidad es **no presentar como real lo que has inventado**. Cómo sacar el máximo partido a un JPEG difícil, en [Rescatar un JPEG difícil](04-flujo-base.md#rescatar-un-jpeg-difícil).
 
 ## 14.1. Corregir no es cambiar la escena
 
@@ -1815,7 +1815,7 @@ En fotografía documental, de naturaleza y de viaje, la línea general es: **pue
 Muchas cámaras y todos los móviles guardan la **ubicación GPS** en el archivo. Para especies amenazadas (rinocerontes, pangolines, grandes felinos, aves en el nido), publicar la ubicación exacta puede ayudar a los cazadores furtivos.
 
 - **Antes de publicar** fotos de especies amenazadas, **quita la ubicación** del archivo exportado. La documentación de exportación de Skylum no menciona una opción para quitar metadatos. En macOS, Apple documenta cómo hacerlo en la app **Fotos** (Imagen → Ubicación → Ocultar ubicación). En **Vista Previa**, Herramientas → Mostrar inspector enseña la ubicación; que desde ahí se pueda eliminar está por comprobar ([PENDIENTES](../PENDIENTES.md)).
-- **No des la ubicación exacta en el texto** ("cerca del lodge X, junto al río Y").
+- **No des la ubicación exacta en el texto** («cerca del lodge X, junto al río Y»).
 
 ## 14.4. Personas
 
@@ -1844,7 +1844,7 @@ La mejor edición empieza en la cámara. Si disparas en JPEG, estos ajustes ampl
 | **Estilo de imagen** (Picture Style en Canon, Picture Control en Nikon, Creative Look o Creative Style en Sony) | **Neutro** o **Estándar** con algo menos de contraste | Deja más detalle en luces y sombras para editar |
 | **Nitidez en cámara** | Algo por debajo del valor estándar | Es más fácil añadir nitidez al editar que quitar la que sobra |
 | **Reducción de ruido en cámara** | Baja | La reducción de ruido de la cámara puede borrar detalle que luego no se recupera |
-| **Balance de blancos** | Un preajuste **fijo y acorde con la luz**: "Luz de día" al sol y en atardeceres, "Sombra" o "Nublado" cuando el sujeto está a la sombra o el sol ya se ha puesto, y Kelvin de noche ([balance de blancos](../conceptos/04-balance-de-blancos.md)) | El automático tiende a "corregir" y apagar los colores del atardecer. Uno fijo los conserva, pero hay que **cambiarlo cuando cambia la luz**: "Luz de día" a la sombra deja la foto azulada |
+| **Balance de blancos** | Un preajuste **fijo y acorde con la luz**: «Luz de día» al sol y en atardeceres, «Sombra» o «Nublado» cuando el sujeto está a la sombra o el sol ya se ha puesto, y Kelvin de noche ([balance de blancos](../conceptos/04-balance-de-blancos.md)) | El automático tiende a «corregir» y apagar los colores del atardecer. Uno fijo los conserva, pero hay que **cambiarlo cuando cambia la luz**: «Luz de día» a la sombra deja la foto azulada |
 | **Espacio de color** | sRGB, si no tienes un motivo para usar otro | Es el estándar de pantallas y web |
 | **RAW + JPEG** | Si la tarjeta y la cámara lo permiten | El RAW es el seguro para las fotos importantes |
 
@@ -1876,7 +1876,7 @@ Medidas las 2.731 fotos del viaje (noviembre de 2026), salen seis cosas que se a
 | **Vía Láctea oscura** (20 s, f/2, ISO 1600) | Cielo casi negro; al aclarar en Luminar salen bandas y ruido | Mira el **histograma** tras la primera toma: si la montaña está pegada al borde izquierdo, sube a **ISO 3200** ([astro](../manejo-a6700/10-astrofotografia.md)). En JPEG, la luz que falta no se recupera después |
 | **Charca con focos, todo naranja** | Animales de un solo color; no se puede neutralizar | Balance de blancos en **Kelvin**, bajando hacia 3200 K hasta que el color sea creíble **en la revisión**, antes de la serie ([charcas](../manejo-a6700/07-fauna-de-noche.md)) |
 | **Charca por debajo de 1/60 s** | 116 de las 122 fotos nocturnas de la charca se hicieron más lentas que 1/60 s (algunas, a 1/25 s): riesgo de animales movidos | **1/60 s** como mínimo con el animal quieto; si se mueve, más rápido y más ISO: el ruido tiene arreglo y el movimiento no |
-| **Fotos azuladas a la sombra** | Dominante fría medida en el león a la sombra (18:24, antes de la puesta de sol); la última hora de la tarde sale algo más fría que el resto. El 91 % del viaje se hizo con un balance de blancos **fijo**, sin que se sepa cuál | El fijo es la regla de esta guía, pero **cambia con la luz**: "Sombra" (7000 K) con el animal a la sombra, "Nublado" (6000 K) con el cielo tapado o el sol ya puesto ([balance de blancos](../conceptos/04-balance-de-blancos.md)). Dime qué balance tenías puesto ([PENDIENTES](../PENDIENTES.md)). Lo bueno del fijo: la dominante es igual en toda la sesión y se corrige una vez y se sincroniza ([11.1](11-trabajar-en-serie.md)) |
+| **Fotos azuladas a la sombra** | Dominante fría medida en el león a la sombra (18:24, antes de la puesta de sol); la última hora de la tarde sale algo más fría que el resto. El 91 % del viaje se hizo con un balance de blancos **fijo**, sin que se sepa cuál | El fijo es la regla de esta guía, pero **cambia con la luz**: «Sombra» (7000 K) con el animal a la sombra, «Nublado» (6000 K) con el cielo tapado o el sol ya puesto ([balance de blancos](../conceptos/04-balance-de-blancos.md)). Dime qué balance tenías puesto ([PENDIENTES](../PENDIENTES.md)). Lo bueno del fijo: la dominante es igual en toda la sesión y se corrige una vez y se sincroniza ([11.1](11-trabajar-en-serie.md)) |
 | **Animales muy pequeños** en el encuadre | Recortes de 2–3 veces: solo valen para el móvil | A 350 mm y aun así lejos: espera a que se acerque, o cuenta la escena con el animal pequeño a propósito ([composición](../conceptos/06-composicion.md)) |
 
 **Dos mejoras más de formato:**
@@ -1897,7 +1897,7 @@ Y para la noche: haz siempre **10 tomas iguales seguidas** de cada encuadre. Es 
 
 | Error | Cómo se reconoce | Solución en Luminar |
 |---|---|---|
-| **Exceso de saturación** | Colores "fosforito", pieles naranjas | Vibrance en vez de Saturation; HSL a la baja |
+| **Exceso de saturación** | Colores «fosforito», pieles naranjas | Vibrance en vez de Saturation; HSL a la baja |
 | **Exceso de contraste local** | Halos, aspecto HDR sucio | Bajar Structure AI y Large Details; máscara para el cielo |
 | **Sombras abiertas de más** | Foto gris y plana, ruido | Menos Shadows; Blacks abajo |
 | **Reducción de ruido excesiva** | Pelo, piel o estrellas de plástico | Bajar Luminosity Denoise; Details con cuidado |
@@ -1906,7 +1906,7 @@ Y para la noche: haz siempre **10 tomas iguales seguidas** de cada encuadre. Es 
 | **Bordes de máscara visibles** | Línea alrededor del sujeto | Feather, Shift Edge; revisar con `/` |
 | **Color poco creíble** | Atardecer neutro, noche naranja | Recordar cómo era la luz real |
 | **Pantalla demasiado brillante** | Las fotos se ven oscuras en otras pantallas | Brillo de pantalla moderado |
-| **Viñeteado evidente** | Esquinas negras "de filtro" | Vignette suave |
+| **Viñeteado evidente** | Esquinas negras «de filtro» | Vignette suave |
 | **Dehaze fuerte en toda la foto** | Colores pesados, sin profundidad | Dehaze más bajo o con máscara |
 | **Fotos de una serie que no casan** | Una más saturada u oscura que las demás | Sync Adjustments y revisión conjunta |
 | **Editar cansado** | Al día siguiente todo parece exagerado | Descansar y bajar lo que sobre |
@@ -1959,7 +1959,7 @@ REVISIÓN Y SALIDA
 
 ## 16.3. ¿Me he pasado? La prueba de dos minutos
 
-Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta un poco más". Por eso no sirve preguntarte si te gusta; sirven **pruebas que no dependen de tu ojo cansado**. Haz estas cinco, en orden, antes de exportar cualquier foto.
+Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre «falta un poco más». Por eso no sirve preguntarte si te gusta; sirven **pruebas que no dependen de tu ojo cansado**. Haz estas cinco, en orden, antes de exportar cualquier foto.
 
 | # | Prueba | Cómo | Te has pasado si… |
 |---|---|---|---|
@@ -1975,15 +1975,15 @@ Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta 
 
 | Mira… | Te has pasado si… | Qué bajar |
 |---|---|---|
-| **El pelaje o la piel del animal** | Naranja o amarillo "de dibujos animados"; el pelo parece alambre, o cera | Saturation o Vibrance; Structure AI y Details; Luminosity Denoise |
+| **El pelaje o la piel del animal** | Naranja o amarillo «de dibujos animados»; el pelo parece alambre, o cera | Saturation o Vibrance; Structure AI y Details; Luminosity Denoise |
 | **Los ojos** | Son lo más brillante de la foto, con el blanco puro o aspecto de cristal | **Strength** de Dodge & Burn, o borra parte de lo pintado |
 | **El sujeto contra el fondo** | Parece una **pegatina**: borde claro u oscuro, o el fondo mucho más oscuro o borroso de lo creíble | La diferencia entre la máscara y su inversa; sube **Feather** |
 | **El cielo de día** | Azul marino o turquesa, más oscuro que el suelo; escalones en el degradado; una franja clara sobre el horizonte o la duna | Luminancia y saturación del azul; Dehaze; la fuerza de la máscara del cielo |
 | **La arena y las dunas** | Naranja fosforito y sin ondas: el color ha tapado el relieve | Saturación del naranja y del rojo |
 | **La hierba y los árboles** | Verde neón o amarillo limón | Saturación del verde y del amarillo en HSL |
-| **Las sombras** | Grises y lechosas, con manchas de color; toda la foto tiene aspecto "HDR" | Shadows; Accent AI; Structure AI |
+| **Las sombras** | Grises y lechosas, con manchas de color; toda la foto tiene aspecto «HDR» | Shadows; Accent AI; Structure AI |
 | **Los blancos** (nubes, pelaje claro, sal) | Se han vuelto **grises** | Highlights menos abajo; Whites un poco arriba |
-| **El cielo nocturno** | Azul saturado; estrellas con un anillo oscuro o claro; el fondo tiene "gusanos" o manchas; la Vía Láctea parece pintada | Temperature; Dehaze y Structure AI del núcleo; Noiseless AI |
+| **El cielo nocturno** | Azul saturado; estrellas con un anillo oscuro o claro; el fondo tiene «gusanos» o manchas; la Vía Láctea parece pintada | Temperature; Dehaze y Structure AI del núcleo; Noiseless AI |
 | **El fuego y las luces** | La llama es gris; todo es de un único naranja | Highlights menos abajo; saturación del naranja |
 | **Los bordes de la foto** | La viñeta se ve como un círculo oscuro | Vignette |
 | **La foto junto a sus vecinas** | Destaca en la serie por color o contraste | Iguala con Sync Adjustments y revisa |
@@ -1992,9 +1992,9 @@ Mientras editas, el ojo se acostumbra: cada cambio parece poco y siempre "falta 
 
 1. **Entre dos valores, el menor.** En un JPEG, cada ajuste fuerte saca ruido, bandas o halos.
 2. **Un solo protagonista por foto.** Si has subido el color, deja tranquilo el contraste; si has trabajado el sujeto, no toques también el cielo.
-3. **Enséñala en el móvil a alguien.** Si lo primero que dice es "qué colores" y no "qué leona", el retoque se nota más que la foto.
+3. **Enséñala en el móvil a alguien.** Si lo primero que dice es «qué colores» y no «qué leona», el retoque se nota más que la foto.
 
-Para lo que cada herramienta hace cuando te pasas, mira la columna "te has pasado si…" de [las herramientas, una a una](03-herramientas-una-a-una.md).
+Para lo que cada herramienta hace cuando te pasas, mira la columna «te has pasado si…» de [las herramientas, una a una](03-herramientas-una-a-una.md).
 
 ---
 
@@ -2015,7 +2015,7 @@ Atajos de **macOS**, según la documentación oficial de Skylum. Esta guía no c
 | **`⇧`** | Mayúsculas (*Shift*) | En los extremos de la fila inferior de letras |
 | **`⌃`** | Control | Abajo a la izquierda |
 
-Un atajo como **`⇧⌘E`** se hace manteniendo Mayúsculas y Comando, y pulsando E. **`⌥`**-clic es hacer clic con Opción pulsada. El **clic secundario** ("clic derecho") es **`⌃`**-clic, o un clic con dos dedos en el trackpad.
+Un atajo como **`⇧⌘E`** se hace manteniendo Mayúsculas y Comando, y pulsando E. **`⌥`**-clic es hacer clic con Opción pulsada. El **clic secundario** («clic derecho») es **`⌃`**-clic, o un clic con dos dedos en el trackpad.
 
 ## Catálogo y selección
 
@@ -2079,7 +2079,7 @@ La tabla de Skylum usa caracteres que en el teclado de Estados Unidos tienen tec
 La documentación de Skylum no dice si Luminar reconoce estos atajos cuando el carácter necesita **`⌥`** o **`⇧`**. Pruébalos en tu Mac ([PENDIENTES](../PENDIENTES.md)). Si alguno no responde, tienes dos salidas:
 
 - **Usa el control en pantalla:** **Show** en las acciones de la máscara y los deslizadores **Size** y **Softness** del pincel hacen lo mismo que sus atajos. Para ver el original sin el atajo, usa el **icono Visibility**, que muestra el antes y el después de una foto editada (si no lo ves, activa **View > Show Photo Actions Panel**). Para comparar, Skylum solo documenta el nombre del atajo.
-- **Añade la distribución "ABC" (EE. UU.)** en Ajustes del Sistema → Teclado → *Introducción de texto* → **Editar** → **+**, y cambia a ella mientras editas (**`⌃`** + barra espaciadora; o la tecla 🌐, si la tienes configurada para cambiar de fuente de entrada). Con ella, las teclas están donde dice la tabla de Skylum: **`[`** y **`]`** a la derecha de la P, **`;`** y **`'`** a la derecha de la L, **`/`** junto al Mayúsculas derecho.
+- **Añade la distribución «ABC» (EE. UU.)** en Ajustes del Sistema → Teclado → *Introducción de texto* → **Editar** → **+**, y cambia a ella mientras editas (**`⌃`** + barra espaciadora; o la tecla 🌐, si la tienes configurada para cambiar de fuente de entrada). Con ella, las teclas están donde dice la tabla de Skylum: **`[`** y **`]`** a la derecha de la P, **`;`** y **`'`** a la derecha de la L, **`/`** junto al Mayúsculas derecho.
 
 ---
 
@@ -2141,7 +2141,7 @@ Bájala, o quítala y hazlo a mano. Las herramientas de IA son atajos, no obliga
 Algunas dependen de tu versión o licencia (por ejemplo, las versiones *Improved* requieren Luminar for Desktop 1.29.0 o posterior y una licencia que las incluya). Consulta la documentación oficial (sección 20).
 
 **¿Cómo sé si me he pasado editando?**
-Tres pruebas: compara con **`\`**; mira la miniatura junto a otras fotos sin editar; y vuelve a mirarla al día siguiente. Si "salta" por artificial, baja.
+Tres pruebas: compara con **`\`**; mira la miniatura junto a otras fotos sin editar; y vuelve a mirarla al día siguiente. Si «salta» por artificial, baja.
 
 ---
 
@@ -2153,7 +2153,8 @@ Tres pruebas: compara con **`\`**; mira la miniatura junto a otras fotos sin edi
 
 Los nombres de las herramientas, los controles, los atajos y los límites técnicos de esta guía se han comprobado con la documentación oficial de Skylum (noviembre de 2026). Los valores numéricos de ajuste son **recomendaciones de esta guía**, no de Skylum.
 
-**General**
+## General
+
 - [Índice de la documentación de Luminar](https://support.skylum.com/llms.txt)
 - [Atajos de teclado (Desktop)](https://support.skylum.com/something-useful/keyboard-shortcut-keys)
 - [Sincronizar ajustes](https://support.skylum.com/how-to-use-luminar-for-desktop/catalog/syncing-adjustments)
@@ -2167,7 +2168,8 @@ Los nombres de las herramientas, los controles, los atajos y los límites técni
 - [Sunrays](https://support.skylum.com/editing-tools/landscape-tools/sunrays) · [Reconstruir una zona borrosa (Supersharp AI con máscara)](https://support.skylum.com/luminar-for-desktop-tips/how-to-reconstruct-a-blurry-part-of-a-photo)
 - [Por qué cambian los colores al exportar (perfil del monitor)](https://support.skylum.com/why-do-photo-colors-change-after-export-in-luminar-for-desktop)
 
-**Essentials**
+## Essentials
+
 - [Develop / Develop RAW](https://support.skylum.com/editing-tools/essential-tools/develop-raw-develop)
 - [Enhance AI](https://support.skylum.com/editing-tools/essential-tools/enhance-ai)
 - [Erase](https://support.skylum.com/editing-tools/essential-tools/erase)
@@ -2177,35 +2179,41 @@ Los nombres de las herramientas, los controles, los atajos y los límites técni
 - [Denoise](https://support.skylum.com/editing-tools/essential-tools/denoise)
 - [Vignette](https://support.skylum.com/editing-tools/essential-tools/vignette)
 
-**Image Quality**
+## Image Quality
+
 - [Noiseless AI](https://support.skylum.com/editing-tools/image-quality-tools/noiseless-ai)
 - [Supersharp AI](https://support.skylum.com/editing-tools/image-quality-tools/supersharp-ai)
 
-**Landscape**
+## Landscape
+
 - [Landscape Tools](https://support.skylum.com/editing-tools/landscape-tools) · [Landscape](https://support.skylum.com/editing-tools/landscape-tools/landscape)
 - [Twilight Enhancer AI](https://support.skylum.com/editing-tools/landscape-tools/twilight-enhancer-ai)
 - [Water Enhancer AI](https://support.skylum.com/editing-tools/landscape-tools/water-enhancer-ai)
 - [Atmosphere AI](https://support.skylum.com/editing-tools/landscape-tools/atmosphere-ai)
 - [Sky AI](https://support.skylum.com/editing-tools/landscape-tools/sky-ai)
 
-**Creative**
+## Creative
+
 - [Creative Tools](https://support.skylum.com/editing-tools/creative-tools)
 - [Light Depth](https://support.skylum.com/editing-tools/creative-tools/light-depth) · [Magic Light AI](https://support.skylum.com/editing-tools/creative-tools/magic-light-ai) · [Color Transfer](https://support.skylum.com/editing-tools/creative-tools/color-transfer)
 - [Film Grain](https://support.skylum.com/editing-tools/creative-tools/film-grain) · [Matte](https://support.skylum.com/editing-tools/creative-tools/matte) · [Toning](https://support.skylum.com/editing-tools/creative-tools/toning) · [Mood (LUT)](https://support.skylum.com/editing-tools/creative-tools/mood-lut)
 - [Glow](https://support.skylum.com/editing-tools/creative-tools/glow) · [Mystical](https://support.skylum.com/editing-tools/creative-tools/mystical) · [Dramatic](https://support.skylum.com/editing-tools/creative-tools/dramatic)
 
-**Portrait y Professional**
+## Portrait y Professional
+
 - [Portrait Tools](https://support.skylum.com/editing-tools/portrait-tools) · [Face AI](https://support.skylum.com/editing-tools/portrait-tools/face-ai)
 - [Professional Tools](https://support.skylum.com/editing-tools/professional-tools)
 - [Supercontrast](https://support.skylum.com/editing-tools/professional-tools/supercontrast) · [Color Harmony](https://support.skylum.com/editing-tools/professional-tools/color-harmony) · [Dodge & Burn](https://support.skylum.com/editing-tools/professional-tools/dodge-and-burn) · [Clone](https://support.skylum.com/editing-tools/professional-tools/clone)
 
-**Máscaras y capas**
+## Máscaras y capas
+
 - [Mask AI](https://support.skylum.com/editing-tools/masking-options/mask-ai) · [Object Select AI](https://support.skylum.com/editing-tools/masking-options/object-select-ai)
 - [Masking Options](https://support.skylum.com/editing-tools/masking-options) · [Brush Mask](https://support.skylum.com/editing-tools/masking-options/brush-mask) · [Radial Mask](https://support.skylum.com/editing-tools/masking-options/using-a-radial-mask) · [Linear Gradient Mask](https://support.skylum.com/editing-tools/masking-options/linear-gradient-mask)
 - [Luminosity Masking](https://support.skylum.com/editing-tools/masking-options/luminosity-masking) · [Color Masking](https://support.skylum.com/editing-tools/masking-options/color-masking) · [Mask Actions](https://support.skylum.com/editing-tools/masking-options/mask-actions)
 - [Layers](https://support.skylum.com/editing-tools/layers) · [Layer Properties](https://support.skylum.com/editing-tools/layers/layer-properties) · [Añadir y quitar capas](https://support.skylum.com/editing-tools/layers/adding-and-removing-a-layer)
 
-**Recorte y herramientas Extra**
+## Recorte y herramientas Extra
+
 - [Crop AI](https://support.skylum.com/editing-tools/crop-ai-tool)
 - [HDR Merge](https://support.skylum.com/extra-tools/hdr-merge) · [Panorama Stitching](https://support.skylum.com/extra-tools/panorama-stitching) · [Focus Stacking](https://support.skylum.com/extra-tools/focus-stacking) · [Upscale](https://support.skylum.com/extra-tools/upscale)
 - [GenErase](https://support.skylum.com/extra-tools/generative-tools/generase) · [GenSwap](https://support.skylum.com/extra-tools/generative-tools/genswap) · [GenExpand](https://support.skylum.com/extra-tools/generative-tools/genexpand)

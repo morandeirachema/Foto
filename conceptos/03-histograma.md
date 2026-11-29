@@ -8,10 +8,14 @@
 
 > 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: juzgar si una foto está bien expuesta sin fiarte de la pantalla.
 
+<!-- indice -->
+**En este capítulo:** [Acabas de disparar: qué mirar en 10 segundos](#acabas-de-disparar-qué-mirar-en-10-segundos) · [Safari diurno](#safari-diurno) · [Paisaje](#paisaje) · [Safari nocturno en charca](#safari-nocturno-en-charca) · [Astrofotografía](#astrofotografía) · [Silueta y contraluz](#silueta-y-contraluz) · [Clave alta: mediodía sobre un suelo blanco](#clave-alta-mediodía-sobre-un-suelo-blanco) · [Aves contra el cielo](#aves-contra-el-cielo) · [Retrato de personas](#retrato-de-personas) · [De un vistazo](#de-un-vistazo) · [Cómo verlo en la a6700](#cómo-verlo-en-la-a6700) · [Ejercicio](#ejercicio-15-minutos-una-vez) · [Referencias](#referencias)
+<!-- /indice -->
+
 El histograma es la única medición fiable (la pantalla engaña al sol y de
 noche). Regla universal: **el borde derecho es sagrado** — lo que lo toca es
 blanco quemado irrecuperable; el izquierdo perdona más, porque el RAW levanta
-sombras. A partir de ahí, cada escenario tiene su forma "buena".
+sombras. A partir de ahí, cada escenario tiene su forma «buena».
 
 ## Acabas de disparar: qué mirar en 10 segundos
 
@@ -49,7 +53,7 @@ todas), cuatro miradas en este orden:
 |---|---|---|
 | Fauna y aves | El **ojo al 100 %**; el fondo claro, sin tocar la derecha | `Punto` en el ojo; +0,7 con fondo claro |
 | Fauna de noche con focos | **Franjas** al 100 %; el animal sin quemar; el color | Obturador mecánico; −0,7; Kelvin |
-| Estrellas | **Una estrella al 100 %**: un punto; la montaña en el primer tercio | Reenfocar con la lupa; ISO 3200 |
+| Estrellas | **Una estrella al 100 %**: un punto; la montaña en el primer tercio | Reenfocar con la lupa; si sale oscura, ISO 1600 → 3200 |
 | Estelas y hora azul | Los **edificios** nítidos al 100 %; el cielo sin tocar la derecha | Temporizador de 2 s; menos tiempo o ND |
 | Calle | La persona **dentro de la zona**: ¿nítida? | Zona a otra distancia, o f/11 |
 | Arquitectura | Las **verticales** contra la cuadrícula; las ventanas que parpadean | El nivel; horquillado |
@@ -88,7 +92,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 ```
 
 - Montaña que **usa casi todo el ancho** sin tocar bordes: la escena tiene
-  negros, medios y blancos. Es el histograma "de libro".
+  negros, medios y blancos. Es el histograma «de libro».
 - Amanecer con el cielo encendido y el suelo en sombra, o un interior con
   ventanas: si para no quemar la derecha
   tienes que empotrar la izquierda (no cabe todo), la escena supera al sensor
@@ -109,8 +113,8 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 - Gran masa **pegada a la izquierda** (la noche alrededor: es negro real,
   déjalo negro) + una **joroba pequeña hacia el centro-derecha**: el animal
   bajo el foco. Esa joroba es lo único que importa.
-- Error típico: subir la exposición "porque el histograma está muy a la
-  izquierda" → el animal se quema. La masa izquierda **debe** estar ahí.
+- Error típico: subir la exposición «porque el histograma está muy a la
+  izquierda» → el animal se quema. La masa izquierda **debe** estar ahí.
 - Vigila solo que la joroba del animal no toque el borde derecho (la piel
   mojada bajo el foco quema rápido: −0,7/−1 si hace falta).
 
@@ -160,7 +164,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 ```
 
 - **Casi todo amontonado a la derecha, sin llegar a tocar el borde.** Es el
-  histograma que parece "mal expuesto" y no lo es: una llanura de sal o
+  histograma que parece «mal expuesto» y no lo es: una llanura de sal o
   de arena blanca **es** blanca.
 - El medidor querrá oscurecerlo hasta gris: compensa **+2/3 a +1** y
   comprueba con el **Zebra 100+** que el suelo raya solo en los brillos
@@ -208,7 +212,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 | Silueta y contraluz | Dos picos, valle en medio | **−1 / −1.7** |
 | Ave contra cielo claro | Pico del cielo a la derecha | **+1** |
 | Retrato de persona | La piel en el centro-derecha | **+0.7 / +1** |
-| Paisaje "de libro" | Usa todo el ancho | 0 |
+| Paisaje «de libro» | Usa todo el ancho | 0 |
 | Paisaje que no cabe | Empotrado en **ambos** bordes → horquilla | ±2 EV |
 | Charca de noche | Masa pegada a la izquierda + joroba pequeña | 0 de partida; **−0,7/−1** si el animal iluminado se quema |
 | Astro | Una montaña en el primer tercio, despegada | Subir ISO, no segundos |

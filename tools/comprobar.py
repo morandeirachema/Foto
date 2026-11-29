@@ -4,13 +4,15 @@
 - Enlaces relativos: el archivo existe y, si llevan #ancla, el encabezado también.
 - Bloques de código: ninguna valla ``` sin cerrar (en GitHub ocultaría el resto).
 - Capítulos: en conceptos/, manejo-a6700/, manejo-pixel-10-pro/ y retoques/, el H1 de NN-*.md empieza por "# N.".
-- Navegación: cada capítulo tiene sus bloques <!-- nav --> (los genera pdf/generar-guia.sh).
+- Navegación: cada capítulo tiene sus bloques <!-- nav --> y, si es largo, su «En este capítulo» al día
+  (los generan pdf/generar-guia.sh y tools/indices.py).
 - Hojas de campo: cada chuleta cabe en una cara (si existe pdfinfo).
 - Nivel: cada capítulo abre con su línea de nivel (> 🟢/🔵/🔴/✅/📋), salvo las chuletas.
 - Números: el texto de un enlace a un capítulo ("capítulo 9", "Manejo 9", "9 ·") coincide con el número del archivo.
 - Recuentos: las insignias y tablas de capítulos de los README coinciden con los archivos.
 - Plantilla: un solo título # por capítulo; los arreglos se llaman «Si sale mal…»; el ejercicio va antes de
   «Por qué funciona» y «Referencias» cierra el capítulo; el resumen de PENDIENTES cuenta bien las abiertas.
+- Estilo: comillas «angulares» (no rectas), «Guía de ayuda» (no Help Guide), nada de «este viaje» ni «budget».
 - Sin marcas 🆕 (lo nuevo va fechado en NOVEDADES.md).
 - Índices: cada informe y cada nota de investigación está enlazado desde algún sitio.
 - Resumen: PENDIENTES abiertas por sección y preguntas de la autoevaluación por etapa.
@@ -38,7 +40,7 @@ def slug(h):
     return h.replace(" ", "-")
 
 
-md = [f for f in glob.glob("**/*.md", recursive=True) if not f.startswith("sources/")]
+md = glob.glob("**/*.md", recursive=True)
 anclas = {}
 for f in md:
     texto = open(f, encoding="utf-8").read()
@@ -92,6 +94,9 @@ for hoja in ("pdf/chuleta.pdf", "pdf/chuleta-pixel.pdf"):
         paginas = re.search(r"Pages:\s+(\d+)", salida)
         if paginas and paginas.group(1) != "1":
             problemas.append(f"{hoja}: {paginas.group(1)} páginas (debe caber en una)")
+
+salida = subprocess.run([sys.executable, "tools/indices.py", "--comprobar"], capture_output=True, text=True).stdout
+problemas += [l for l in salida.splitlines() if l]
 
 # --- nivel, números, recuentos, marcas e índices (auditoría del 28 de noviembre de 2026) ---
 CHULETAS = {"manejo-a6700/22-chuleta.md", "manejo-pixel-10-pro/13-chuleta.md"}
@@ -163,6 +168,19 @@ for d in SECCIONES:
                 h2.append(linea[3:].strip())
             if not codigo and re.match(r"^#{2,4} Si la foto", linea):
                 problemas.append(f"{f}: «{linea.strip()}»: el apartado de arreglos se llama «Si sale mal…»")
+        prosa, codigo = [], False
+        for linea in open(f, encoding="utf-8"):
+            if linea.lstrip().startswith("```"):
+                codigo = not codigo
+            elif not codigo and not linea.startswith("<!--"):
+                prosa.append(re.sub(r"`[^`]*`|<[^>]+>|\]\([^)]*\)|https?://\S+", "", linea))
+        prosa = "".join(prosa)
+        if re.search(r'(?<![0-9])"', prosa):
+            problemas.append(f"{f}: comillas rectas en el texto: van «angulares» (30\" o 6,3\" sí, son segundos o pulgadas)")
+        for frase, motivo in (("este viaje", "las guías valen para cualquier salida"),
+                              ("Help Guide", "se llama «Guía de ayuda»"), ("budget", "en castellano: «económico»")):
+            if frase in prosa:
+                problemas.append(f"{f}: «{frase}»: {motivo}")
         if h1 > 1:
             problemas.append(f"{f}: {h1} títulos de nivel 1 (en el PDF cada uno salta de página): las partes van con ##")
         ej = next((i for i, h in enumerate(h2) if h.startswith("Ejercicio")), None)

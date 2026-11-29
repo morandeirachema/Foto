@@ -8,6 +8,10 @@
 
 > 🔴 **Avanzado** · Da por sabido: [la luz](01-la-luz.md), [la composición](06-composicion.md) y [por qué funciona](09-por-que-funciona.md) · Te desbloquea: mirar una gran foto y ver **las decisiones** que la hicieron, y copiar la decisión, no la foto.
 
+<!-- indice -->
+**En este capítulo:** [Fotos que puedes hacer tú](#fotos-que-puedes-hacer-tú) · [Fauna](#fauna) · [Aves](#aves) · [El cielo de noche](#el-cielo-de-noche) · [Calle](#calle) · [Arquitectura](#arquitectura) · [Paisaje](#paisaje) · [El tiempo](#el-tiempo) · [Lo que tienen en común](#lo-que-tienen-en-común) · [Ejercicio: copia la decisión, no la foto](#ejercicio-copia-la-decisión-no-la-foto-una-tarde-por-tema) · [Referencias](#referencias)
+<!-- /indice -->
+
 Una foto buena no lo es por suerte: detrás hay **cuatro o cinco decisiones**
 que se pueden nombrar. Este capítulo las nombra tema a tema (fauna, aves,
 cielo nocturno, calle, arquitectura, paisaje y el tiempo) de dos maneras:
@@ -135,7 +139,7 @@ la paciencia valen más que el objetivo**.
 - **Qué se ve:** leonas al anochecer, con los ojos y las orejas escaneando el
   monte, despiertas y listas para cazar.
 - **Por qué es buena:** siguió a la manada **varias semanas**. La foto no es
-  "unas leonas": es **el instante antes de la caza**, que solo se reconoce
+  «unas leonas»: es **el instante antes de la caza**, que solo se reconoce
   después de verlas muchos días.
 - **Por qué funciona:** **momento** anticipado ([la mirada](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar)),
   mirada a la altura del ojo, y la luz baja del anochecer.
@@ -155,7 +159,7 @@ la paciencia valen más que el objetivo**.
   diez después, todo al sol: plano.
 - **Por qué funciona:** **contraste de luz** (sujeto en sombra contra un fondo
   iluminado) y **compresión**: usó un **tele largo** desde lejos, y por eso la
-  duna "pega" a los árboles ([por qué funciona §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia)).
+  duna «pega» a los árboles ([por qué funciona §5](09-por-que-funciona.md#5--la-compresión-no-la-hace-el-tele-la-hace-la-distancia)).
 - **La edición:** según National Geographic, la única ayuda técnica fue un
   **filtro degradado de dos pasos** al disparar; **el color no se tocó**. Hizo
   **321 fotos** de los árboles de Sossusvlei y Deadvlei para el reportaje.
@@ -619,7 +623,7 @@ Fotógrafo de Tenerife, autor del proyecto *El Cielo de Canarias*. Su lección:
 ##### *Milky Way and Stone Tree*, Tenerife (APOD, 29 de abril de 2013)
 
 **[Ver la foto](https://science.nasa.gov/image-article/apod-2013-april-29-milky-way-and-stone-tree/)** · **Para ti:** ✅ 📷 silueta y Vía Láctea: tu noche 2
-- **Qué se ve:** el Roque Cinchado, el "árbol de piedra", en primer plano,
+- **Qué se ve:** el Roque Cinchado, el «árbol de piedra», en primer plano,
   con la Vía Láctea en arco a la derecha y el Teide al fondo con una nube
   lenticular.
 - **Por qué funciona:** una silueta reconocible y el volcán detrás: dos capas
@@ -637,7 +641,7 @@ Fotógrafo de Tenerife, autor del proyecto *El Cielo de Canarias*. Su lección:
 - **Por qué es buena:** iluminó **cada planta con una linterna** durante las
   exposiciones: el suelo tiene color y el cielo sigue negro.
 - **Por qué funciona:** el rojo de las plantas contra el cielo oscuro; la
-  proyección circular hace un "planeta".
+  proyección circular hace un «planeta».
 - **Cópiale la decisión:** **pintar con luz** el primer plano, con la
   linterna en el ajuste más bajo y moviéndola, unos segundos de los 20
   ([fotos en casa, idea 7](../manejo-a6700/14-fotos-en-casa.md#7--pintar-con-luz)).
@@ -975,7 +979,7 @@ lección: **elige el punto de vista que explica el edificio**.
 - **Qué se ve:** la terminal de Saarinen iluminada de noche, con forma de
   alas, sus fachadas curvas de cristal y la explanada vacía delante.
 - **Por qué funciona:** el edificio **se ilumina desde dentro** y la noche
-  borra lo demás; la explanada vacía le deja espacio para "despegar".
+  borra lo demás; la explanada vacía le deja espacio para «despegar».
 - **Cópiale la decisión:** fotografía un edificio de noche cuando está
   encendido por dentro, y deja aire delante.
 
@@ -1260,8 +1264,8 @@ en una sola. Su lección: **una serie se puede leer como una imagen**.
 ## Ejercicio: copia la decisión, no la foto (una tarde por tema)
 
 1. **Elige una foto de cada tema** de este capítulo y apúntate su
-   **decisión**, en una frase: "bajó la cámara al agua", "esperó al actor",
-   "puso una persona pequeña".
+   **decisión**, en una frase: «bajó la cámara al agua», «esperó al actor»,
+   «puso una persona pequeña».
 2. **Hazla con tu equipo**, en tu ciudad, con otro sujeto: un charco, una
    escalera, un edificio con alguien dentro, tu calle de noche.
 3. **Ponlas juntas** y contesta las cinco preguntas sobre la tuya.

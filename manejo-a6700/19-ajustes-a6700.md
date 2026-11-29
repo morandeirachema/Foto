@@ -8,9 +8,13 @@
 
 > 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (cómo se navega el menú) · Te desbloquea: dejar de buscar ajustes y saber exactamente dónde está cada uno y qué valor lleva.
 
+<!-- indice -->
+**En este capítulo:** [El mapa del menú, dibujado](#el-mapa-del-menú-dibujado) · [Bloque A, lo que se pone una vez y no se toca más](#bloque-a-lo-que-se-pone-una-vez-y-no-se-toca-más) · [Bloque B, fauna: la receta de MR1](#bloque-b-fauna-la-receta-de-mr1) · [Bloque C, noche: las tres recetas](#bloque-c-noche-las-tres-recetas) · [Bloque D, los ajustes que sí se tocan en el campo](#bloque-d-los-ajustes-que-sí-se-tocan-en-el-campo) · [Las tres memorias del dial](#las-tres-memorias-del-dial) · [Con el Viltrox 25 mm montado](#con-el-viltrox-25-mm-montado) · [Si un ajuste no aparece](#si-un-ajuste-no-aparece) · [Sobre las capturas de pantalla](#sobre-las-capturas-de-pantalla) · [Las pantallas, una a una](#las-pantallas-una-a-una) · [Referencias — la ficha oficial de cada ajuste](#referencias--la-ficha-oficial-de-cada-ajuste)
+<!-- /indice -->
+
 El resto del repo te da los valores repartidos por escenario. Esto es la
-**referencia única** (y si quieres **el menú entero**, también lo que no
-toca este viaje, está en [el menú completo](20-menu-completo.md)): cada ajuste que toca este viaje, con su **ruta exacta
+**referencia única** (y si quieres **el menú entero**, también lo que las
+recetas no tocan, está en [el menú completo](20-menu-completo.md)): cada ajuste que usan las recetas, con su **ruta exacta
 de menú**, el valor para **fauna** y el valor para **noche**, y por qué. Para
 consultar, no para leer de seguido.
 
@@ -36,7 +40,7 @@ nombres salen **abreviados** en la pantalla de la cámara (`Calid. img/grab.`,
 
 ## El mapa del menú, dibujado
 
-Las ocho pestañas, y los grupos que vas a usar de verdad en este viaje:
+Las ocho pestañas, y los grupos que vas a usar de verdad:
 
 ```
 ┌──────────────────┬──────────────────────────────────────────────┐
@@ -60,14 +64,14 @@ Las ocho pestañas, y los grupos que vas a usar de verdad en este viaje:
 ```
 
 > **El aviso que ahorra media hora**: el menú **cambia según el selector
-> Foto / Vídeo / S&Q**. Si un ajuste "no existe", casi siempre estás en el
+> Foto / Vídeo / S&Q**. Si un ajuste «no existe», casi siempre estás en el
 > modo equivocado. Comprueba el selector antes de buscar nada.
 
 ---
 
 ## Bloque A, lo que se pone una vez y no se toca más
 
-Esto se hace en casa, antes de salir, y no se vuelve a mirar en todo el viaje.
+Esto se hace en casa, antes de salir, y no se vuelve a tocar fuera.
 
 | Ajuste | Ruta | Valor | Por qué |
 |---|---|---|---|
@@ -79,7 +83,7 @@ Esto se hace en casa, antes de salir, y no se vuelve a mirar en todo el viaje.
 | **Nivel de cebra** | `Exposición/color → [Visualizac. cebra] → [Nivel de cebra]` | **100 IRE o +** | Raya solo lo que ya está perdido, no lo que está claro |
 | **Idioma** | `Ajustes → [Área/fecha] → [Idioma]` | Español | — |
 | **Área / fecha / hora** | `Ajustes → [Área/fecha] → [Aj. área/fecha/hora]` | La hora **del destino** al aterrizar | Ordenar 4.000 fotos por hora depende de esto |
-| **Formatear** | `Toma → [Soporte] → [Formatear]` | Cada tarjeta nueva, **en la cámara** | Y **nunca más** durante el viaje: las tarjetas son tu segunda copia |
+| **Formatear** | `Toma → [Soporte] → [Formatear]` | Cada tarjeta nueva, **en la cámara** | Y **nunca más** fuera de casa: las tarjetas son tu segunda copia |
 | **Liberar sin tarj. mem.** | `Toma → [Obturad./silenc.] → [Liberar sin tarj. mem.]` | **Inhabilitar** | De fábrica dispara sin tarjeta y **no guarda nada** |
 | **Diales en M** | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = `Velocidad obturador`**, **dial trasero = `Abertura`** | De fábrica es al revés; todo el repo cuenta con la velocidad en el delantero ([diales y botones](03-diales-y-botones.md)) |
 | **Iluminador AF** | `Enfoque → [AF/MF] → [Iluminador AF]` | **Desactivar** | Su luz espanta a los animales de la charca |
@@ -177,7 +181,7 @@ Las tres son distintas de verdad: no intentes cubrirlas con una sola memoria.
 | **ISO** | `Exposición/color → [Exposición] → [ISO]` | **1600**, subiendo a 3200 |
 | **Balance blanco** | `Exposición/color → [Balance blancos] → [Balance blanco]` | **K 3900** |
 | **Modo de enfoque** | `Enfoque → [AF/MF] → [Modo de enfoque]` | **MF** — el AF no ve estrellas |
-| **Visualizac. resalte** | `Enfoque → [Visualiz. resalte] → [Visualizac. resalte]` | **Activar** — el peaking, para enfocar a mano |
+| **Visualizac. resalte** | `Enfoque → [Visualiz. resalte] → [Visualizac. resalte]` | **Activar** — el *peaking*, para enfocar a mano |
 | **RR exposic. larga** | `Toma → [Calid. img/grab.] → [RR exposic. larga]` | **Desactivar** (crítico en series) |
 | **SteadyShot** | `Toma → [Estabiliz. de img] → [SteadyShot]` | **Desactivar** |
 | **Modo manejo** | `Toma → [Modo de manejo] → [Modo manejo]` | **`Autodisp.(senc)`** de **2 s** |
@@ -187,7 +191,7 @@ Las tres son distintas de verdad: no intentes cubrirlas con una sola memoria.
 
 **Guardarlo**: `Toma → [Modo de toma] → [Mem. ajustes cám]` → **2**.
 
-### C3, game drive nocturno con foco
+### C3, salida nocturna con foco
 
 Igual que la charca, con estos cambios: **ISO manual 6400–12800**,
 **1/125–1/250** (vas a pulso en un vehículo abierto), **AF-C** con punto
@@ -210,12 +214,12 @@ Estos tres son los que vas a querer a mano. Mételos en el **menú Fn** y en
 - Añadir a Mi Menú: `Mi Menú → [Ajuste Mi Menú] → [Añadir elemento]`, y luego
   `[Mostrar de Mi Menú] → Activar` para que **MENU abra directamente ahí**.
 - Asignar un botón (C1, C2, C3): `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]`.
-  La botonera del viaje: **C1 = `Verificac. luminosa`** (*Bright Monitoring*:
+  La botonera de esta guía: **C1 = `Verificac. luminosa`** (*Bright Monitoring*:
   componer la Vía Láctea viéndola; solo en MF), **C2 = `Área de enfoque`**
   (de fábrica) y **C3 = `Amplific. enfoque`**. La **Guía en la cámara** no
   necesita botón: selecciona una línea del menú y pulsa C3.
 - Todos los botones y diales, uno a uno: [diales y botones](03-diales-y-botones.md).
-- Todo el menú, no solo lo del viaje: [el menú completo](20-menu-completo.md).
+- Todo el menú, no solo lo que usan las recetas: [el menú completo](20-menu-completo.md).
 
 ---
 
@@ -243,7 +247,7 @@ El Viltrox **no tiene interruptor AF/MF**: con él, manda `Enfoque → [AF/MF] �
 
 | Síntoma | Causa | Solución |
 |---|---|---|
-| "Este ajuste no existe" | El selector **Foto / Vídeo / S&Q** está en otro modo | Ponlo en Foto y vuelve a buscar |
+| «Este ajuste no existe» | El selector **Foto / Vídeo / S&Q** está en otro modo | Ponlo en Foto y vuelve a buscar |
 | Aparece en gris, no se puede tocar | Lo bloquea otro ajuste (p. ej. RR exposic. larga con obturador electrónico) | Mira la nota de la propia pantalla |
 | No sé qué hace lo que estoy mirando | — | **Guía en la cámara**: selecciona la línea y pulsa **C3** |
 | No encuentro nada nunca | No has hecho tu **Mi Menú** | Diez minutos, bloque D |
@@ -289,7 +293,7 @@ python3 manejo-a6700/img/menus/insertar.py
 - Rec. motivo en AF y Dest. reconocim.: <https://helpguide.sony.net/ilc/2320/v1/es/contents/211h_subject_recognition_af.html>
 - Área de enfoque: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405C_autofocus_area.html>
 - Sens. Seguim. AF: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405D_af_tracking_sensitivity.html>
-- Visualiz. resalte (peaking): <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405M_peaking_display.html>
+- Visualiz. resalte (*peaking*): <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405M_peaking_display.html>
 - ISO y límites de ISO AUTO: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0408C_iso.html>
 - Modo medición: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0406_metering_mode.html>
 - Balance blanco: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0410C_white_balance.html>

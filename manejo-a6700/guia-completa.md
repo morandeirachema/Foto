@@ -100,13 +100,13 @@ tutorial son recetas.
 
 - 1/1000 o más rápido: congela animales en movimiento.
 - 1/60: el límite para sujetar a pulso con un objetivo normal. Más lento = foto movida.
-- Varios segundos (20"): solo con trípode. Es el "modo noche" del móvil, pero controlado por ti.
+- Varios segundos (20"): solo con trípode. Es el «modo noche» del móvil, pero controlado por ti.
 
 **Apertura (ej. f/2, f/8)** — cuánto se abre el objetivo.
 
 - Número bajo (f/2): entra mucha luz y el fondo sale desenfocado.
 - Número alto (f/8): entra poca luz y sale todo nítido.
-- Regla práctica de este viaje: astro y safari → la más baja del objetivo;
+- Regla práctica de esta guía: astro y safari → la más baja del objetivo;
   paisaje de día → f/8.
 
 **ISO (ej. 100, 6400)** — cuánto se amplifica la señal.
@@ -115,7 +115,7 @@ tutorial son recetas.
 - Alto (6400+): grano/ruido. Se arregla bastante en edición, pero es el número
   que subes **el último**, cuando los otros dos no dan más de sí.
 
-### Cómo se compensan: piensa en "pasos"
+### Cómo se compensan: piensa en «pasos»
 
 Un **paso** = el doble (o la mitad) de luz. Cada salto de la lista es un paso:
 
@@ -129,21 +129,21 @@ En la práctica: decide primero el que importa para esa foto —la obturación e
 fauna, los segundos y la apertura en astro— y deja que el **ISO en Auto**
 absorba el resto.
 
-## Traducción de zooms: del móvil a los objetivos del viaje
+## Traducción de zooms: del móvil a tus objetivos
 
-En el móvil piensas en "x"; en cámara, en milímetros. Una nota previa: la
+En el móvil piensas en «x»; en cámara, en milímetros. Una nota previa: la
 a6700 multiplica todos los milímetros por **1,5** (sensor APS-C) — el 11 mm
 encuadra como un 16,5 mm y el 70-350 como un **105-525**. A esos números les
-llamamos "equivalentes", y son los que se comparan con el móvil (la cámara
-principal del móvil ≈ 24 mm ≈ "1x"):
+llamamos «equivalentes», y son los que se comparan con el móvil (la cámara
+principal del móvil ≈ 24 mm ≈ «1x»):
 
-| Móvil | Milímetros | En este viaje |
+| Móvil | Milímetros | Con tus objetivos |
 |---|---|---|
-| Ultra gran angular (0.5x) | ~13 mm | El **11 mm** (16,5 mm equivalentes — casi lo mismo que tu 0.5x): la Vía Láctea con paisaje, y el primer plano de las dunas |
+| Ultra gran angular (0,5x) | ~13 mm | El **11 mm** (16,5 mm equivalentes — casi lo mismo que tu 0,5x): la Vía Láctea con paisaje, y el primer plano de las dunas |
 | Principal (1x) | ~25 mm | — (el más cercano es el **Viltrox 25 mm**, algo más cerrado) |
 | 2x (recorte del principal) | ~50 mm | El **Viltrox 25 mm** (37,5 mm equivalentes) queda entre 1x y 2x: el retrato, el grupo, la calle |
 | Tele (5x) | ~113 mm | El extremo corto del **70-350** (105 mm equivalentes): el animal en su paisaje |
-| No existe en móvil | 350 mm = 525 mm equivalentes ≈ "21x" | El extremo largo del **70-350**: un león a 50 m llenando el encuadre |
+| No existe en móvil | 350 mm = 525 mm equivalentes ≈ «21x» | El extremo largo del **70-350**: un león a 50 m llenando el encuadre |
 
 Fíjate en el hueco: entre 16,5 y 105 mm equivalentes solo está el **Viltrox
 25 mm** (37,5 mm equivalentes, [su guía](16-viltrox-25mm.md)). Ese tramo (el
@@ -153,7 +153,7 @@ aire y no quieres cambiar de objetivo, el Pixel.
 La lección: el tele de fauna ve cosas que tu móvil jamás ha visto. Al
 principio te costará *encontrar* al animal por el visor a 350 mm — es normal,
 se entrena (deberes, abajo). Y el móvil no se jubila: lo que le sigues
-pidiendo en el viaje (0.5x, macro, modo astro, panorámicas) está en
+pidiendo (0,5x, macro, modo astro, panorámicas) está en
 [la guía del Pixel 10 Pro](../manejo-pixel-10-pro/README.md).
 
 ## La cámara en la mano
@@ -191,12 +191,12 @@ pidiendo en el viaje (0.5x, macro, modo astro, panorámicas) está en
   día, antes de desconfiar del enfoque.
 - **Cómo sujetarla**: mano izquierda **debajo** del objetivo (no encima),
   codos pegados al cuerpo, visor contra la ceja. Con el tele, apóyate siempre
-  en algo: ventanilla, bean bag, poste. Cada punto de apoyo es una foto menos
+  en algo: ventanilla, *bean bag*, poste. Cada punto de apoyo es una foto menos
   movida.
 
 ## Enfoque: lo mínimo que hay que saber
 
-El móvil enfoca "solo" porque decide por ti. Aquí eliges dos cosas:
+El móvil enfoca «solo» porque decide por ti. Aquí eliges dos cosas:
 
 1. **AF-S o AF-C**: AF-S enfoca una vez y se queda (sujetos quietos: paisaje,
    animal dormido). **AF-C reenfoca sin parar** mientras mantienes el botón
@@ -215,7 +215,7 @@ Media pulsación del disparador = enfocar; pulsación completa = foto. (En el
 [capítulo 4](04-configuracion-basica.md) separamos el enfoque al botón AF-ON
 del pulgar — aún mejor.)
 
-## Medición: por qué la cámara "se equivoca" y cómo corregirla
+## Medición: por qué la cámara «se equivoca» y cómo corregirla
 
 La cámara mide la luz suponiendo que la escena es de tono medio. Cuando no lo
 es, falla siempre igual — y se corrige con la **compensación de exposición**,
@@ -227,7 +227,7 @@ que en la a6700 funciona en todos los modos (también en M con ISO Auto):
 | Fondo muy oscuro (sombra, noche, foco sobre animal) | Aclara la foto → lo iluminado se quema | **−0.7 a −1** |
 | Escena normal | Acierta | 0 |
 
-> ⚠️ **Parece al revés, y es la trampa más común.** Con un fondo muy claro, lo intuitivo es pensar "hay mucha luz, resto". Pero la cámara **ya ha restado**: quiere que todo salga gris medio y ha oscurecido la foto por su cuenta. Tu compensación **deshace** su error, así que **sumas**. Regla corta: **fondo claro → +; fondo oscuro → −**. O, más directo todavía: **¿el sujeto sale quemado? → −; ¿sale oscuro? → +**.
+> ⚠️ **Parece al revés, y es la trampa más común.** Con un fondo muy claro, lo intuitivo es pensar «hay mucha luz, resto». Pero la cámara **ya ha restado**: quiere que todo salga gris medio y ha oscurecido la foto por su cuenta. Tu compensación **deshace** su error, así que **sumas**. Regla corta: **fondo claro → +; fondo oscuro → −**. O, más directo todavía: **¿el sujeto sale quemado? → −; ¿sale oscuro? → +**.
 
 No es un fallo de tu cámara ni tuyo: es física del medidor. Fondo claro →
 sube; fondo oscuro → baja.
@@ -256,10 +256,10 @@ la gráfica, no el ojo:
    foto de prueba y el de la revisión (en exposiciones largas el histograma
    en vivo no acumula los segundos y engaña).
 
-Cómo debe verse el histograma en cada escenario del viaje, dibujado:
+Cómo debe verse el histograma en cada escenario, dibujado:
 [chuleta visual del histograma](../conceptos/03-histograma.md).
 
-## RAW (y cómo pasar fotos al móvil en el viaje)
+## RAW (y cómo pasar fotos al móvil fuera de casa)
 
 En el móvil, Google/Apple editan la foto por ti. El RAW (.ARW en esta
 cámara) es el negativo sin editar: colores planos al principio, pero
@@ -277,7 +277,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 |---|---|
 | Una sola foto del momento bueno | Haz siempre 3; en fauna, ráfaga corta |
 | Salir por la mañana con el ISO 6400 de anoche | Las memorias 1/2 del dial lo resuelven solas: al volver a ellas recuperan lo guardado |
-| Borrar fotos en la cámara "para hacer sitio" | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
 | Fiarse del brillo de la pantalla a pleno sol | Histograma (arriba) |
 | Horizontes torcidos | Activa el **nivel electrónico** (botón DISP hasta verlo) |
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
@@ -308,7 +308,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
    segundos mirando el histograma. Si puedes escaparte a cielo oscuro,
    sigue la escalera de tres noches de
    [Estrellas con la tierra dentro](09-estrellas-con-tierra.md) —
-   empieza de cero y acaba en la postal del viaje.
+   empieza de cero y acaba en la postal con paisaje.
 6. **La cámara a ciegas**: configura los botones y las memorias MR1/MR2 del
    [capítulo 4](04-configuracion-basica.md) y practica el cambio sin mirar.
    Después vuelca las fotos y prueba el
@@ -322,7 +322,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 
 Cuando estas siete salgan solas: [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md)
 propone tres tardes monográficas más (contraluces, barridos y fondos). Y la
-segunda cámara del viaje, el Pixel 10 Pro, tiene sus diez minutos de puesta a
+segunda cámara, el Pixel 10 Pro, tiene sus diez minutos de puesta a
 punto en [su guía](../manejo-pixel-10-pro/README.md).
 
 ## Y ahora, ¿qué?
@@ -335,11 +335,11 @@ Si la cámara acaba de llegar (o el menú te da miedo), el siguiente paso es
 el [capítulo 2](02-menus-y-primer-dia.md): el día 0 de la caja a la
 primera foto, el mapa del menú y cómo revisar las fotos como es debido.
 Luego, el [capítulo 4](04-configuracion-basica.md) deja la cámara
-configurada para el viaje.
+configurada para cualquier salida.
 
 ## Referencias
 
-- Help Guide oficial de la a6700 (el manual completo, en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (el manual completo, en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Soporte oficial Sony: <https://www.sony.es/electronics/support>
 - dzoom, tutoriales prácticos de fotografía en español: <https://www.dzoom.org.es/>
 
@@ -354,11 +354,11 @@ configurada para el viaje.
 El capítulo 1 te explica **qué** poner y el capítulo 4 **qué dejar
 guardado** (y [diales y botones](03-diales-y-botones.md), cómo manejarlo
 sin mirar); los dos dan por sabido algo que nadie te ha contado: **cómo se
-mueve uno por esta cámara**. Cuando una guía dice "en el menú de
-personalización" o "mételo en Mi Menú", eso es un muro si vienes del móvil,
+mueve uno por esta cámara**. Cuando una guía dice «en el menú de
+personalización» o «mételo en Mi Menú», eso es un muro si vienes del móvil,
 donde todo eran tres pantallas de ajustes. Aquí está el mapa: la cámara
 recién sacada de la caja, qué es cada botón, cómo está organizado el menú
-(y por qué a veces un ajuste "no existe"), cómo revisar las fotos de
+(y por qué a veces un ajuste «no existe»), cómo revisar las fotos de
 verdad, y cómo deshacerlo todo si la lías. Media hora, una vez, en casa.
 
 ## Día 0 — de la caja a la primera foto
@@ -387,12 +387,12 @@ nada más hoy**: eso es el capítulo 4.
    `MENU → Ajustes → [Área/fecha] → [Aj. área/fecha/hora]`. Ahora en hora
    de casa; **el día que aterrices, cámbialo a la hora del destino** — ordenar
    miles de fotos por hora depende de esto.
-7. **Formatea la tarjeta EN la cámara** (nunca en el ordenador):
+7. **Formatea la tarjeta en la cámara** (nunca en el ordenador):
    `MENU → Toma → [Soporte] → [Formatear]`. Es la manera de dejarla
    limpia y con el sistema de archivos que la cámara espera. Aviso para
    siempre: formatear **borra todo y no se recupera nada** — incluidas las
    fotos protegidas y las memorias M1–M4 guardadas en la tarjeta. Por eso
-   en el viaje **no se formatea ninguna tarjeta llena**, ni siquiera ya
+   fuera de casa **no se formatea ninguna tarjeta llena**, ni siquiera ya
    volcada: es tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
 8. **Ajusta las dioptrías.** La ruedecita pegada al visor. Mira por el
    visor y gírala hasta que **los números y letras** se vean nítidos. Viene
@@ -409,8 +409,8 @@ nada más hoy**: eso es el capítulo 4.
 | **Selector Foto / Vídeo / S&Q** | Anillo bajo el dial de modos | Cambia entre foto, vídeo y cámara lenta. El vídeo lleva **sus propios ajustes** si marcas las casillas de `Ajust dif imgs fij/víd` ([capítulo 4](04-configuracion-basica.md)) |
 | **Dial delantero** | Delante, bajo el disparador | En M, de fábrica, la **apertura**; el repo lo cambia a **obturación** ([diales y botones](03-diales-y-botones.md)) |
 | **Dial trasero** | Arriba a la derecha, bajo el pulgar | El otro número |
-| **Rueda de control** | La rueda grande del respaldo | Navega por los menús; sus cuatro flechas son atajos (**arriba: DISP**, **derecha: ISO**, **abajo: compensación de exposición**, **izquierda: modo de manejo** — ráfaga y temporizador) y el centro es "aceptar" |
-| **MENU** | Arriba a la izquierda del respaldo | Abre el menú. Y **es también el "atrás"** y el "salir" |
+| **Rueda de control** | La rueda grande del respaldo | Navega por los menús; sus cuatro flechas son atajos (**arriba: DISP**, **derecha: ISO**, **abajo: compensación de exposición**, **izquierda: modo de manejo** — ráfaga y temporizador) y el centro es «aceptar» |
+| **MENU** | Arriba a la izquierda del respaldo | Abre el menú. Y **es también el «atrás»** y el «salir» |
 | **Fn** | Respaldo, a la derecha | La pantalla rápida de **12 ajustes** del día a día |
 | **AF-ON** | Respaldo, bajo el pulgar | Enfocar con el pulgar (el gran ajuste del [capítulo 4](04-configuracion-basica.md)) |
 | **C1, C2, C3** | **C1** en la esquina trasera derecha, junto al enganche de la correa; **C2** arriba, delante del dial de modos; **C3** abajo a la derecha | Botones personalizables. C2 trae `Área de enfoque`. **C3 hace de papelera en reproducción y de Guía en la cámara en el menú** |
@@ -448,7 +448,7 @@ Y cuatro cosas que ahorran mucha desesperación:
 - **MENU es el botón de atrás y el de salir**: pulsándolo vuelves a la
   pantalla anterior y, otra vez, a hacer fotos.
 - **El menú cambia según el selector Foto / Vídeo / S&Q.** Es la causa
-  número uno de "este ajuste no existe en mi cámara": lo estás buscando con
+  número uno de «este ajuste no existe en mi cámara»: lo estás buscando con
   el selector en Vídeo (o al revés). Comprueba primero **en qué modo
   estás**.
 - **La Guía en la cámara**: la a6700 puede **explicarte en pantalla el
@@ -476,7 +476,7 @@ obturador]`, se lee: pulsa MENU, ve a la pestaña **Toma**, busca el grupo
 salen **abreviados** en pantalla (`Obturad./silenc.`, `Rest/guard ajust`,
 `Personal. operac.`): no te asustes, es la misma cosa.
 
-Las rutas que de verdad vas a usar en el viaje (la lista completa, ajuste a
+Las rutas que de verdad vas a usar (la lista completa, ajuste a
 ajuste y con los valores de fauna y de noche, está en
 [la referencia de ajustes](19-ajustes-a6700.md)):
 
@@ -505,15 +505,15 @@ casilla, centro de la rueda, eliges la función nueva, centro otra vez. Con
 el táctil activado hay un atajo: **mantén pulsado el icono** en el propio
 menú Fn y te lleva a cambiarlo. Foto y vídeo guardan **listas distintas**.
 
-Los doce que le rentan a un novato en este viaje: modo de enfoque, área de
+Los doce que más le sirven a quien empieza: modo de enfoque, área de
 enfoque, reconocimiento de sujeto, modo de manejo (ráfaga/temporizador),
 balance de blancos, ISO, medición, calidad de imagen, SteadyShot, Zebra,
 sensibilidad de seguimiento (`Sens. Seguim. AF`) y tipo de obturador.
 
 ## Mi Menú: tu propio menú, en 2 minutos
 
-Es una pestaña vacía que rellenas tú, y es **la respuesta al "no encuentro
-nada"**: metes ahí los seis u ocho ajustes que tocas de verdad y dejas de
+Es una pestaña vacía que rellenas tú, y es **la respuesta al «no encuentro
+nada»**: metes ahí los seis u ocho ajustes que tocas de verdad y dejas de
 recorrer pestañas.
 
 1. `MENU → Mi Menú → [Ajuste Mi Menú] → [Añadir elemento]`.
@@ -535,7 +535,7 @@ lista de botones (C1, C2, C3, AF-ON, los del objetivo…), eliges uno y le
 asignas una función. Se guarda **por separado** para foto, vídeo y
 reproducción.
 
-Los tres cambios del viaje (el porqué y el paso a paso, en
+Los tres cambios de esta guía (el porqué y el paso a paso, en
 [diales y botones](03-diales-y-botones.md)):
 
 - **Los dos diales intercambiados**: de fábrica el delantero mueve la
@@ -609,8 +609,8 @@ paisaje o astro, donde no hay prisa, puedes dejarla en 2 segundos si te gusta
 
 ## Reproducción: revisar como es debido
 
-Aquí está el gesto que este repo te pide una y otra vez ("verifica al
-100 % que el ojo salió nítido") y que casi nadie sabe hacer:
+Aquí está el gesto que este repo te pide una y otra vez («verifica al
+100 % que el ojo salió nítido») y que casi nadie sabe hacer:
 
 1. Pulsa **▶**. Pasas de foto con la rueda de control o el dial.
 2. **Pulsa AF-ON para ampliar** (la rueda de control cambia el aumento) — y aquí está el truco: la
@@ -656,13 +656,13 @@ por el camino.
 
 **Proteger** (`Reproducc. → [Selección/nota] → [Proteger]`) hace lo contrario
 de borrar: blinda una foto contra un borrado accidental. Útil para las dos o
-tres irrepetibles del viaje.
+tres irrepetibles de cada salida.
 
-**Borrar**: **C3** es la papelera en reproducción. La regla del viaje es
+**Borrar**: **C3** es la papelera en reproducción. La regla de esta guía es
 **no borrar nada en la cámara** — se criba en el ordenador, donde se ve de
 verdad ([edición](../retoques/README.md)).
 
-## La he liado: volver a empezar
+## Volver a empezar: restablecer la cámara
 
 `MENU → Ajustes → [Rest/guard ajust] → [Restablecer ajuste]`, con dos
 opciones:
@@ -680,7 +680,7 @@ capítulo 4 desde cero y la guardas sabiendo exactamente qué hay dentro.
 | Problema | Es… | Haces… |
 |---|---|---|
 | Giro el dial delantero y se mueve la apertura | Es el reparto de fábrica | Intercámbialos: [diales y botones](03-diales-y-botones.md), paso 1 |
-| "Ese ajuste no existe en mi cámara" | El selector **Foto / Vídeo / S&Q** está en otro modo: el menú cambia con él | Pon el selector en Foto y vuelve a buscar |
+| «Ese ajuste no existe en mi cámara» | El selector **Foto / Vídeo / S&Q** está en otro modo: el menú cambia con él | Pon el selector en Foto y vuelve a buscar |
 | No encuentro un ajuste corriente | Está en el **Fn** casi seguro | Pulsa Fn antes de bucear en el menú |
 | Me pierdo cada vez que entro al menú | No has hecho tu **Mi Menú** | Diez minutos hoy, y `[Mostrar de Mi Menú] → Activar` |
 | **No dispara y no sé por qué** | Sin tarjeta · tarjeta **bloqueada (LOCK)** · tarjeta llena · buffer volcando tras una ráfaga · tapa del objetivo puesta · objetivo mal montado | Por ese orden: mira la ranura, la pestañita lateral de la SD, el hueco libre, espera unos segundos, quita la tapa, remonta el objetivo |
@@ -711,28 +711,28 @@ capítulo 4 desde cero y la guardas sabiendo exactamente qué hay dentro.
 
 # 3. Los diales y los botones — manejar la a6700 sin mirarla
 
-> 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (qué es MENU y cómo se vuelve atrás) · Te desbloquea: cambiar cualquier ajuste del viaje **sin apartar el ojo del visor**, y de noche, sin encender la frontal.
+> 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (qué es MENU y cómo se vuelve atrás) · Te desbloquea: cambiar cualquier ajuste **sin apartar el ojo del visor**, y de noche, sin encender la frontal.
 
 Con el móvil tocas la pantalla y ya está. Con la a6700 el truco es el
 contrario: **casi nada se cambia en el menú**. Se cambia con dos diales, una
 rueda y siete botones, y cada uno hace una cosa distinta según el modo en
 que estés, en reproducción o en el menú. Esta guía es el mapa de todos los
 mandos, lo que hace cada uno en cada situación, **la botonera que dejas
-configurada para el viaje**, y el ejercicio para manejarla a ciegas. Todo
+configurada para las recetas**, y el ejercicio para manejarla a ciegas. Todo
 verificado contra la Guía de ayuda oficial de Sony (octubre de 2026).
 
 > ⚠️ **Lo primero, porque cambia todo el repo**: de fábrica, en M, el **dial
 > frontal mueve la abertura** y el **dial trasero, la velocidad**. Todas las
-> guías de este repo dicen "obturación = rueda delantera", porque la
+> guías de este repo dicen «obturación = rueda delantera», porque la
 > velocidad es lo que tocas en el safari y el índice es el dedo rápido. El
 > paso 1 de abajo los intercambia. Si no lo haces, cada receta te mueve el
 > número equivocado.
 
-## La botonera del viaje, en una tabla
+## Tu botonera, en una tabla
 
 Lo que hace cada mando **en foto**, de fábrica y como lo vas a dejar:
 
-| Mando | Dónde | De fábrica | **Para el viaje** |
+| Mando | Dónde | De fábrica | **En esta guía** |
 |---|---|---|---|
 | **Dial frontal** | Delante, bajo el disparador (índice) | En M: abertura | **Velocidad** (paso 1) |
 | **Dial trasero** | Arriba a la derecha del respaldo (pulgar) | En M: velocidad | **Abertura** (paso 1) |
@@ -841,7 +841,7 @@ Con el selector en **Foto** y el dial en **M**:
    eliges casilla, centro, eliges función, centro. Las doce de abajo.
 6. **El bloqueo.** `MENU → Ajustes → [Personalizar dial] → [Bloqueo dial/rueda]`
    → `Bloquear`. Desde ahora, **mantener Fn** bloquea los diales y la rueda
-   (sale "Bloqueado."), y mantenerlo otra vez los suelta.
+   (sale «Bloqueado.»), y mantenerlo otra vez los suelta.
 7. **El táctil.** `MENU → Ajustes → [Operación táctil] → [Ajust. pantalla táctil]`
    → `Func. táctil dur. toma` → **`Seguimient. táct.`** (tocas al animal y el
    AF se le pega). En `[Pantall./almoh. táctil]`, **Ambos válidos**; en
@@ -911,8 +911,8 @@ para la pantalla (`Solo pant. táctil`).
 
 Dos reglas que se olvidan: **el interruptor AF/MF del objetivo manda** sobre
 el `Modo de enfoque` del menú, y con el 70-350 **el OSS del objetivo manda**
-sobre el `SteadyShot` del menú. Si "la cámara no enfoca" o "el estabilizador
-no se apaga", mira primero el barrilete. Con el **Viltrox** no hay
+sobre el `SteadyShot` del menú. Si «la cámara no enfoca» o «el estabilizador
+no se apaga», mira primero el barrilete. Con el **Viltrox** no hay
 interruptor: manda el menú ([su guía](16-viltrox-25mm.md)). El botón de retención es
 reasignable desde `Ajuste t. pers./dial`, pero la asignación es de la
 cámara, no del objetivo: vale para los dos a la vez. Déjalo como viene.
@@ -953,7 +953,7 @@ cerrados hasta que salgan:
 | Problema | Es… | Haces… |
 |---|---|---|
 | Giro el dial delantero y cambia la abertura | El reparto de fábrica | Paso 1 |
-| Los diales no hacen nada | **Bloqueados**: mantuviste Fn sin querer | Mantén **Fn** otra vez hasta que desaparezca "Bloqueado." |
+| Los diales no hacen nada | **Bloqueados**: mantuviste Fn sin querer | Mantén **Fn** otra vez hasta que desaparezca «Bloqueado.» |
 | No responde **ningún** botón, solo el disparador | El bloqueo total: **MENU + Fn** 5 s | MENU + Fn otros 5 s |
 | C1 no ilumina la pantalla | `Verificac. luminosa` solo va en foto, en P/A/S/M y con el enfoque en **MF** | Selector en Foto, dial en M o 2, objetivo en MF |
 | La pantalla brillante se apagó sola | La cancela la lupa, el AF y apagar la cámara | Pulsa C1 otra vez después de enfocar, si quieres recomponer |
@@ -1007,7 +1007,7 @@ menos de diez.
 
 # 4. Configuración básica de la Sony a6700
 
-> 🔵 **Básico** · Da por sabido: los capítulos 1 y 2 · Te desbloquea: dejar la cámara lista para el viaje y no volver a configurarla.
+> 🔵 **Básico** · Da por sabido: los capítulos 1 y 2 · Te desbloquea: dejar la cámara lista para cualquier salida y no volver a configurarla.
 
 > **Todos los ajustes con su ruta exacta de menú, fauna y noche en dos
 > columnas**: [la referencia de ajustes](19-ajustes-a6700.md).
@@ -1018,17 +1018,17 @@ menos de diez.
 > cómo se reasigna un botón—, el [capítulo 2](02-menus-y-primer-dia.md) es
 > el mapa: este capítulo lo da por sabido.
 
-El objetivo es poder cambiar entre "modo safari" y "modo astro" girando el
+El objetivo es poder cambiar entre «modo safari» y «modo astro» girando el
 dial a las memorias **1/2 (MR)**, sin bucear en menús de noche o con un león
 delante.
 
 ## Firmware
 
 Actualiza al firmware más reciente desde la página de soporte de Sony:
-<https://www.sony.es/electronics/support> (busca "ILCE-6700" o "a6700"). Los
+<https://www.sony.es/electronics/support> (busca «ILCE-6700» o «a6700»). Los
 dos objetivos también tienen firmware, y al ser Sony se actualizan **con el
 objetivo montado en la cámara**, conectándola al ordenador por USB con el
-actualizador de la misma web de soporte (busca "SEL11F18" y "SEL70350G").
+actualizador de la misma web de soporte (busca «SEL11F18» y «SEL70350G»).
 El 70-350 es **prestado**: su dueño ya dio permiso para actualizar el suyo.
 El **Viltrox 25 mm** no se actualiza desde Sony: tiene un puerto **USB-C** en
 la montura para su firmware ([su guía](16-viltrox-25mm.md)).
@@ -1072,7 +1072,7 @@ al arbusto, es oro. Practícalo en casa hasta que sea automático.
 ## Los diales: intercámbialos antes que nada
 
 De fábrica, en M, el **dial delantero mueve la apertura** y el trasero la
-velocidad. Todo este repo dice "obturación = rueda delantera", porque es lo
+velocidad. Todo este repo dice «obturación = rueda delantera», porque es lo
 que tocas en el safari y el índice es el dedo rápido. Así que:
 `MENU → Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` →
 **`Dial frontal` = `Velocidad obturador`** y **`Dial trasero` = `Abertura`**.
@@ -1145,7 +1145,7 @@ así que la segunda copia es el **volcado de cada noche** al MacBook (con el
 lector UHS-II, y al SSD si lo llevas), y las tarjetas llenas **no se
 reutilizan** mientras haya otra con hueco: volcadas y comprobadas, son la
 otra copia. Compra la tarjeta rápida (**UHS-II**, V60 va sobrada) para que
-las ráfagas en RAW no se atasquen. El sistema completo de copias del viaje
+las ráfagas en RAW no se atasquen. El sistema completo de copias fuera de casa
 está en la [guía de logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
 
 ## Si la cámara está en inglés
@@ -1192,7 +1192,7 @@ Este capítulo se aprueba con la cámara en la mano, no leyéndolo:
 
 **Aprobado cuando**: cada valor que dicta el visor coincide con la tabla,
 el cambio de memoria te sale en menos de cinco segundos a ciegas, y no
-vuelves a tocar el menú hasta el viaje. (Los ejercicios 1–10 de
+vuelves a tocar el menú antes de salir. (Los ejercicios 1–10 de
 [qué practicar con el 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md) son la versión
 larga de esto.)
 
@@ -1201,16 +1201,16 @@ larga de esto.)
 | Problema | Solución |
 |---|---|
 | No encuentro un ajuste en los menús | Botón **Fn**: casi todo lo del día a día está en esa pantalla, editable |
-| Cambié algo en MR1/MR2 y al volver ha desaparecido | Es su diseño: las memorias recuperan lo GUARDADO. Para hacer fijo un cambio, vuelve a guardar (`Mem. ajustes cám`) |
+| Cambié algo en MR1/MR2 y al volver ha desaparecido | Es su diseño: las memorias recuperan lo **guardado**. Para hacer fijo un cambio, vuelve a guardar (`Mem. ajustes cám`) |
 | AF-ON no enfoca tras configurar el pulgar | Revisa los dos pasos: `AF c/obturador` = Desactivar y la asignación de AF-ON sin tocar |
-| El estabilizador "flota" o emborrona | SteadyShot ON sobre trípode: apágalo (en el menú con el 11 mm y el Viltrox; con el 70-350 manda solo el interruptor OSS del objetivo) |
-| Un objetivo "no enfoca" de repente | Su interruptor **AF/MF** se movió en la mochila: los dos lo llevan en el barrilete |
+| El estabilizador «flota» o emborrona | SteadyShot ON sobre trípode: apágalo (en el menú con el 11 mm y el Viltrox; con el 70-350 manda solo el interruptor OSS del objetivo) |
+| Un objetivo «no enfoca» de repente | Su interruptor **AF/MF** se movió en la mochila: los dos lo llevan en el barrilete |
 | El visor no se enciende al acercar el ojo | La pantalla está desplegada hacia ti o el selector visor/pantalla está en manual: pliégala o ponlo en Auto |
 | El menú está en inglés y me pierdo | La tabla de traducción de arriba; o `Menu → Language → Español` |
 
 ## Referencias
 
-- Help Guide oficial de la a6700 (manual completo en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (manual completo en línea): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Soporte oficial Sony (firmware y manuales): <https://www.sony.es/electronics/support>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
 - Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G), ficha oficial: <https://www.sony.es/lenses/products/sel70350g>
@@ -1223,7 +1223,7 @@ larga de esto.)
 
 > 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (cómo se entra en MENU y se vuelve atrás) · Te desbloquea: fotos nítidas con el Sony E 11 mm F1.8 en cualquier situación, y estrellas como puntos y no como bolas.
 
-**Qué resuelve.** El 11 mm enfoca solo de día sin que tengas que pensar. El problema llega de noche: el autofoco no engancha las estrellas, y el anillo de enfoque es **electrónico**, así que girarlo hasta el final **no garantiza** el infinito. Hay que enfocar **mirando**, con la lupa y el *peaking*. Esta guía lo deja configurado una vez y te da tres métodos: de día, a una estrella y a una luz lejana cuando no hay estrellas brillantes. Al final hay un ejercicio para hacer **esta misma noche** desde casa.
+**Qué resuelve.** El 11 mm enfoca solo de día sin que tengas que pensar. El problema llega de noche: el autofoco no engancha las estrellas, y el anillo de enfoque es **electrónico**, así que girarlo hasta el final **no garantiza** el infinito. Hay que enfocar **mirando**, con la lupa y el **peaking**. Esta guía lo deja configurado una vez y te da tres métodos: de día, a una estrella y a una luz lejana cuando no hay estrellas brillantes. Al final hay un ejercicio para hacer **esta misma noche** desde casa.
 
 ## Receta rápida
 
@@ -1239,11 +1239,11 @@ larga de esto.)
 
 ## El objetivo, en lo que importa para enfocar
 
-- **Interruptor AF/MF en el barrilete.** **Manda** sobre el `Modo de enfoque` del menú: si la cámara "no enfoca" o "no me deja enfocar a mano", mira primero el interruptor ([diales y botones](03-diales-y-botones.md)).
+- **Interruptor AF/MF en el barrilete.** **Manda** sobre el `Modo de enfoque` del menú: si la cámara «no enfoca» o «no me deja enfocar a mano», mira primero el interruptor ([diales y botones](03-diales-y-botones.md)).
 - **Botón de retención de foco** en el barrilete (de fábrica, `Retención enfoque`): mientras lo pulsas, el foco no se mueve.
 - **Anillo de enfoque electrónico.** Girarlo hasta el final no garantiza estar en el infinito: hay que enfocar mirando. La cinta adhesiva evita que lo gires sin querer, pero **no bloquea el foco**. Si cambias la batería o la cámara se apaga sola, compruébalo otra vez con la lupa (5 segundos).
 - **Sin estabilizador en el objetivo:** lo pone el IBIS de la cámara. En trípode, **SteadyShot OFF**.
-- **f/1.8** de apertura máxima, que se pone con la rueda de la cámara. Si las estrellas de las esquinas salen con "alitas", cierra a f/2.8 ([capítulo 10](10-astrofotografia.md)).
+- **f/1.8** de apertura máxima, que se pone con la rueda de la cámara. Si las estrellas de las esquinas salen con «alitas», cierra a f/2.8 ([capítulo 10](10-astrofotografia.md)).
 
 ## Prepara la cámara una vez (10 minutos, en casa)
 
@@ -1285,7 +1285,7 @@ Cómo se hace: f/8, enfoca con AF-ON a algo que esté a **~1 m** (una piedra, tu
 2. **Encuadra** con **C1** (`Verificac. luminosa`): la pantalla amplifica la escena y ves estrellas y horizonte.
 3. **Pulsa C3** (la lupa) o gira el anillo (con `Amplif. autom. MF` se amplía solo). `Verificac. luminosa` se apaga sola al abrir la lupa: es normal, ya has encuadrado.
 4. Lleva el recuadro a la **estrella más brillante** que veas y amplía al **máximo aumento**.
-5. Gira el anillo **despacio** hasta que la estrella sea el **punto más pequeño y fino posible**. Si se hincha, te has pasado: vuelve. El *peaking* lo confirma: la estrella "chispea" cuando está enfocada.
+5. Gira el anillo **despacio** hasta que la estrella sea el **punto más pequeño y fino posible**. Si se hincha, te has pasado: vuelve. El *peaking* lo confirma: la estrella «chispea» cuando está enfocada.
 6. **Cinta en el anillo** y no lo toques más.
 7. **Comprueba en una foto real:** 20 s, f/1.8, ISO 1600. En la revisión (▶), amplía una estrella al máximo. Si es un punto, ya lo tienes. Si es una bola, repite desde el paso 4.
 
@@ -1306,7 +1306,7 @@ Cielo de ciudad, bruma o nubes: no hay ninguna estrella que se vea en la lupa.
 | C1 no ilumina la pantalla | `Verificac. luminosa` solo funciona en foto, en P/A/S/M y con el objetivo en **MF** | Selector en Foto, dial en M, interruptor en MF |
 | La cámara no enfoca de día | Interruptor en **MF**, o estás pulsando el disparador en lugar de AF-ON | Interruptor en AF y enfoca con AF-ON |
 | El primer plano sale blando bajo las estrellas | Está a menos de ~4 m, o reenfocaste al objeto | Aléjate un paso y vuelve a enfocar a la estrella |
-| Estrellas de las esquinas con "alitas" | La apertura máxima (f/1.8) | Cierra a f/2.8 |
+| Estrellas de las esquinas con «alitas» | La apertura máxima (f/1.8) | Cierra a f/2.8 |
 | Estrellas como rayitas | La exposición fue demasiado larga, no es el foco | Baja de 20 s a 15 s ([capítulo 10](10-astrofotografia.md)) |
 
 ## Ejercicio para esta noche (20 minutos, desde casa)
@@ -1393,8 +1393,8 @@ aquí viene de serie. Tu trabajo cambia, no desaparece:
   incluso con el ojo en el visor: la pantalla sigue activa como panel táctil
   y el recuadro se arrastra con el pulgar (se ajusta en el menú de
   funcionamiento táctil, incluida la zona activa para que la nariz no
-  "enfoque"). O pasa a punto único y colócalo tú. No dispares "porque algo
-  está verde".
+  «enfoque»). O pasa a punto único y colócalo tú. No dispares «porque algo
+  está verde».
 - **Ráfaga corta**, no metralleta: 1–2 segundos y reevalúa.
 - **Verifica en la revisión**: zoom al 100 % sobre el ojo en la primera
   ráfaga de cada escena. La IA acierta muchísimo, pero cuando falla (oreja,
@@ -1417,15 +1417,15 @@ donde enfocas ([AF y exposición a fondo](17-af-y-exposicion-a-fondo.md)).
 ## Configurar una sola vez
 
 1. **Rango del ISO Auto**: en el menú de exposición, límite superior en
-   12800 (el Help Guide oficial indica la ruta exacta de tu firmware:
-   <https://helpguide.sony.net/ilc/2320/v1/es/>).
+   12800: `Exposición/color → [Exposición] → [ISO]`, **ISO AUTO** y, con la
+   derecha, el máximo ([todos los ajustes](19-ajustes-a6700.md)).
 2. **Reconocimiento de sujeto en Animal**, y la opción de cambiar de objetivo
    de reconocimiento (Animal ⇄ Ave) a mano en el menú Fn, para hacerlo
    sin bucear en menús.
 3. **Los mandos del 70-350** (son cuatro y están todos en el lado izquierdo
    del barrilete; revísalos cada mañana con el pulgar, sin mirar — se mueven
    solos rozando en la mochila):
-   - **AF/MF** en AF. Si "de repente no enfoca", este interruptor es el
+   - **AF/MF** en AF. Si «de repente no enfoca», este interruptor es el
      primer sospechoso.
    - **OSS en ON** (OFF solo en trípode). No tiene modos: es un ON/OFF, y el
      objetivo detecta él solo cuándo estás barriendo.
@@ -1451,7 +1451,7 @@ donde enfocas ([AF y exposición a fondo](17-af-y-exposicion-a-fondo.md)).
 zoom a tope son 525 mm equivalentes, así que sin apoyo no bajes de
 ~**1/500 s** aunque el animal duerma. El IBIS más el OSS dan margen real,
 pero no lo apures sujetando el equipo en volandas: con 625 g de objetivo se
-aguanta bien, y ese es justo el riesgo — confiarte. Sobre bean bag o
+aguanta bien, y ese es justo el riesgo — confiarte. Sobre *bean bag* o
 ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 **siempre con apoyo**.
 
@@ -1463,7 +1463,7 @@ ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 | El animal oscuro, el fondo bien | Compensación **+0.7/+1**, o medición puntual vinculada al punto de enfoque |
 | El recuadro de reconocimiento se va al arbusto o a otro animal | Toca en pantalla al bueno; si insiste, punto único y colócalo tú |
 | Todo lejísimos | Encuadra bien y **recorta en edición** (los 26 Mpx aguantan quedarse con la mitad del encuadre, 13 Mpx) |
-| Borroso "que tiembla" a lo lejos a mediodía | *Heat haze*: aire caliente vibrando. No es la cámara — acércate o espera a que refresque |
+| Borroso «que tiembla» a lo lejos a mediodía | *Heat haze*: aire caliente vibrando. No es la cámara — acércate o espera a que refresque |
 | El AF caza y no fija a 350 mm | Apunta a un borde con contraste (línea lomo/cielo, no la panza lisa); o punto único; o acerca tú el foco con el anillo en modo DMF |
 | Ojo del animal blando, cuerpo nítido | Revisa al 100 %: ¿el Eye AF enganchó el ojo o la oreja? Reencuadra dando más tamaño a la cabeza, o punto único al ojo |
 | Ráfaga que se atasca enseguida | Tarjeta lenta o llena: SD **UHS-II** (V60) con hueco, y ráfagas de 1–2 s |
@@ -1474,11 +1474,11 @@ Cinco reglas que no requieren técnica, solo acordarse:
 
 1. **Aire hacia donde mira**: deja espacio delante de la mirada o del
    movimiento del animal, no detrás. Un león pegado al borde hacia el que
-   camina "se sale" de la foto.
+   camina «se sale» de la foto.
 2. **A la altura de su ojo**: dispara desde lo más bajo que el coche permita
    (ventanilla baja, no por la escotilla del techo). El picado desde arriba
    es la firma de la foto de turista.
-3. **Mira el fondo antes de disparar**: una rama "saliendo" de la cabeza o un
+3. **Mira el fondo antes de disparar**: una rama «saliendo» de la cabeza o un
    coche detrás arruinan la foto. Medio metro de coche adelante o atrás
    suele limpiar el fondo — pídelo.
 4. **El ojo nítido o no hay foto**: la IA lo busca sola, pero la
@@ -1495,8 +1495,8 @@ Cinco reglas que no requieren técnica, solo acordarse:
 | Desde… | El apoyo | Lo que cambia |
 |---|---|---|
 | **Coche cerrado** (conduces tú) | **Bean bag** a caballo de la ventanilla medio subida ([qué es](15-equipo-accesorios.md#accesorios)) | Motor apagado en las tomas buenas; dispara desde la ventanilla, no desde el techo |
-| **Todoterreno abierto** (con guía: lo habitual en Botswana, Sri Lanka y muchas reservas) | El bean bag sobre la barra o el respaldo del asiento delantero; o el objetivo apoyado en el antebrazo | **Pide al guía que apague el motor** y avisa a los demás antes de moverte: cualquier movimiento hace vibrar el vehículo a 525 mm eq. Sin ventanillas entra todo el polvo: funda o bolsa de tela encima entre escenas |
-| **Barca** (ríos y deltas: el Pantanal, Botswana) | En el regazo o en el bean bag sobre la borda; nunca el trípode | Todo se mueve: **1/2000 como mínimo** aunque el animal esté quieto, estabilizador activado, motor parado al disparar. A ras del agua el punto de vista es el mejor posible: aprovéchalo |
+| **Todoterreno abierto** (con guía: lo habitual en Botswana, Sri Lanka y muchas reservas) | El *bean bag* sobre la barra o el respaldo del asiento delantero; o el objetivo apoyado en el antebrazo | **Pide al guía que apague el motor** y avisa a los demás antes de moverte: cualquier movimiento hace vibrar el vehículo a 525 mm eq. Sin ventanillas entra todo el polvo: funda o bolsa de tela encima entre escenas |
+| **Barca** (ríos y deltas: el Pantanal, Botswana) | En el regazo o en el *bean bag* sobre la borda; nunca el trípode | Todo se mueve: **1/2000 como mínimo** aunque el animal esté quieto, estabilizador activado, motor parado al disparar. A ras del agua el punto de vista es el mejor posible: aprovéchalo |
 | **Canoa baja** (*mokoro*, en el delta del Okavango) | En el regazo | Equipo mínimo, bolsa estanca, y quieto: la canoa vuelca con un movimiento brusco |
 
 **En todos:** cámara encendida con el tele montado y **siempre en el regazo**;
@@ -1548,7 +1548,7 @@ ajustes — está en [Safari a fondo](https://github.com/morandeirachema/a6700-n
 ## Y el Pixel, mientras tanto
 
 En el bolsillo, hace la foto *de alrededor* y el vídeo: el elefante junto al
-coche con el paisaje entero, el interior del coche a 0.5x, la gente, los
+coche con el paisaje entero, el interior del coche a 0,5x, la gente, los
 clips de 4K del recuerdo y el timelapse de la espera en la charca apoyado en
 el salpicadero. Lo que **no** le pidas: el animal lejano a 20x — ahí inventa
 detalle, y para eso está el tele ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
@@ -1566,7 +1566,7 @@ Sin animales salvajes cerca, el safari se entrena igual:
    (se amplía sola sobre el punto de enfoque). ¿Cuántas con el ojo nítido?
 3. **El mismo sujeto, dos encuadres**: el retrato apretado y el plano abierto
    con su entorno, sin cambiar de objetivo.
-4. **Desde un coche** parado, con el bean bag en la ventanilla: los patos de
+4. **Desde un coche** parado, con el *bean bag* en la ventanilla: los patos de
    un estanque o las palomas de una plaza.
 
 **Aprobado cuando** 15 de cada 20 ráfagas tienen el ojo nítido y cambias la
@@ -1599,7 +1599,7 @@ velocidad según el movimiento sin pensarlo.
 - El Pantanal y sus jaguares (National Geographic): <https://www.nationalgeographic.com/travel/article/pantanal-brazils-jaguar-country-in-photos>
 - Yala y los leopardos de Sri Lanka (Rough Guides): <https://www.roughguides.com/destinations/asia/sri-lanka/south/yala-national-park/wildlife-yala/>
 - Guía práctica para preparar un safari fotográfico: <https://photographylife.com/preparing-for-a-safari-trip-to-africa>
-- Help Guide oficial de la a6700 (menús y AF, en español): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (menús y AF, en español): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Sony E 70-350mm F4.5-6.3 G OSS (ficha oficial): <https://www.sony.es/lenses/products/sel70350g>
 
 ---
@@ -1896,7 +1896,7 @@ desde el que las aves no te ven. Hay dos clases:
 
 1. **Llega antes del amanecer** y no salgas hasta la hora pactada: abrir la
    puerta espanta a todo el mundo.
-2. **Apoya el objetivo**: en la ventana, sobre el bean bag o sobre el soporte
+2. **Apoya el objetivo**: en la ventana, sobre el *bean bag* o sobre el soporte
    del *hide*. Muchos *hides* tienen asiento y repisa; el trípode muchas veces
    no cabe.
 3. **Silencio**: obturador electrónico, el pitido del enfoque desactivado y
@@ -1915,7 +1915,7 @@ está a 2 m, se ve cada rama. Elige los *hides* y las perchas por el fondo.
 ## En el campo, sin *hide*
 
 - **El coche es un *hide***: muchas aves toleran un coche parado y huyen de
-  una persona a pie. Apaga el motor y apoya el objetivo en el bean bag de la
+  una persona a pie. Apaga el motor y apoya el objetivo en el *bean bag* de la
   ventanilla, igual que en un [safari](06-safari-diurno.md#el-vehículo-coche-cerrado-todoterreno-abierto-o-barca).
 - **A pie**, despacio y sin ir directo hacia el ave: de lado, parando a menudo.
   Si cambia de comportamiento (deja de comer, te mira, se agacha), estás
@@ -2034,13 +2034,13 @@ ajustes, y una de cada diez en vuelo.
 > 🔵 **Básico** → 🔴 avanzado al final · Da por sabido: nada: empieza desde cero · Te desbloquea: cielo con paisaje dentro, en tres noches de práctica.
 
 Esta guía te lleva **desde nunca haber fotografiado una estrella** hasta las
-dos fotos nocturnas grandes del viaje: la **postal** (la Vía Láctea o las
+dos fotos nocturnas grandes de un cielo oscuro: la **postal** (la Vía Láctea o las
 Nubes con un árbol, un molino o una roca en silueta) y los **círculos** (el
 cielo girando sobre ese objeto). Sin teoría: tres noches de práctica, cada
 una construida sobre la anterior. Las dos primeras puedes hacerlas en
 cualquier sitio oscuro cerca de casa; la tercera pide un rato largo.
 
-Una sola idea de contexto y ya está: las estrellas "se mueven" porque la
+Una sola idea de contexto y ya está: las estrellas «se mueven» porque la
 Tierra gira. Si la foto dura pocos segundos, salen como **puntos** (noches
 1 y 2); si encadenas fotos durante una hora o más, dibujan **arcos**
 (noche 3). Todo lo demás son recetas.
@@ -2070,7 +2070,7 @@ modo **MR2**, que ya lo guarda.
 
 ## Noche 1 — tu primera foto de estrellas (la base, completa)
 
-El objetivo de esta noche: UNA foto con las estrellas como puntos nítidos.
+El objetivo de esta noche: **una** foto con las estrellas como puntos nítidos.
 Nada más.
 
 **La receta de partida** — ponla tal cual:
@@ -2079,7 +2079,7 @@ Nada más.
 |---|---|---|
 | Modo | M (o el dial en **MR2**) | Dial superior |
 | Apertura | f/1.8 | La rueda de la cámara, como en cualquier objetivo |
-| Obturación | 20 segundos ("20"") | Gira una rueda y mira en pantalla que cambian los segundos |
+| Obturación | 20 segundos («20"») | Gira una rueda y mira en pantalla que cambian los segundos |
 | ISO | 1600 | Flecha derecha de la rueda de control (o menú Fn) |
 | Balance de blancos | K = 3900 | Menú → Balance de blancos → K |
 | Enfoque | Manual | Interruptor **AF/MF del objetivo en MF**, y el anillo en el paso 3 |
@@ -2091,7 +2091,7 @@ Nada más.
 2. **Apunta al cielo** y encuadra con **`Verificac. luminosa`**: pulsas su botón
    y la pantalla amplifica la escena — ves las estrellas y el horizonte de
    verdad, no una pantalla negra. (¿No lo configuraste? El truco clásico:
-   una **"foto sucia"** de 5 s a ISO 25600 — sale horrible, pero te enseña
+   una **«foto sucia»** de 5 s a ISO 25600 — sale horrible, pero te enseña
    el encuadre. Ajusta, repite, y devuelve el ISO a 1600.)
 3. **Enfoca a una estrella** (la parte delicada; 2 minutos):
    1. Activa la **lupa de enfoque** (`Amplific. enfoque`).
@@ -2099,10 +2099,10 @@ Nada más.
    3. Amplía hasta el aumento máximo.
    4. Gira el anillo de enfoque **despacio** hasta que la estrella sea el
       punto **más pequeño y fino posible**. Si se hincha, te pasaste:
-      vuelve. El **peaking** ayuda: la estrella "chispea" al clavar el foco.
+      vuelve. El **peaking** ayuda: la estrella «chispea» al clavar el foco.
    5. **Fija el anillo con la cinta.** No se toca más en toda la noche. (Es
       un anillo electrónico: la cinta evita el roce, pero el foco no queda
-      "bloqueado" — tras cambiar la batería, vuelve a mirarlo con la lupa.)
+      «bloqueado» — tras cambiar la batería, vuelve a mirarlo con la lupa.)
 4. **Dispara** (el temporizador de 2 s ya evita el meneo del dedo).
 5. **Mira el histograma**, no la foto — el de la **revisión** (▶ y **DISP**):
    el histograma en vivo no acumula los 20 s de exposición y aquí no vale
@@ -2171,14 +2171,14 @@ atrás o asume el tamaño.
 ### 4 · Expón igual — y deja la silueta negra
 
 Receta de la noche 1 tal cual. En noche sin luna **no hay luz para la
-tierra: el objeto sale negro y ESA es la estética** — no subas el ISO "para
-sacar el árbol", solo lavarías el cielo. Las 10 tomas para apilar, también
+tierra: el objeto sale negro, y esa es la estética** — no subas el ISO «para
+sacar el árbol», solo lavarías el cielo. Las 10 tomas para apilar, también
 igual (en Starry Landscape Stacker, pinta la máscara del cielo: apila las
 estrellas y deja quieto el suelo, sin emborronar tu objeto).
 
 ¿Y con algo de luna? Regalo: la luna ilumina la tierra gratis. Baja a ISO
-800–1600 y tendrás objeto CON volumen y estrellas — en el viaje, eso pasa
-solo los días 11–14.
+800–1600 y tendrás objeto **con** volumen y estrellas. Mira la fase de la luna
+de tus noches en PhotoPills o en Stellarium antes de salir.
 
 | Si la postal sale… | Toca… |
 |---|---|
@@ -2186,7 +2186,7 @@ solo los días 11–14.
 | Estrellas borrosas, objeto bien | Reenfocaste al objeto: enfoque a estrella otra vez |
 | Silueta con halo naranja | Farola detrás: muévete hasta cielo limpio |
 | Suelo emborronado al apilar | Repasa la máscara del cielo en Starry Landscape Stacker: el suelo tiene que quedar fuera |
-| El objeto "no se lee" | Mal elegido: perfil simple y suelto, decidido de día |
+| El objeto «no se lee» | Mal elegido: perfil simple y suelto, decidido de día |
 
 **Nivel extra, para cuando lo anterior aburra**: tierra con textura sin
 luna — o doble toma sin mover el trípode (una para el cielo con la receta
@@ -2210,7 +2210,7 @@ Todo gira alrededor de un punto fijo del cielo (el polo celeste), que está
 | Dónde | Hacia dónde miras | Altura del polo | Lo que lo marca |
 |---|---|---|---|
 | **España** (hemisferio norte) | Al **norte** | Unos 36–43° | La **Estrella Polar**, a menos de 1° del polo: fácil |
-| **Botswana, el Pantanal** (hemisferio sur) | Al **sur** | Unos 16–20°: **bajo**, cabe justo encima de tu objeto | Ninguna estrella brillante (no hay "Polar del sur"); las Nubes de Magallanes ayudan |
+| **Botswana, el Pantanal** (hemisferio sur) | Al **sur** | Unos 16–20°: **bajo**, cabe justo encima de tu objeto | Ninguna estrella brillante (no hay «Polar del sur»); las Nubes de Magallanes ayudan |
 | **Sri Lanka** (cerca del ecuador) | Al norte o al sur | Unos 6–10°, casi en el horizonte | Mirando al este o al oeste, los círculos se vuelven **rayas casi rectas** |
 
 Cuatro maneras de clavarlo, de la más fácil a la más fiable: te basta con una,
@@ -2220,7 +2220,7 @@ ojos y la cámara:
 
 1. **Con el móvil, realidad aumentada** (lo más fácil): abre PhotoPills →
    Noche → RA, apunta al cielo y aparece dibujado el polo celeste; en
-   Stellarium busca la **Polar** (norte) o **"Sigma Octantis"** (σ Oct, sur:
+   Stellarium busca la **Polar** (norte) o **«Sigma Octantis»** (σ Oct, sur:
    a ~1° del polo y tan débil que no la verás, pero la app te enseña dónde
    está) y colócala en el centro de la pantalla. Calibra la brújula haciendo
    ochos con el móvil, **lejos de la chapa del coche y del trípode**, y luego
@@ -2239,7 +2239,7 @@ ojos y la cámara:
    ancho: en el hemisferio sur y cerca del ecuador, **el polo cae dentro sí o
    sí**. Aún no has apretado ningún botón y ya lo tienes.
 3. **Con las estrellas**: en el **norte**, sigue las dos estrellas del borde
-   del "cazo" de la Osa Mayor: apuntan a la Polar, a unas cinco veces su
+   del «cazo» de la Osa Mayor: apuntan a la Polar, a unas cinco veces su
    separación. En el **sur**, las dos **Nubes de Magallanes** (dos manchas
    lechosas, imposibles de confundir sin luna) forman con el polo un
    **triángulo casi equilátero**, y el polo es el vértice **vacío y oscuro**.
@@ -2301,15 +2301,15 @@ Y la dirección decide el dibujo:
 | Si los círculos salen… | Causa | Toca… |
 |---|---|---|
 | Arcos a rayitas con huecos | NR larga exposición ON o intervalo largo | NR OFF · intervalo 31 s · `Gap filling` |
-| La serie muere a mitad | Batería o tarjeta | Batería llena SIEMPRE; tarjeta con hueco de sobra |
+| La serie muere a mitad | Batería o tarjeta | Batería llena **siempre**; tarjeta con hueco de sobra |
 | Objeto quemado de naranja | Una farola, hora y media pintándolo | El vistazo de la toma 5; o asume y pasa a B/N |
-| Remolino descentrado | El polo no estaba donde creías | Los 4 minutos de la **prueba de giro** (o la RA de PhotoPills) ANTES de encuadrar |
-| Sin cobertura, la RA "no va" o apunta raro | No es la red (la RA no la usa): brújula descalibrada o GPS sin fijar | Ochos con el móvil lejos del coche; móvil a cielo abierto 1–2 min. Y sin móvil: dos puños + prueba de giro |
+| Remolino descentrado | El polo no estaba donde creías | Los 4 minutos de la **prueba de giro** (o la RA de PhotoPills) **antes** de encuadrar |
+| Sin cobertura, la RA «no va» o apunta raro | No es la red (la RA no la usa): brújula descalibrada o GPS sin fijar | Ochos con el móvil lejos del coche; móvil a cielo abierto 1–2 min. Y sin móvil: dos puños + prueba de giro |
 | El polo se queda fuera por arriba | Cámara demasiado inclinada al suelo, o mucho tele | Horizonte en el tercio bajo con la cámara nivelada; a 11 mm entra seguro |
 | Arcos pobres | Serie corta | Más tomas, no más ISO |
 | Una raya recta cruza | Satélite (se clona) o un bólido (¡se enmarca!) | — |
 
-## En el viaje: las dos en la misma noche
+## De viaje: las dos en la misma noche
 
 En una noche buena caben ambas sin conflicto: **la postal primero**, en la
 primera hora oscura, y luego recolocas el trípode hacia el polo, lanzas la
@@ -2363,7 +2363,7 @@ sitio y tu fecha).
 | El objeto tapa las Nubes o el núcleo | Lo elegiste de noche: vuelve de día, decide el sitio con PhotoPills (RA) y marca el punto en el suelo |
 | Los círculos salen a rayitas con huecos | `RR exposic. larga` en Activar, o intervalo mayor que exposición + 1 s: 30 s y 31 s |
 | Los círculos no giran alrededor de nada (arcos sueltos) | El polo quedó fuera del encuadre: ~19° sobre el horizonte sur; el triángulo de las Nubes te lo señala |
-| La serie se cortó a los 40 minutos | Batería: la original (no la compatible) para la noche, y cargada del todo; en frío, un power bank por USB-C |
+| La serie se cortó a los 40 minutos | Batería: la original (no la compatible) para la noche, y cargada del todo; en frío, un *power bank* por USB-C |
 | Las estrellas de las últimas tomas salen gordas | Rocío en la lente al bajar la temperatura: mira el frontal cada 20 tomas y sécalo a toques; con humedad, tapa entre series |
 | El light painting quema la roca | Demasiada potencia o demasiado cerca: frontal al mínimo, desde más lejos, y un barrido de 1 s en vez de 2 |
 | La panorámica de la banda no cose | Cambió algo entre tomas (ISO, enfoque, el zoom) o solapaste menos de un tercio: todo fijo, gira solo el cabezal, solapa un tercio |
@@ -2378,7 +2378,7 @@ sitio y tu fecha).
 - **20 s y no más.** La Tierra gira: con el 11 mm, la regla NPF da unos 16 s
   antes de que las estrellas se alarguen al 100 %, y la del 500, 30 s a tamaño
   pantalla. 20 s es el término medio, y 15 s si ves rayitas ([§9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)).
-- **El histograma separado de la izquierda.** De noche no hay "derecha" a la
+- **El histograma separado de la izquierda.** De noche no hay «derecha» a la
   que exponer, pero tampoco puedes quedarte corto: las exposiciones largas de
   tu último viaje tienen un brillo mediano de 28 sobre 255, y en JPEG lo que falta no
   se recupera ([§2](../conceptos/09-por-que-funciona.md#2--exponer-a-la-derecha-y-por-qué-el-histograma-manda)).
@@ -2390,8 +2390,8 @@ sitio y tu fecha).
 - Lonely Speck (nightscapes: cielo + tierra, en inglés): <https://www.lonelyspeck.com/>
 - Guía de Vía Láctea con paisaje en español (Capture the Atlas): <https://capturetheatlas.com/es/como-fotografiar-la-via-lactea/>
 - StarStaX: <https://starstax.net/> · Starry Landscape Stacker (macOS): <https://sites.google.com/site/starrylandscapestacker/home> · Siril (gratis): <https://siril.org/> · Sequator (solo Windows): <https://sites.google.com/view/sequator/>
-- PhotoPills (AR y planificador): <https://www.photopills.com/> · "3 tips to use PhotoPills offline" (la RA y los cálculos funcionan sin red): <https://www.photopills.com/videos/3-tips-to-use-photopills-offline-photopills-tip-7> · Stellarium: <https://stellarium.org/>
-- Sony, Help Guide ILCE-6700 — disparo Bulb y "BULB Timer Settings" (2–900 s; no disponible con obturador electrónico): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0302C_bulb.html> · <https://helpguide.sony.net/ilc/2320/v1/en/contents/211h_bulb_timer.html>
+- PhotoPills (AR y planificador): <https://www.photopills.com/> · «3 tips to use PhotoPills offline» (la RA y los cálculos funcionan sin red): <https://www.photopills.com/videos/3-tips-to-use-photopills-offline-photopills-tip-7> · Stellarium: <https://stellarium.org/>
+- Sony, Guía de ayuda de la ILCE-6700 (en inglés) — disparo `BULB` y `Aj. temporiz. BULB` (*BULB Timer Settings*; 2–900 s, no disponible con obturador electrónico): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0302C_bulb.html> · <https://helpguide.sony.net/ilc/2320/v1/en/contents/211h_bulb_timer.html>
 - Declinación magnética de cualquier sitio: <https://www.magnetic-declination.com/>
 
 ---
@@ -2422,7 +2422,7 @@ te dice cuál te queda más cerca.
 | Parámetro | Valor de partida |
 |---|---|
 | Modo | M (o directamente **MR2**, [capítulo 4](04-configuracion-basica.md)) |
-| Apertura | **f/1.8** — la máxima del 11 mm, y se pone con la rueda de la cámara como en cualquier objetivo (si las estrellas de las esquinas salen con "alitas", cierra a f/2.8) |
+| Apertura | **f/1.8** — la máxima del 11 mm, y se pone con la rueda de la cámara como en cualquier objetivo (si las estrellas de las esquinas salen con «alitas», cierra a f/2.8) |
 | Obturación | 20 s con el 11 mm (16,5 mm eq) |
 | ISO | 1600; sube a 3200 si queda oscura (mira el histograma: la montaña no debe estar pegada al borde izquierdo) |
 | Balance de blancos | 3900 K (elige el modo **K** dentro del menú de balance de blancos y ajusta ahí el número) |
@@ -2436,7 +2436,7 @@ te dice cuál te queda más cerca.
 > Cada ajuste con su **ruta de menú**, en
 > [la referencia de ajustes](19-ajustes-a6700.md#c2-astro-la-receta-de-mr2).
 
-## Antes de salir (checklist)
+## Antes de salir: la lista
 
 - [ ] Noche cercana a **luna nueva** (PhotoPills: <https://www.photopills.com/>).
 - [ ] Batería llena + repuesto en el bolsillo (una noche larga de series se la come).
@@ -2457,7 +2457,7 @@ te dice cuál te queda más cerca.
    no funciona) — la
    pantalla amplifica el live view y la Vía Láctea aparece dibujada; encuadras
    mirando el cielo real, no a ciegas. (El truco alternativo de siempre, por
-   si algún día no lo tienes configurado: una foto de reconocimiento "sucia"
+   si algún día no lo tienes configurado: una foto de reconocimiento «sucia»
    de 5 s a ISO 25600 — sale horrible, pero enseña el encuadre en 5 segundos.)
 
    En luna nueva prueba también el encuadre **vertical**: el núcleo de la Vía
@@ -2470,10 +2470,10 @@ te dice cuál te queda más cerca.
    3. Amplía al máximo aumento.
    4. Gira el anillo de enfoque despacio hasta que la estrella sea el punto
       **más pequeño y fino posible** (si se hincha, te has pasado). El
-      **peaking** te lo confirma: la estrella "chispea" cuando está clavada.
+      **peaking** te lo confirma: la estrella «chispea» cuando está clavada.
    5. Fija el anillo con cinta. No lo toques más en toda la noche. (El
       anillo del 11 mm es **electrónico**: la cinta evita el roce, pero el
-      foco no queda "bloqueado" — tras cambiar la batería o si la cámara se
+      foco no queda «bloqueado» — tras cambiar la batería o si la cámara se
       apagó sola, gasta 5 segundos en comprobarlo con la lupa.)
 5. **Foto de prueba** con la receta rápida y temporizador de 2 s.
 6. **Corrige mirando el histograma de la foto hecha** (botón ▶): de noche la
@@ -2497,11 +2497,11 @@ te dice cuál te queda más cerca.
 | Problema | Solución |
 |---|---|
 | Muy oscura | Sube ISO un paso (1600 → 3200). No alargues los segundos más allá del límite de trazas |
-| Estrellas alargadas (trazas) | Baja los segundos: 20 → 15 → 13 (calculadora "Spot Stars" de PhotoPills: con el 11 mm en APS-C, ~20 s es el punto práctico — y hasta 25 s si el encuadre no es exigente) |
+| Estrellas alargadas (trazas) | Baja los segundos: 20 → 15 → 13 (calculadora «Spot Stars» de PhotoPills: con el 11 mm en APS-C, ~20 s es el punto práctico — y hasta 25 s si el encuadre no es exigente) |
 | Estrellas gordas o borrosas | Enfoque mal: repite el paso 4. No es el ISO ni los segundos |
 | Todo movido | Trípode vibrando: viento, correa colgando o tocaste la cámara — temporizador 2 s siempre; con el obturador electrónico la cámara ya no aporta ni una vibración propia |
 | Cielo naranja/verde raro | Balance de blancos a 3900 K (en RAW se corrige después sin pérdida) |
-| Esquinas con estrellas "estiradas" | Coma del objetivo, no eres tú. Cierra de f/1.8 a f/2.8 si molesta mucho (pierdes algo más de un paso: compensa con ISO 3200 y acepta la foto un poco más oscura, o ISO 4000) |
+| Esquinas con estrellas «estiradas» | Coma del objetivo, no eres tú. Cierra de f/1.8 a f/2.8 si molesta mucho (pierdes algo más de un paso: compensa con ISO 3200 y acepta la foto un poco más oscura, o ISO 4000) |
 | Puntos rojos/calientes en exposiciones largas | Píxeles calientes: normales en cualquier exposición larga. El apilado y el NR por IA los eliminan solos |
 
 La versión a fondo de las dos fotos con primer plano — la postal (cielo
@@ -2519,7 +2519,7 @@ para un novato: círculos de estrellas girando sobre el paisaje.
    a tu latitud: unos 20° en Botswana, unos 40° en España. Cuanto más bajo,
    más fácil meter un árbol o una silueta en el mismo encuadre. Para clavarlo: brújula del móvil hacia el polo y
    **un puño por cada 10° de latitud** con el brazo estirado por encima del horizonte (~10° cada
-   uno), o la realidad aumentada de PhotoPills (modo "Noche"). Con la
+   uno), o la realidad aumentada de PhotoPills (modo «Noche»). Con la
    cámara nivelada y el horizonte en el tercio bajo, el 11 mm abarca 71° de
    alto: el polo entra seguro. Las cuatro formas de encontrarlo — incluida
    la **prueba de giro** de 4 minutos con `Aj. temporiz. BULB` — están en
@@ -2602,7 +2602,7 @@ planificador sobre mapa.
 3. Ejecuta la receta y el enfoque a estrella de este capítulo, y las **10
    tomas para apilar** — con cielo de luna nueva es cuando el apilado más luce.
 4. Si el resplandor de las farolas mancha el cielo bajo, encuadra más alto o
-   inclúyelo asumido como "amanecer falso" naranja en el horizonte; al
+   inclúyelo asumido como «amanecer falso» naranja en el horizonte; al
    apilar, la extracción de fondo (*Background extraction*) de Siril
    ([edición](../retoques/09-noche.md#apilar-una-serie-fuera-de-luminar)) suaviza el degradado.
 5. Remata la noche en el mirador de la charca ([capítulo 7](07-fauna-de-noche.md)):
@@ -2610,7 +2610,7 @@ planificador sobre mapa.
 
 ## Elegir el sitio
 
-- **Lejos de las luces**: el mapa de contaminación lumínica, y en el viaje,
+- **Lejos de las luces**: el mapa de contaminación lumínica y, en un campamento,
   el rincón del campamento más alejado de las farolas.
 - **Con algo que contar**: un árbol, una roca o una construcción con perfil
   claro hacia donde estará la Vía Láctea o el polo, elegido **de día**.
@@ -2630,7 +2630,7 @@ planificador sobre mapa.
 Apoyado en una piedra o en un mini trípode, apuntando a **otra** parte del
 cielo, hace su foto astro de cuatro minutos y te deja además un
 mini-timelapse — sin que lo mires y sin robarte un solo ajuste de la Sony.
-Es la vía de "pon y olvida", y su receta completa está en
+Es la vía de «pon y olvida», y su receta completa está en
 [la guía del Pixel](../manejo-pixel-10-pro/README.md).
 
 ## Ejercicio (dos noches, aunque tu cielo sea malo)
@@ -2639,19 +2639,19 @@ No hace falta un cielo oscuro para entrenar lo que de verdad falla: el
 enfoque y el manejo a tientas.
 
 1. **La noche del enfoque** (basta un balcón). Monta el trípode, MR2, y
-   enfoca a la estrella más brillante con lupa + peaking hasta que sea un
+   enfoca a la estrella más brillante con lupa + *peaking* hasta que sea un
    punto. Cinta en el anillo. Repítelo **cinco veces** desenfocando entre
    medias, con el cronómetro: el objetivo es bajar de dos minutos.
 2. **La noche a oscuras.** Sin mirar la cámara: enciende, gira a MR2, activa
    `Verificac. luminosa`, dispara con temporizador y revisa el histograma. Todo
-   con frontal roja. En el viaje lo harás medio dormido y con frío.
+   con frontal roja. De viaje lo harás medio dormido y con frío.
 3. **Y una serie de verdad**: 60 tomas de 30 s con el intervalómetro
    apuntando a cualquier sitio, y apílalas en StarStaX. Aunque salgan cuatro
    estrellas, habrás hecho el flujo completo una vez.
 
 ## Por qué funciona
 
-- **f/1.8, o f/2.2–2.8 si hay "alitas".** Cada tercio de paso es luz, pero
+- **f/1.8, o f/2.2–2.8 si hay «alitas».** Cada tercio de paso es luz, pero
   las esquinas del 11 mm sufren primero (coma). Cerrar un poco y subir un paso
   de ISO suele salir a cuenta ([por qué funciona §8](../conceptos/09-por-que-funciona.md#8--los-objetivos-sin-marketing)).
 - **20 s, ISO 1600–3200.** El tiempo lo limita el giro de la Tierra (unos 16 s
@@ -2673,9 +2673,9 @@ enfoque y el manejo a tientas.
 
 - Lonely Speck, práctica de astrofotografía: <https://www.lonelyspeck.com/>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
-- Review del Sony E 11mm F1.8, con su comportamiento en las esquinas (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/>
+- Análisis del Sony E 11mm F1.8, con su comportamiento en las esquinas (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/>
 - Guía práctica de Vía Láctea en español: <https://capturetheatlas.com/es/como-fotografiar-la-via-lactea/>
-- Help Guide oficial de la a6700: <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700: <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Fundación Starlight (cielos oscuros protegidos en España): <https://fundacionstarlight.org/>
 - Mapa de contaminación lumínica: <https://www.lightpollutionmap.info/>
 
@@ -2721,7 +2721,7 @@ ruido** (apilando unas pocas).
   quedan en la pantalla de toma. Tiene que ser mayor que las que vas a hacer.
 - **Frontal de luz roja** y **cinta** para fijar el anillo de enfoque.
 - **Opcional, en noches húmedas**: una **banda calefactora antirrocío USB**
-  (15–25 €) alrededor del objetivo, alimentada por el mismo power bank (si
+  (15–25 €) alrededor del objetivo, alimentada por el mismo *power bank* (si
   tiene dos salidas). Si no, el rocío empaña el cristal a mitad de serie.
 
 ## La cuenta antes de salir
@@ -2749,10 +2749,10 @@ para que quepan las estrellas como puntos y el intervalo de 17 s.
 |---|---|---|
 | Modo | **MR2** en el dial, y luego M | Dial superior |
 | Obturación | **15 s** (MR2 trae 20 s) | Rueda delantera |
-| Apertura | **f/1.8** (si las estrellas de las esquinas salen con "alitas", f/2.8: [capítulo 5](05-enfocar-el-11mm.md)) | Rueda trasera |
+| Apertura | **f/1.8** (si las estrellas de las esquinas salen con «alitas», f/2.8: [capítulo 5](05-enfocar-el-11mm.md)) | Rueda trasera |
 | ISO | **1600**; **3200** sin luna y lejos de luces | Derecha de la rueda de control |
 | Balance de blancos | K = **3900** (MR2) | Ya guardado |
-| Enfoque | Manual, a una estrella con lupa y peaking, y **cinta** | [Capítulo 5](05-enfocar-el-11mm.md) |
+| Enfoque | Manual, a una estrella con lupa y *peaking*, y **cinta** | [Capítulo 5](05-enfocar-el-11mm.md) |
 | `RR exposic. larga` | **Desactivar** (ya está así en la configuración básica) | `Toma → [Calid. img/grab.]` |
 | Formato | **RAW** | Compruébalo después de cargar MR2 |
 
@@ -2819,7 +2819,7 @@ foto a foto, con tres piezas:
 | ISO | **ISO AUTO**, mínimo **100** · máximo **3200** (`Exposición/color → [Exposición] → [ISO]`, derecha sobre ISO AUTO) | 3200 es el techo de la receta de astro |
 | `ISO AUTO VO mín.` | **15"** (`Exposición/color → [Exposición] → [ISO AUTO VO mín.]`) | Primero alarga la velocidad; después, el ISO |
 | `Compensar exp.` | **−0,7** | Si no, la cámara aclara el crepúsculo hasta que parece de día. Te has pasado si la puesta sale apagada y oscura |
-| Balance de blancos | **Fijo: Luz de día (5200 K)**. Nunca AWB | Con AWB el color salta de una foto a otra. El azul de la noche es real: déjalo |
+| Balance de blancos | **Fijo: Luz de día (≈ 5200 K)**. Nunca AWB | Con AWB el color salta de una foto a otra. El azul de la noche es real: déjalo |
 | Enfoque | Con luz, **AF a un punto lejano** (el horizonte, un monte), pasa a **MF** y pon la cinta | De noche ya no podrás enfocar a una estrella sin mover nada |
 | Obturador de la serie | `Tipo obturad. interv.` → `Obturad. electr.` | Llega a 1/8000 s, que necesitas al principio a f/2 |
 
@@ -3235,7 +3235,7 @@ exactos. Las dos se hacen con los dos objetivos que son tuyos, el **Viltrox
 |---|---|---|---|
 | **Viltrox 25 mm F1.7** | 37,5 mm | **El principal.** Se parece a lo que ve tu ojo atento: la escena entera con la gente a 2–5 m, el retrato con su entorno | Fachadas desde enfrente, detalles, una calle con perspectiva sin deformar |
 | **Sony E 11 mm F1.8** | 16,5 mm | **Dentro de la escena**: mercados, multitudes, a 1–2 m de la gente. Deforma lo que queda en los bordes | El edificio entero desde cerca, interiores, contrapicados, el cielo entero |
-| 70-350 (**prestado**) | 105–525 mm | Desde lejos, sin que nadie te vea: capas de gente y carteles comprimidas | Cornisas, ventanas, patrones; fachadas "aplastadas" desde lejos |
+| 70-350 (**prestado**) | 105–525 mm | Desde lejos, sin que nadie te vea: capas de gente y carteles comprimidas | Cornisas, ventanas, patrones; fachadas «aplastadas» desde lejos |
 
 **La recomendación:** sal con el **25 mm montado** y el 11 mm en la bolsa. El
 25 mm obliga a acercarse lo justo, no deforma a nadie y es el más luminoso
@@ -3393,8 +3393,8 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 ### Las verticales: por qué se caen y cómo evitarlo
 
 Si **inclinas la cámara hacia arriba** para que quepa la torre, sus aristas,
-que en la realidad son paralelas, se juntan hacia arriba: el edificio "se cae
-hacia atrás". **No es culpa del objetivo**, es la perspectiva de mirar hacia
+que en la realidad son paralelas, se juntan hacia arriba: el edificio «se cae
+hacia atrás». **No es culpa del objetivo**, es la perspectiva de mirar hacia
 arriba. Cuatro soluciones, de mejor a peor:
 
 1. **Cámara a nivel y más atrás.** Con el nivel de la pantalla en cero, las
@@ -3462,7 +3462,7 @@ sobre el mapa.
 
 | Problema | Solución |
 |---|---|
-| El edificio "se cae hacia atrás" | Cámara a nivel y más atrás; o súbete; o corrige con **Vertical** dejando margen |
+| El edificio «se cae hacia atrás» | Cámara a nivel y más atrás; o súbete; o corrige con **Vertical** dejando margen |
 | La simetría parece torcida | Estás fuera del eje o la cámara no está a nivel en los dos sentidos |
 | El cielo quemado y la fachada bien | Compensa a −0,7 o haz un horquillado de 3 fotos |
 | La fachada plana, sin volumen | Luz de frente: vuelve cuando el sol la roce de lado |
@@ -3636,7 +3636,7 @@ objeto y más lejos están las luces, más grandes los círculos.
 
 **Variante:** recorta una forma pequeña (un corazón, una estrella de 1 cm)
 en el centro de un círculo de cartulina negra y ponlo delante del objetivo.
-El bokeh toma esa forma.
+El *bokeh* toma esa forma.
 
 **Entrenas:** la profundidad de campo y la distancia entre el sujeto y el
 fondo ([conceptos, óptica](../conceptos/05-optica.md)).
@@ -3667,14 +3667,14 @@ anticipado. Y el precio de la velocidad: más ISO, más ruido.
 llover) y, detrás, a medio metro, algo de color (una flor, una pantalla).
 
 **Ajustes:** A · f/4 · ISO AUTO · MF con lupa (`Amplific. enfoque`, C3) y
-peaking.
+*peaking*.
 
 **Cómo:** cada gota funciona como una lente: dentro se ve la imagen de
 detrás, **del revés**. Con el Viltrox, a 0,3 m, solo llegas a gotas grandes;
 con el 70-350 a 350 mm (si lo tienes), mucho más cerca. Enfoca **a la gota**,
 no al fondo.
 
-**Entrenas:** el enfoque fino con lupa y peaking ([capítulo 5](05-enfocar-el-11mm.md)).
+**Entrenas:** el enfoque fino con lupa y *peaking* ([capítulo 5](05-enfocar-el-11mm.md)).
 
 **Aprobado cuando** hay una gota nítida con la imagen dentro.
 
@@ -3856,28 +3856,30 @@ Para la **composición** fuera de casa, el complemento es el
 
 *Parte III · Equipo y objetivos*
 
-# 15. Equipo y accesorios para la a6700 (enfoque budget)
+# 15. Equipo y accesorios para la a6700 — con presupuesto ajustado
 
 > 🔵 **Básico** · Da por sabido: nada · Te desbloquea: saber qué comprar, qué no, y por qué.
 
-El kit del primer viaje (Namibia, noviembre de 2026): se empezó casi de cero y el kit son
-**dos compras y un préstamo** — el cuerpo y el gran angular de astro y
-paisaje, comprados, y el tele de fauna, prestado — elegidos para cubrir safari, charcas nocturnas y cielo con el
-mínimo dinero razonable. La cuarta cámara-que-ya-tienes, el **Pixel 10 Pro**,
-cubre el hueco de en medio
-([su guía](../manejo-pixel-10-pro/README.md)). Ventaja de la montura E de Sony: es la
+El kit del primer viaje (Namibia, noviembre de 2026) se montó casi de cero con
+**dos compras y un préstamo**: el cuerpo y el gran angular de astro y
+paisaje, comprados, y el tele de fauna, prestado. Se eligieron para cubrir
+safari, charcas nocturnas y cielo con el mínimo dinero razonable. El
+**Pixel 10 Pro**, que ya tenías, cubre el hueco de en medio
+([su guía](../manejo-pixel-10-pro/README.md)), y el **Viltrox 25 mm** tiene
+[su capítulo](16-viltrox-25mm.md). Ventaja de la montura E de Sony: es la
 que más fabricantes terceros tiene (Sigma, Tamron, Samyang, Viltrox…) y un
 mercado de segunda mano enorme (<https://www.mpb.com/>), donde casi todo baja
 un 20–40 %.
 
-**El kit del viaje, en una línea**: a6700 (~1.000–1.500 €) + 11mm F1.8
+**El kit del primer viaje, en una línea**: a6700 (~1.000–1.500 €) + 11mm F1.8
 (~400–600 €) + 70-350 G OSS (~850–900 €) ≈ **2.250–3.000 € nuevo** (precios orientativos de noviembre de 2026), o unos
 1.800–2.100 € comprando las dos ópticas de segunda mano en mpb.
 
-> **Estado a 25 de octubre de 2026**: el cuerpo, el **11 mm**, el **70-350**
+> **Estado del kit el 25 de octubre de 2026**, antes del primer viaje (si ha
+> cambiado, apúntalo en [PENDIENTES § 5](../PENDIENTES.md#5--datos-y-decisiones)): el cuerpo, el **11 mm**, el **70-350**
 > (prestado, ya probado, con fechas, seguro y firmware hablados con su
-> dueño; viaja **sin filtro**), el trípode, el bean bag, el frontal, el
-> power bank, las **dos tarjetas V60 de 128 GB**, el lector UHS-II, el
+> dueño; viaja **sin filtro**), el trípode, el *bean bag*, el frontal, el
+> *power bank*, las **dos tarjetas V60 de 128 GB**, el lector UHS-II, el
 > **MacBook Neo** que hace las copias, el SSD de 500 GB (opcional), las tres
 > baterías con su cargador, el kit de limpieza, los adaptadores tipo M y la
 > cinta ya están en casa. **No queda nada imprescindible por comprar**: el
@@ -3906,17 +3908,17 @@ esta y no otra:
   estabiliza también el 11 mm, que no lleva estabilizador propio.
 - **Intervalómetro integrado**: los timelapses y star trails del
   [capítulo 10](10-astrofotografia.md) sin comprar ni un cable.
-- **26 Mpx APS-C**: margen de recorte en edición, y su recorte 1.5x
+- **26 Mpx APS-C**: margen de recorte en edición, y su recorte 1,5x
   multiplica el alcance aparente de cualquier tele.
 
 Dos peculiaridades que se asumen (y que esta guía ya tiene en cuenta):
 
 - **Una sola ranura de tarjeta** (SD UHS-II): no hay copia automática en
-  segunda tarjeta. La segunda copia del viaje es el **volcado nocturno al
+  segunda tarjeta. La segunda copia, de viaje, es el **volcado nocturno al
   Mac** ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) — con esta cámara no es
   opcional.
 - **La caja no trae cargador**: la batería se carga por USB-C en la propia
-  cámara. Funciona (y un power bank la revive en el campo), y el cargador doble
+  cámara. Funciona (y un *power bank* la revive en el campo), y el cargador doble
   aparte ya está resuelto: cargar dos baterías mientras la cámara sigue
   contigo lo vale.
 
@@ -3935,7 +3937,7 @@ mpb — es el gran angular nativo de la casa para APS-C
   la cámara, el EXIF sale completo, las correcciones de distorsión y viñeteo
   se aplican solas y el IBIS sabe la focal sin que se la digas. Lleva
   **interruptor AF/MF** y **botón de retención de foco** en el barrilete.
-  Para astro seguirás enfocando a mano (lupa + peaking), pero de día enfoca
+  Para astro seguirás enfocando a mano (lupa + *peaking*), pero de día enfoca
   solo, y eso lo convierte también en el objetivo de paisaje y de
   interiores.
 - **181 g** y rosca de filtro de **55 mm** (ojo: el tele es de 67 — abajo,
@@ -3957,7 +3959,7 @@ solo.
 |---|---|---|
 | **Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G)** ⭐ | ~850–900 € nuevo (550–650 € en ofertas puntuales) / ~450–520 € usado | **105–525 mm equivalentes en 625 g**: el alcance del safari en un objetivo que se levanta con una mano. Serie G (óptica buena de verdad), motor lineal XD rápido y silencioso, estabilizador OSS, bloqueo de zoom y botón de retención de foco. <https://www.sony.es/lenses/products/sel70350g> |
 | Sony FE 70-300mm G | ~900–1.100 € | Full frame (105–450 eq en esta cámara): más caro, más pesado y con menos alcance. Aquí no compensa |
-| Sigma 150-600mm DG DN OS Sports (E) | ~1.300–1.500 € / menos usado | 600 mm reales (900 eq): mucho más alcance, pero 2,1 kg — pide bean bag para todo. <https://www.sigma-global.com/> |
+| Sigma 150-600mm DG DN OS Sports (E) | ~1.300–1.500 € / menos usado | 600 mm reales (900 eq): mucho más alcance, pero 2,1 kg — pide *bean bag* para todo. <https://www.sigma-global.com/> |
 | Sony FE 200-600mm G | ~1.900 € | El AF de referencia y zoom interno, pero 2,1 kg y fuera de presupuesto |
 | Tamron 150-500mm f/5-6.7 Di III VC VXD | ~1.100–1.400 € | Alternativa intermedia, 1,7 kg. <https://www.tamron.eu/> |
 
@@ -3965,8 +3967,8 @@ solo.
 retrato apretado de casi todo lo que se acerca a una charca o a una orilla; pesa **625 g**
 —un tercio de lo que pesa un 150-600— y eso cambia el safari entero: se
 levanta con una mano en los cuatro segundos que dura un leopardo, aunque el
-bean bag siga siendo el soporte serio. Su extremo corto de 105 mm eq da el
-"animal en su paisaje" **sin cambiar de objetivo**, que con el polvo de
+*bean bag* siga siendo el soporte serio. Su extremo corto de 105 mm eq da el
+«animal en su paisaje» **sin cambiar de objetivo**, que con el polvo de
 las pistas y una sola bolsa vale oro.
 
 **Dos limitaciones a tener en cuenta**:
@@ -3974,7 +3976,7 @@ las pistas y una sola bolsa vale oro.
 - **f/6.3 en el extremo largo** es lento para la charca nocturna: allí
   trabajarás a ISO 6400–12800 y salvarás las fotos con reducción de ruido
   por IA (ver [capítulo 7](07-fauna-de-noche.md)). La alternativa
-  luminosa (un 70-200 f/2.8) se sale de presupuesto; el enfoque budget es
+  luminosa (un 70-200 f/2.8) se sale de presupuesto; la opción económica es
   asumir el ISO alto. Consuelo real: por debajo de **200 mm** abre a f/5.6 y
   por debajo de 114 mm a f/5 — encuadrar un poco más ancho es luz gratis.
 - **Empieza en 70 mm** (105 eq): entre el 11 mm y el tele queda un hueco que
@@ -3985,7 +3987,7 @@ las pistas y una sola bolsa vale oro.
 
 Y algo que **no** tiene: modo macro. Su ampliación máxima es 0,23x a 350 mm
 — vale para texturas y flores grandes, no para insectos; el macro de verdad
-de este viaje lo hace el móvil, que enfoca a 3 cm
+lo hace el móvil, que enfoca a 3 cm
 ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
 
 ## Accesorios
@@ -4001,7 +4003,7 @@ La etiqueta **V** es la velocidad de **escritura sostenida** garantizada
 (V30 = 30 MB/s, V60 = 60, V90 = 90). Y el detalle que casi nadie explica: en
 la práctica **casi todas las V30 del mercado son UHS-I** (bus limitado a ~104 MB/s) y
 **las V60 y V90 son UHS-II** (bus de hasta 312 MB/s). La a6700 es UHS-II, así
-que la pregunta real no es "¿V30 o V60?" sino "¿UHS-I o UHS-II?".
+que la pregunta real no es «¿V30 o V60?» sino «¿UHS-I o UHS-II?».
 
 **Cómo saber qué tarjeta tienes en la mano** (vale para las que ya tengas por
 casa): dale la vuelta y **cuenta las filas de contactos dorados**. Dos filas =
@@ -4023,7 +4025,7 @@ existe el búfer, y lo que decide la tarjeta es **cuánto tarda en vaciarlo**:
 Y un dato de la propia cámara que conviene tener en la cabeza: el búfer son
 unas **1.000 fotos en JPEG, 59 en RAW comprimido y solo 23 en RAW comprimido
 sin pérdida** — que es el formato que usa este repo. **23 fotos son unos dos
-segundos** (en RAW sin pérdida la ráfaga va a ~10 fps). O sea: la regla de "ráfagas de 1–2 segundos" no es
+segundos** (en RAW sin pérdida la ráfaga va a ~10 fps). O sea: la regla de «ráfagas de 1–2 segundos» no es
 estilística, es que **el búfer se llena justo ahí**.
 
 **La decisión**: el escenario que lo paga es la charca. Los rinocerontes
@@ -4038,12 +4040,12 @@ frenan.
   viaje entero dos veces), un **lector de tarjetas UHS-II USB-C** (25–40 €:
   uno UHS-I barato es 3–4 veces más lento y alarga el volcado de cada noche)
   y, **opcional y recomendado**, un **SSD portátil USB-C** — el de 500 GB que
-  ya tienes da dos copias de todo el viaje (si comprases uno: Samsung T7 o
+  ya tienes da dos copias de todo un viaje (si comprases uno: Samsung T7 o
   SanDisk Extreme de 1 TB, 90–150 €). La cuenta en fotos y el paso a paso,
   en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
 - **2 baterías NP-FZ100 extra** (originales de segunda mano o compatibles de
   marca conocida) + **cargador doble por USB (~30–40 €)**: la caja no trae
-  cargador. La cámara carga por USB-C — un power bank la revive en el campo
+  cargador. La cámara carga por USB-C — un *power bank* la revive en el campo
   — pero el cargador doble deja las tres baterías listas cada noche sin
   secuestrar la cámara.
 - **Adaptadores de enchufe del destino + una regleta europea pequeña**:
@@ -4055,17 +4057,17 @@ frenan.
 - **Trípode**: uno de viaje estable es suficiente (K&F Concept, Manfrotto
   Element, ~100–150 €). Imprescindible para astro y charca nocturna.
 - **Bean bag — qué es**: un saco de tela con cremallera relleno de legumbres
-  o arroz (piensa en un cojín pequeño y denso, tipo saco de "peluche pesado").
+  o arroz (piensa en un cojín pequeño y denso, tipo saco de «peluche pesado»).
   Se pone **a caballo sobre la ventanilla medio subida** y el objetivo se
   apoya encima: el relleno se moldea a la forma del tele, absorbe la
   vibración y da una estabilidad que un trípode no puede dar dentro de un
-  coche. Es EL soporte del safari a 525 mm equivalentes. Cómo se usa:
+  coche. Es **el** soporte del safari a 525 mm equivalentes. Cómo se usa:
   ventanilla a media altura, saco encima, objetivo descansando sobre él y
   presiona la cámara suavemente hacia abajo mientras disparas. Cuesta
-  15–25 € vacío (busca "camera bean bag"), o hazlo tú: una funda pequeña de
+  15–25 € vacío (busca «camera *bean bag*»), o hazlo tú: una funda pequeña de
   cojín con cremallera. Viaja **vacío** (pesa 1,5–2 kg lleno) y se rellena
   allí con arroz o alubias del primer supermercado; se vacía antes de volver.
-- **Filtros: en este viaje no va ninguno** (decisión del 25 de octubre). El
+- **Filtros: en el primer viaje no se llevó ninguno** (decisión del 25 de octubre). El
   70-350 prestado se protege con el parasol siempre puesto, la tapa entre
   escenas y la pera antes de tocar el cristal. Por si algún día los compras,
   el **anillo que ahorra dinero**: los objetivos
@@ -4087,7 +4089,7 @@ frenan.
   una mirrorless el sensor queda a la vista al desmontar.
 - **Frontal con luz roja** para no arruinar la visión nocturna (ni la de los
   vecinos de mirador).
-- **Prismáticos 8x42 (budget)**: en safari se mira mucho más de lo que se
+- **Prismáticos 8x42 (gama económica)**: en safari se mira mucho más de lo que se
   dispara, y unos prismáticos ahorran cientos de levantamientos del tele
   (y en el coche rinden en pareja: uno busca, otro fotografía). Para
   empezar, 8x42 mejor que 10x42: más campo para encontrar al animal, más
@@ -4118,23 +4120,22 @@ Las fotos de Namibia tienen **una mancha gris en el cielo, siempre en el mismo s
 
 - Búfer y tiempos de vaciado medidos con tarjetas UHS-I y UHS-II (Alpha Shooters): <https://www.alphashooters.com/cameras/sony-a6700/memory-cards/>
 
-
 - Mercado de segunda mano de confianza: <https://www.mpb.com/>
 - Sony E 11mm F1.8 (SEL11F18), ficha oficial: <https://www.sony.es/lenses/products/sel11f18>
 - Sony E 70-350mm F4.5-6.3 G OSS (SEL70350G), ficha oficial: <https://www.sony.es/lenses/products/sel70350g>
-- Viltrox AF 25 mm F1.7 Air, review de Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
-- Reviews de referencia de los dos objetivos Sony (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/> · <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
+- Viltrox AF 25 mm F1.7 Air, análisis de Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
+- Análisis de referencia de los dos objetivos Sony (Dustin Abbott): <https://dustinabbott.net/2022/06/sony-e-11mm-f1-8-review/> · <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
 - Soporte oficial Sony (a6700 y firmware de objetivos): <https://www.sony.es/electronics/support>
 
 ---
 
 *Parte III · Equipo y objetivos*
 
-# 16. El Viltrox AF 25 mm F1.7 Air — el objetivo "normal" del kit
+# 16. El Viltrox AF 25 mm F1.7 Air — el objetivo «normal» del kit
 
 > 🔵 **Básico** · Da por sabido: el [capítulo 4](04-configuracion-basica.md) y [Enfocar el 11 mm](05-enfocar-el-11mm.md) (la lupa y el *peaking*) · Te desbloquea: el hueco entre el 11 mm y el 70-350 (retrato, calle, interiores y poca luz) y saber manejar un objetivo **sin interruptor AF/MF**.
 
-**Qué resuelve.** Con el 11 mm (16,5 mm equivalentes) y el 70-350 prestado (105–525 mm equivalentes) queda un hueco justo donde vive la fotografía de viaje "a la altura de los ojos": personas, calles, mesas, interiores. El Viltrox 25 mm F1.7 lo cubre: **37,5 mm equivalentes**, mucha luz (f/1.7) y 170 g. La diferencia práctica con los dos Sony del kit (tu 11 mm y el 70-350 **prestado**) es una: **no tiene interruptor AF/MF**. El enfoque manual se elige **en la cámara**, y eso cambia la noche.
+**Qué resuelve.** Con el 11 mm (16,5 mm equivalentes) y el 70-350 prestado (105–525 mm equivalentes) queda un hueco justo donde vive la fotografía de viaje «a la altura de los ojos»: personas, calles, mesas, interiores. El Viltrox 25 mm F1.7 lo cubre: **37,5 mm equivalentes**, mucha luz (f/1.7) y 170 g. La diferencia práctica con los dos Sony del kit (tu 11 mm y el 70-350 **prestado**) es una: **no tiene interruptor AF/MF**. El enfoque manual se elige **en la cámara**, y eso cambia la noche.
 
 > Esta guía da por hecho que tu Viltrox es el **AF 25 mm F1.7 Air** con montura E. Si el tuyo es otro modelo, las cifras de la ficha pueden cambiar.
 
@@ -4152,7 +4153,7 @@ Las fotos de Namibia tienen **una mancha gris en el cielo, siempre en el mismo s
 | Filtro | **52 mm** (el 11 mm es de 55 y el 70-350 de 67: ningún filtro sirve para los tres) |
 | Peso y tamaño | 170 g · unos 64 × 54 mm |
 | Estabilizador | No: lo pone el IBIS de la cámara |
-| Sellado | No tiene juntas de sellado, según la review de Digital Camera World (algún vendedor dice lo contrario: trátalo como **no sellado** y protégelo del polvo) |
+| Sellado | No tiene juntas de sellado, según el análisis de Digital Camera World (algún vendedor dice lo contrario: trátalo como **no sellado** y protégelo del polvo) |
 | Firmware | Puerto **USB-C** en la montura, para actualizarlo |
 
 ## Receta rápida
@@ -4172,13 +4173,13 @@ Con el 11 mm y el 70-350, el interruptor del barrilete **manda** sobre el menú.
 - **Pasar a MF:** `Enfoque → [AF/MF] → [Modo de enfoque]` → **`Enfoque man.`** Es lo que tienes que hacer de noche: `Verificac. luminosa` (C1) **solo funciona en MF**.
 - **Volver a AF:** el mismo sitio → `AF continuo` (AF-C) o `AF toma sencilla` (AF-S).
 - **Más rápido, con un botón:** asigna **`Alter. select. AF/MF`** (alterna AF y MF con cada pulsación) o **`Reten. select. AF/MF`** (MF solo mientras mantienes pulsado) a un botón libre, en `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]`. Ambos nombres están verificados ([verificación de los menús](21-verificacion-de-menus.md)). C1 y C3 ya están ocupados por la botonera del repo ([diales y botones](03-diales-y-botones.md)), así que elige otro.
-- **Al volver a un Sony**, recuerda que su interruptor vuelve a mandar. Si la cámara "no enfoca" tras cambiar de objetivo, mira primero el interruptor del Sony y luego `Modo de enfoque`.
+- **Al volver a un Sony**, recuerda que su interruptor vuelve a mandar. Si la cámara «no enfoca» tras cambiar de objetivo, mira primero el interruptor del Sony y luego `Modo de enfoque`.
 
 > **Ojo con MR2.** La receta de astro (MR2) está pensada para el 11 mm, que pasa a MF con su interruptor. Con el Viltrox montado, al cargar MR2 comprueba en pantalla que la cámara está de verdad en MF; si no, pon `Modo de enfoque` en `Enfoque man.`.
 
 ## El enfoque, situación a situación
 
-**De día:** igual que con cualquier objetivo. Enfoque con el pulgar (**AF-ON**, [enfocar el 11 mm](05-enfocar-el-11mm.md)) y el reconocimiento de motivo: `Humano` para personas, `Animal` o `Ave` para fauna. La review de Digital Camera World describe el AF como "no especialmente rápido, pero suficiente" y preciso de forma constante. Para acción rápida (niños o animales corriendo), pruébalo antes de fiarte.
+**De día:** igual que con cualquier objetivo. Enfoque con el pulgar (**AF-ON**, [enfocar el 11 mm](05-enfocar-el-11mm.md)) y el reconocimiento de motivo: `Humano` para personas, `Animal` o `Ave` para fauna. El análisis de Digital Camera World describe el AF como «no especialmente rápido, pero suficiente» y preciso de forma constante. Para acción rápida (niños o animales corriendo), pruébalo antes de fiarte.
 
 **Hiperfocal** (con el mismo círculo de confusión que el resto del repo, explicado en [óptica §5](../conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)): con 25 mm hace falta cerrar mucho más que con el 11 mm para tener todo nítido. Para la calle, el uso práctico es el [enfoque por zonas](13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas).
 
@@ -4199,7 +4200,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 - **Tiempo máximo sin trazos (regla del 500, aproximada):** 500 ÷ 37,5 ≈ **13 s**. Empieza en **10–13 s**, frente a los 20 s del 11 mm. Con la misma apertura, menos segundos dan menos luz: compensa con **ISO 3200**.
 - **Para qué sirve:** un trozo de cielo **más cerrado** (el núcleo de la Vía Láctea, una constelación) o una **panorámica** de varias tomas que luego une Luminar (**Panorama Stitching**, [retoques 12.2](../retoques/12-varias-fotos.md)).
 - **Para qué no:** la postal con todo el cielo y un árbol cerca. Ahí manda el 11 mm.
-- **Comprueba las esquinas** en tu primera noche: amplía al 100 % una estrella de la esquina. Si sale con "alitas" o alargada, cierra a f/2.8. Las fuentes consultadas para esta guía no evalúan su comportamiento en astro, así que compruébalo tú.
+- **Comprueba las esquinas** en tu primera noche: amplía al 100 % una estrella de la esquina. Si sale con «alitas» o alargada, cierra a f/2.8. Las fuentes consultadas para esta guía no evalúan su comportamiento en astro, así que compruébalo tú.
 
 ## Antes de usarlo en serio
 
@@ -4238,7 +4239,7 @@ fotos nítidas y sabes cuándo el 25 mm es mejor elección que el 11 mm.
 ## Referencias
 
 - Viltrox (fabricante; ficha del objetivo y descargas de firmware): <https://viltrox.com/>
-- Review y ficha técnica, Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
+- Análisis y ficha técnica, Digital Camera World: <https://www.digitalcameraworld.com/cameras/lenses/viltrox-af-25mm-f-1-7-air-review>
 - Ficha en B&H: <https://www.bhphotovideo.com/c/product/1876138-REG/viltrox_af_25_1_7_e_af_25mm_f_1_7_e.html/overview>
 - Profundidad de campo e hiperfocal, con calculadora: <https://www.dofmaster.com/dofjs.html>
 - Guía de ayuda a6700, `Modo de enfoque` y asignación de AF/MF: <https://helpguide.sony.net/ilc/2320/v1/es/>
@@ -4254,9 +4255,10 @@ fotos nítidas y sabes cuándo el 25 mm es mejor elección que el 11 mm.
 Las recetas del capítulo 6 funcionan siempre y por eso son la base. Esto es
 lo que hay **por encima**: los tres mandos del autofoco que casi nadie toca,
 la medición ligada al punto de enfoque, una botonera pensada para no apartar
-el ojo del visor y los límites reales del 70-350. Todo verificado contra el
-Help Guide oficial de la a6700 y la práctica de especialistas de safari y
-aves.
+el ojo del visor y los límites reales del 70-350. Los nombres y el
+funcionamiento de cada ajuste están comprobados con la Guía de ayuda oficial
+de la a6700; los límites del 70-350, con el análisis de Dustin Abbott (en las
+[referencias](#referencias)).
 
 **El resto del nivel avanzado**: el porqué de todo esto está en
 [por qué funciona](../conceptos/09-por-que-funciona.md); lo creativo, en
@@ -4274,8 +4276,8 @@ del menú; mételos en **Mi Menú** con
 [capítulo 2](02-menus-y-primer-dia.md)):
 
 - **Sens. Seguim. AF** (`Enfoque → [AF/MF]`; 1 fija … 5 reactiva): qué hace el AF si algo se
-  cruza o el sujeto se tapa un instante. Baja = "aguanta con el sujeto
-  original aunque pase una rama"; alta = "salta rápido a lo nuevo".
+  cruza o el sujeto se tapa un instante. Baja = «aguanta con el sujeto
+  original aunque pase una rama»; alta = «salta rápido a lo nuevo».
 - **Reconocimiento de sujeto**: pon el objetivo en **Animal** (o **Ave**
   para las aves) y la cámara busca el cuerpo, la cabeza y **el ojo** ella
   sola. Tu trabajo cambia: ya no es clavar el punto, es **verificar** que el
@@ -4320,14 +4322,14 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
   ([capítulo 4](04-configuracion-basica.md)) — para esperar el
   momento sin que la cámara reenfoque al arbusto.
 - **Un botón custom = `Verificac. luminosa`** (*Bright Monitoring* en
-  inglés): asignado desde la personalización de botones, amplifica el visor en plena oscuridad — tu botón de "ver la
-  noche" para componer el astro sin fotos de prueba.
+  inglés): asignado desde la personalización de botones, amplifica el visor en plena oscuridad — tu botón de «ver la
+  noche» para componer el astro sin fotos de prueba.
 - **El ISO sin sacar el ojo del visor**: de serie ya vive en la flecha
   derecha de la rueda de control — déjalo ahí: en las noches de ISO manual
   lo tocarás constantemente.
 - **Área AF distinta por orientación** (`Enfoque → [Área de enfoque] → [Conm.áreaAF V/H]` →
   `Punto AF+ár. AF`): un área y una posición para horizontal y otras
-  para vertical — giras la cámara al retrato y tu encuadre "bueno" ya está
+  para vertical — giras la cámara al retrato y tu encuadre «bueno» ya está
   puesto.
 - **El botón de retención de foco del 70-350** (y el del 11 mm): de serie
   congela el enfoque mientras lo mantienes — perfecto para clavar la orilla
@@ -4335,7 +4337,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
   botones de la cámara, pero de serie ya hace lo más útil.
 - **MR3 = preajuste de vuelo**: guarda 1/2500 · apertura mínima · ISO Auto ·
   reconocimiento **Ave** · área Zona · Sens. Seguim. 3 · ráfaga Hi+ — un
-  giro de dial y estás en modo "despegue". Se guarda igual que MR1 y MR2
+  giro de dial y estás en modo «despegue». Se guarda igual que MR1 y MR2
   ([las tres memorias](19-ajustes-a6700.md#las-tres-memorias-del-dial)).
 - **Valoración con estrellas** en la revisión de cada noche: marca ★ los
   aciertos y el cribado en casa empieza hecho.
@@ -4360,7 +4362,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
   **DMF** y deja que remate él.
 - **El bonus de acercamiento**: 0,23x a 350 mm (enfoca desde 1,5 m) — da
   para texturas de corteza, flores grandes y el detalle del desayuno, pero
-  **no es un macro**. El macro de verdad del viaje lo hace el móvil, a 3 cm
+  **no es un macro**. El macro de verdad lo hace el móvil, a 3 cm
   ([Pixel](../manejo-pixel-10-pro/README.md)).
 - **Su firmware** se actualiza con el objetivo montado en la cámara, desde
   la web de soporte de Sony: <https://www.sony.es/electronics/support>
@@ -4372,7 +4374,7 @@ El metaconsejo: no memorices combinaciones — mete estos tres ajustes en
 | El AF salta al arbusto cada vez que algo se cruza | `Sens. Seguim. AF` demasiado alta: bájala a **1–2** (aguanta con el sujeto original) |
 | El animal se movió y el AF se quedó clavado en donde estaba | Lo contrario: sensibilidad **4–5**, o área Ancha con seguimiento |
 | El reconocimiento no encuentra el ojo entre hierba o manchas (leopardo) | **Punto único + DMF**: acerca el foco con el anillo y deja que el AF remate |
-| La medición puntual vinculada expone "al revés" | El punto AF está sobre el fondo, no sobre el animal: mueve el punto y la medición lo sigue |
+| La medición puntual vinculada expone «al revés» | El punto AF está sobre el fondo, no sobre el animal: mueve el punto y la medición lo sigue |
 | DMF no responde al anillo | El interruptor **AF/MF** del objetivo está en MF (o el modo de enfoque no es DMF) |
 | El AF recorre todo el rango a 350 mm y no fija | No hay limitador: apunta a un borde con contraste antes de soltar AF-ON, o llévale el foco cerca con DMF |
 | MR3 no recupera el reconocimiento en Ave | Guardaste la memoria con otro `Dest. reconocim.`: ponlo en Ave y vuelve a guardar con `Mem. ajustes cám` |
@@ -4386,7 +4388,7 @@ Un parque con una valla o unos arbustos, y un perro (o palomas, o bicis):
 1. **Los tres mandos, uno a uno**: el perro corriendo detrás de una valla o
    entre arbustos. Diez ráfagas con `Sens. Seguim. AF` en **1** y diez en
    **5**. Cuenta en cuántas fotos el foco se quedó en el perro y en cuántas
-   se fue a la valla. Ese número es tu respuesta a "¿cuándo bajo a 1?".
+   se fue a la valla. Ese número es tu respuesta a «¿cuándo bajo a 1?».
 2. **Punto único + DMF** a través de la valla: acerca tú el foco con el
    anillo hasta el perro y suelta al AF. Cinco fotos.
 3. **La puntual vinculada**: algo oscuro sobre una pared blanca (un
@@ -4402,13 +4404,10 @@ sabes decir en una frase cuándo bajas la sensibilidad a 1 y cuándo la subes.
 
 ## Referencias
 
-- Sensibilidad de seguimiento del AF (Help Guide oficial a6700): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0405D_af_tracking_sensitivity.html>
-- Compensación de exposición, también en M+ISO Auto (Help Guide a6700): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0406B_exposure_compensation.html>
-- Verificac. luminosa / Bright Monitoring (Guía de ayuda a6700): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0414H_bright_monitoring.html>
-- Review de referencia del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
-- Apilar las Nubes de Magallanes sin seguimiento (Ian Morison): <https://www.ianmorison.com/imaging-the-magellanic-clouds-without-a-tracking-mount/>
-- Entrevista a Marsel van Oosten (previsualización y composición): <https://www.photocascadia.com/an-interview-with-marsel-van-oosten-from-adrian-klein/>
-- La imagen de Deadvlei de Lanting, contada por Nat Geo: <https://www.nationalgeographic.com/magazine/article/frans-lanting-behind-the-photo>
+- Sensibilidad de seguimiento del AF (Guía de ayuda de la a6700, en inglés): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0405D_af_tracking_sensitivity.html>
+- Compensación de exposición, también en M + ISO AUTO (Guía de ayuda de la a6700, en inglés): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0406B_exposure_compensation.html>
+- `Verificac. luminosa` / *Bright Monitoring* (Guía de ayuda de la a6700, en inglés): <https://helpguide.sony.net/ilc/2320/v1/en/contents/0414H_bright_monitoring.html>
+- Análisis del Sony E 70-350mm G OSS (Dustin Abbott): <https://dustinabbott.net/2022/05/sony-e-70-350mm-f4-5-6-3-g-oss-review/>
 
 ---
 
@@ -4441,7 +4440,7 @@ el cielo de noche se convierte en lo tuyo.
 | **Sony E 70-350 G OSS** (105–525 mm eq), **prestado** | Fauna, aves, detalles, compresión | **Se devuelve en unos meses** |
 | **GorillaPod 5K** (patas flexibles, rótula con placa tipo Arca, 5 kg de carga, unos 740 g el kit) | Apoyo donde no cabe un trípode: barandillas, ramas, farolas, el suelo | Las patas ceden un poco con el tiempo y con peso descentrado |
 | **Trípode de aluminio** (modelo por confirmar) | Astro, time-lapse, estelas, hora azul, interiores | Depende de su rótula y de su carga ([la prueba](#el-trípode-de-aluminio)) |
-| Del kit del viaje ([capítulo 15](15-equipo-accesorios.md)) | Bean bag, tres baterías y cargador doble, *power bank*, dos tarjetas V60, lector UHS-II, pera y kit de limpieza, frontal con luz roja | — |
+| Del kit del primer viaje ([capítulo 15](15-equipo-accesorios.md)) | Bean bag, tres baterías y cargador doble, *power bank*, dos tarjetas V60, lector UHS-II, pera y kit de limpieza, frontal con luz roja | — |
 
 **Lo que pesa cada combinación** (cuerpo de unos 493 g con batería y
 tarjeta): con el 11 mm, unos **0,7 kg**; con el Viltrox, unos **0,7 kg**; con
@@ -4472,7 +4471,7 @@ sitio. Por campo:
 1. **Aprieta las patas** alrededor del apoyo, no solo encima.
 2. **El peso encima del apoyo**: con el 70-350, la cámara hace palanca hacia
    delante. Gira la rótula para que el objetivo quede sobre las patas, o apoya
-   el objetivo en algo (el bean bag, una piedra).
+   el objetivo en algo (el *bean bag*, una piedra).
 3. **Temporizador de 2 s** (`Autodisp.(senc)`) y **SteadyShot desactivado**.
 4. **Espera 10–20 segundos** después de colocarlo: las patas se asientan un
    poco. Haz la primera foto después.
@@ -4532,10 +4531,10 @@ haces muchos autorretratos o fotos de grupo.
 | 🐦 **Aves en España** | La distancia: un pájaro pequeño a más de 15–20 m no da foto a 350 mm ([la cuenta](08-aves.md#cuánto-alcance-necesitas-la-cuenta)) | Antes que un objetivo más largo, **un *hide***: te pone a 4–10 m. Los públicos son gratis; los de pago, unos 200 € al día de media | 0–200 € el día |
 | 🚶 **Calle** | Nada de equipo: el Viltrox es la herramienta | Si acaso, una correa de muñeca, para llevar la cámara en la mano todo el rato | 15–25 € |
 | 🏛️ **Arquitectura** | En trípode, girar la cámara a vertical la saca del eje y la desequilibra | Una **escuadra en L** con placa tipo Arca para la a6700 (por ejemplo, SmallRig 5061 o Neewer CA048) | 50–60 € |
-| ⏱️ **Time-lapse** | De noche, **el rocío** empaña el objetivo a mitad de serie; de día, no puedes alargar la exposición para que las nubes y el agua corran | Una **banda calefactora USB**, conectada al *power bank*; un **ND1000** | 20–30 € · 25–40 € |
+| ⏱️ **Time-lapse** | De noche, **el rocío** empaña el objetivo a mitad de serie; de día, no puedes alargar la exposición para que las nubes y el agua corran | Una **banda calefactora USB**, conectada al **power bank**; un **ND1000** | 20–30 € · 25–40 € |
 | 🌌 **Astro** | El rocío; y, a la larga, el **giro de la Tierra** (máximo 15–20 s con el 11 mm) | La banda calefactora; después, una **montura de seguimiento** ([abajo](#la-gran-mejora-de-astro-una-montura-de-seguimiento)) | 20–30 € · 300–800 € |
 | 🏞️ **Paisaje y estelas de día** | A pleno sol no llegas a exposiciones largas | El mismo **ND1000** | — |
-| 🧹 **Mantenimiento** | Una mancha de polvo fija en seis días del viaje | Nada que comprar: ya tienes la pera. Falta el **hábito** de comprobar el sensor antes de salir ([polvo](15-equipo-accesorios.md#polvo-en-el-sensor-comprobarlo-y-limpiarlo)) | 0 € |
+| 🧹 **Mantenimiento** | Una mancha de polvo fija en seis días del viaje a Namibia | Nada que comprar: ya tienes la pera. Falta el **hábito** de comprobar el sensor antes de salir ([polvo](15-equipo-accesorios.md#polvo-en-el-sensor-comprobarlo-y-limpiarlo)) | 0 € |
 
 **Los filtros, ahora que el tele se va:** el 11 mm es de **55 mm** y el
 Viltrox de **52 mm**. Compra el ND en **55 mm** y un aro **52→55** (unos 8 €)
@@ -4558,7 +4557,7 @@ Es la mejor manera de saber si necesitas un tele propio:
 - **Deporte** (un partido de niños): velocidades y AF-C en serio.
 - **La luna llena o creciente** a 350 mm: ocupa algo más de una octava parte
   del ancho del encuadre (unos 0,5° de un campo de unos 3,8°).
-- **Compresión en la ciudad**: fachadas y calles "aplastadas" desde lejos, y
+- **Compresión en la ciudad**: fachadas y calles «aplastadas» desde lejos, y
   detalles de cornisas ([calle y arquitectura](13-calle-y-arquitectura.md#qué-objetivo-para-qué)).
 - **Cuenta cuántas fotos haces con cada objetivo** cada salida (el objetivo
   viene en los datos EXIF de cada foto). Es el dato que decide la compra.
@@ -4627,7 +4626,7 @@ la cámara a la misma velocidad que el cielo: permite **1–4 minutos** a ISO
 
 ## Lo que no hace falta comprar
 
-- **Un filtro UV o "protector"** para cada objetivo: el parasol y la tapa
+- **Un filtro UV o «protector»** para cada objetivo: el parasol y la tapa
   protegen igual, y un filtro barato resta nitidez y añade reflejos de noche.
 - **Un filtro contra la contaminación lumínica**: los baratos tiñen la foto y
   no sustituyen a un cielo oscuro.
@@ -4695,8 +4694,8 @@ decidido (con números de tus salidas) qué hacer con el tele.
 > 🟢 **Iniciación** · Da por sabido: el [capítulo 2](02-menus-y-primer-dia.md) (cómo se navega el menú) · Te desbloquea: dejar de buscar ajustes y saber exactamente dónde está cada uno y qué valor lleva.
 
 El resto del repo te da los valores repartidos por escenario. Esto es la
-**referencia única** (y si quieres **el menú entero**, también lo que no
-toca este viaje, está en [el menú completo](20-menu-completo.md)): cada ajuste que toca este viaje, con su **ruta exacta
+**referencia única** (y si quieres **el menú entero**, también lo que las
+recetas no tocan, está en [el menú completo](20-menu-completo.md)): cada ajuste que usan las recetas, con su **ruta exacta
 de menú**, el valor para **fauna** y el valor para **noche**, y por qué. Para
 consultar, no para leer de seguido.
 
@@ -4722,7 +4721,7 @@ nombres salen **abreviados** en la pantalla de la cámara (`Calid. img/grab.`,
 
 ## El mapa del menú, dibujado
 
-Las ocho pestañas, y los grupos que vas a usar de verdad en este viaje:
+Las ocho pestañas, y los grupos que vas a usar de verdad:
 
 ```
 ┌──────────────────┬──────────────────────────────────────────────┐
@@ -4746,14 +4745,14 @@ Las ocho pestañas, y los grupos que vas a usar de verdad en este viaje:
 ```
 
 > **El aviso que ahorra media hora**: el menú **cambia según el selector
-> Foto / Vídeo / S&Q**. Si un ajuste "no existe", casi siempre estás en el
+> Foto / Vídeo / S&Q**. Si un ajuste «no existe», casi siempre estás en el
 > modo equivocado. Comprueba el selector antes de buscar nada.
 
 ---
 
 ## Bloque A, lo que se pone una vez y no se toca más
 
-Esto se hace en casa, antes de salir, y no se vuelve a mirar en todo el viaje.
+Esto se hace en casa, antes de salir, y no se vuelve a tocar fuera.
 
 | Ajuste | Ruta | Valor | Por qué |
 |---|---|---|---|
@@ -4765,7 +4764,7 @@ Esto se hace en casa, antes de salir, y no se vuelve a mirar en todo el viaje.
 | **Nivel de cebra** | `Exposición/color → [Visualizac. cebra] → [Nivel de cebra]` | **100 IRE o +** | Raya solo lo que ya está perdido, no lo que está claro |
 | **Idioma** | `Ajustes → [Área/fecha] → [Idioma]` | Español | — |
 | **Área / fecha / hora** | `Ajustes → [Área/fecha] → [Aj. área/fecha/hora]` | La hora **del destino** al aterrizar | Ordenar 4.000 fotos por hora depende de esto |
-| **Formatear** | `Toma → [Soporte] → [Formatear]` | Cada tarjeta nueva, **en la cámara** | Y **nunca más** durante el viaje: las tarjetas son tu segunda copia |
+| **Formatear** | `Toma → [Soporte] → [Formatear]` | Cada tarjeta nueva, **en la cámara** | Y **nunca más** fuera de casa: las tarjetas son tu segunda copia |
 | **Liberar sin tarj. mem.** | `Toma → [Obturad./silenc.] → [Liberar sin tarj. mem.]` | **Inhabilitar** | De fábrica dispara sin tarjeta y **no guarda nada** |
 | **Diales en M** | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = `Velocidad obturador`**, **dial trasero = `Abertura`** | De fábrica es al revés; todo el repo cuenta con la velocidad en el delantero ([diales y botones](03-diales-y-botones.md)) |
 | **Iluminador AF** | `Enfoque → [AF/MF] → [Iluminador AF]` | **Desactivar** | Su luz espanta a los animales de la charca |
@@ -4863,7 +4862,7 @@ Las tres son distintas de verdad: no intentes cubrirlas con una sola memoria.
 | **ISO** | `Exposición/color → [Exposición] → [ISO]` | **1600**, subiendo a 3200 |
 | **Balance blanco** | `Exposición/color → [Balance blancos] → [Balance blanco]` | **K 3900** |
 | **Modo de enfoque** | `Enfoque → [AF/MF] → [Modo de enfoque]` | **MF** — el AF no ve estrellas |
-| **Visualizac. resalte** | `Enfoque → [Visualiz. resalte] → [Visualizac. resalte]` | **Activar** — el peaking, para enfocar a mano |
+| **Visualizac. resalte** | `Enfoque → [Visualiz. resalte] → [Visualizac. resalte]` | **Activar** — el *peaking*, para enfocar a mano |
 | **RR exposic. larga** | `Toma → [Calid. img/grab.] → [RR exposic. larga]` | **Desactivar** (crítico en series) |
 | **SteadyShot** | `Toma → [Estabiliz. de img] → [SteadyShot]` | **Desactivar** |
 | **Modo manejo** | `Toma → [Modo de manejo] → [Modo manejo]` | **`Autodisp.(senc)`** de **2 s** |
@@ -4873,7 +4872,7 @@ Las tres son distintas de verdad: no intentes cubrirlas con una sola memoria.
 
 **Guardarlo**: `Toma → [Modo de toma] → [Mem. ajustes cám]` → **2**.
 
-### C3, game drive nocturno con foco
+### C3, salida nocturna con foco
 
 Igual que la charca, con estos cambios: **ISO manual 6400–12800**,
 **1/125–1/250** (vas a pulso en un vehículo abierto), **AF-C** con punto
@@ -4896,12 +4895,12 @@ Estos tres son los que vas a querer a mano. Mételos en el **menú Fn** y en
 - Añadir a Mi Menú: `Mi Menú → [Ajuste Mi Menú] → [Añadir elemento]`, y luego
   `[Mostrar de Mi Menú] → Activar` para que **MENU abra directamente ahí**.
 - Asignar un botón (C1, C2, C3): `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]`.
-  La botonera del viaje: **C1 = `Verificac. luminosa`** (*Bright Monitoring*:
+  La botonera de esta guía: **C1 = `Verificac. luminosa`** (*Bright Monitoring*:
   componer la Vía Láctea viéndola; solo en MF), **C2 = `Área de enfoque`**
   (de fábrica) y **C3 = `Amplific. enfoque`**. La **Guía en la cámara** no
   necesita botón: selecciona una línea del menú y pulsa C3.
 - Todos los botones y diales, uno a uno: [diales y botones](03-diales-y-botones.md).
-- Todo el menú, no solo lo del viaje: [el menú completo](20-menu-completo.md).
+- Todo el menú, no solo lo que usan las recetas: [el menú completo](20-menu-completo.md).
 
 ---
 
@@ -4929,7 +4928,7 @@ El Viltrox **no tiene interruptor AF/MF**: con él, manda `Enfoque → [AF/MF] �
 
 | Síntoma | Causa | Solución |
 |---|---|---|
-| "Este ajuste no existe" | El selector **Foto / Vídeo / S&Q** está en otro modo | Ponlo en Foto y vuelve a buscar |
+| «Este ajuste no existe» | El selector **Foto / Vídeo / S&Q** está en otro modo | Ponlo en Foto y vuelve a buscar |
 | Aparece en gris, no se puede tocar | Lo bloquea otro ajuste (p. ej. RR exposic. larga con obturador electrónico) | Mira la nota de la propia pantalla |
 | No sé qué hace lo que estoy mirando | — | **Guía en la cámara**: selecciona la línea y pulsa **C3** |
 | No encuentro nada nunca | No has hecho tu **Mi Menú** | Diez minutos, bloque D |
@@ -4975,7 +4974,7 @@ python3 manejo-a6700/img/menus/insertar.py
 - Rec. motivo en AF y Dest. reconocim.: <https://helpguide.sony.net/ilc/2320/v1/es/contents/211h_subject_recognition_af.html>
 - Área de enfoque: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405C_autofocus_area.html>
 - Sens. Seguim. AF: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405D_af_tracking_sensitivity.html>
-- Visualiz. resalte (peaking): <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405M_peaking_display.html>
+- Visualiz. resalte (*peaking*): <https://helpguide.sony.net/ilc/2320/v1/es/contents/0405M_peaking_display.html>
 - ISO y límites de ISO AUTO: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0408C_iso.html>
 - Modo medición: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0406_metering_mode.html>
 - Balance blanco: <https://helpguide.sony.net/ilc/2320/v1/es/contents/0410C_white_balance.html>
@@ -5000,14 +4999,14 @@ python3 manejo-a6700/img/menus/insertar.py
 
 # 20. El menú completo de la a6700 — pestaña a pestaña, con tu valor
 
-> 🟢 **Iniciación** · Da por sabido: nada (el [capítulo 2](02-menus-y-primer-dia.md) enseña a moverse; aquí basta con saber que MENU abre y vuelve atrás) · Te desbloquea: saber qué es **cada** línea del menú, cuáles importan en este viaje y cuáles puedes ignorar sin culpa.
+> 🟢 **Iniciación** · Da por sabido: nada (el [capítulo 2](02-menus-y-primer-dia.md) enseña a moverse; aquí basta con saber que MENU abre y vuelve atrás) · Te desbloquea: saber qué es **cada** línea del menú, cuáles importan para las recetas y cuáles puedes dejar como vienen.
 
-[La referencia de ajustes](19-ajustes-a6700.md) recoge los ajustes que **usa**
-este viaje, con su valor de fauna y de noche. Esta página es lo contrario: el
+[La referencia de ajustes](19-ajustes-a6700.md) recoge los ajustes que **usan**
+las recetas, con su valor de fauna y de noche. Esta página es lo contrario: el
 menú **entero**, pestaña a pestaña y grupo a grupo, tal como aparece en la
 cámara con el selector en **Foto**. Cada línea lleva una frase de qué hace y
-**qué valor le das tú**. Cuando el valor es "no lo toques", es que no pinta
-nada en tus fotos: puedes pasar de largo.
+**qué valor le das tú**. Cuando el valor es «no lo toques», no afecta a
+tus fotos: puedes seguir sin leerla.
 
 > ✅ Las rutas de esta página pasaron una auditoría independiente el 3 de
 > noviembre de 2026: [verificación de los menús](21-verificacion-de-menus.md),
@@ -5016,7 +5015,7 @@ nada en tus fotos: puedes pasar de largo.
 Todos los nombres están copiados de la **Guía de ayuda oficial de Sony en
 español** (auditoría de octubre de 2026, página por página). Salen
 **abreviados como en la pantalla** (`Calid. img/grab.`, `Ajust dif imgs fij/víd`):
-así los vas a leer en la cámara, no los "corrijas". Sony no publica los
+así los vas a leer en la cámara, no los «corrijas». Sony no publica los
 valores de fábrica en la Guía, así que la columna es **tu valor**, no el de
 fábrica.
 
@@ -5036,7 +5035,7 @@ Si solo tienes media hora, cambia esto y olvídate del resto de la página:
 | 8 | `Enfoque → [AF/MF] → [AF c/obturador]` | **Desactivar** | Enfoque con el pulgar (AF-ON) |
 | 9 | `Enfoque → [AF/MF] → [Iluminador AF]` | **Desactivar** | Esa luz naranja en una charca nocturna espanta animales y vecinos |
 | 10 | `Ajustes → [Personal. operac.] → [Ajust dif imgs fij/víd]` | **Las 8 casillas marcadas** | Sin esto, el 1/50 del vídeo aparece en tus fotos |
-| 11 | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = velocidad, dial trasero = abertura** | De fábrica es al revés, y todo el repo dice "rueda delantera = obturación" ([diales y botones](03-diales-y-botones.md)) |
+| 11 | `Ajustes → [Personal. operac.] → [Ajuste t. pers./dial]` | **Dial frontal = velocidad, dial trasero = abertura** | De fábrica es al revés, y todo el repo dice «rueda delantera = obturación» ([diales y botones](03-diales-y-botones.md)) |
 | 12 | `Ajustes → [Opción de visual.] → [Rev.automática]` | **Desactivar** | Te tapa el visor justo cuando la escena sigue |
 | 13 | `Ajustes → [Opción de visual.] → [Visual. tomas rest.]` | **Mostrar siempre** | Ves cuántas fotos te quedan en el búfer antes de que la ráfaga se atasque |
 | 14 | `Ajustes → [Opción sonido] → [Señales audio]` | **Desactivar** | Silencio en charcas y miradores |
@@ -5044,13 +5043,13 @@ Si solo tienes media hora, cambia esto y olvídate del resto de la página:
 
 Y al acabar, guarda todo en la tarjeta como copia:
 `Ajustes → [Rest/guard ajust] → [Guard./carg. ajustes] → Guardar` (abajo,
-en "Ajustes").
+en «Ajustes»).
 
 ## Cómo leer las tablas
 
 - **Ruta**: `MENU → pestaña → [grupo] → [ajuste]`. Las tablas van por grupo,
-  así que la ruta completa es "la pestaña del título + el grupo de la tabla".
-- **Tu valor**: lo que se pone para el viaje. **Fauna** = la memoria MR1;
+  así que la ruta completa es «la pestaña del título + el grupo de la tabla».
+- **Tu valor**: el de las recetas de esta guía. **Fauna** = la memoria MR1;
   **noche** = charca o MR2; los detalles por escena, en la
   [referencia de ajustes](19-ajustes-a6700.md).
 - 🎥 = solo existe en vídeo; ⚠️ = se lleva por delante otra cosa (lo dice la
@@ -5060,8 +5059,8 @@ en "Ajustes").
 
 ## El mapa: ocho pestañas y sus grupos
 
-En **amarillo**, los grupos donde vas a tocar algo para este viaje; los
-demás existen, pero puedes pasar de largo.
+En **amarillo**, los grupos donde vas a tocar algo; los demás existen, pero
+puedes dejarlos como vienen.
 
 ```mermaid
 flowchart LR
@@ -5151,7 +5150,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca en el viaje**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
 | `Recuper. BD imág` | Repara el índice de la tarjeta si la cámara dice que algo no cuadra | Solo si sale un aviso de base de datos |
 | `Ver info soporte` | Cuántas fotos y minutos de vídeo caben en lo que queda | **Mírala en el volcado de cada noche**: te dice cuánto aguanta la tarjeta mañana |
 
@@ -5228,7 +5227,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Aj. temporiz. BULB` | En BULB, expone un tiempo fijo (2–900 s) | Solo si haces exposiciones de más de 30 s (no hace falta en este viaje) |
+| `Aj. temporiz. BULB` | En BULB, expone un tiempo fijo (2–900 s) | Solo si haces exposiciones de más de 30 s (estelas largas y BULB; ver el [capítulo 12](12-estelas-de-trafico.md)) |
 | `ISO` | La sensibilidad (ISO 50–102400; de fábrica ISO AUTO va de 100 a 6400) | **Fauna**: ISO AUTO con máximo **12800** (derecha sobre ISO AUTO → `ISO AUTO máximo`). **Charca**: 6400 fijo. **Astro**: 1600. También en la flecha derecha de la rueda |
 | `Límite rango ISO` | Limita el ISO **manual** | No lo toques |
 | `ISO AUTO VO mín.` | Velocidad a partir de la que sube el ISO (solo en P y A) | No lo toques: en M decides tú la velocidad |
@@ -5239,7 +5238,7 @@ de la primera foto del día: si algo no cuadra con la
 |---|---|---|
 | `Compensar exp.` | Aclara u oscurece: **±5 EV en foto, ±2 EV en vídeo**. En M solo funciona con ISO AUTO | La usas a diario; vive en la flecha inferior de la rueda |
 | `Paso exposición` | Pasos de 1/3 o 1/2 | **0,3 EV** (tercios, como en todas las recetas) |
-| `Ajuste están. exp.` | Desplaza lo que la cámara considera "bien expuesto" | **No lo toques nunca**: falsea todas las recetas sin avisar |
+| `Ajuste están. exp.` | Desplaza lo que la cámara considera «bien expuesto» | **No lo toques nunca**: falsea todas las recetas sin avisar |
 
 ### [Medición]
 
@@ -5270,7 +5269,7 @@ en las charcas el flash está prohibido de todas formas.
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Opt. gama diná.` | DRO: aclara sombras por zonas en el JPEG | **Desactivar** |
-| `Aspecto creativo` | El "estilo" del JPEG (ST, PT, VV, BW…) | **ST**. Solo toca al JPEG y a la pantalla |
+| `Aspecto creativo` | El «estilo» del JPEG (ST, PT, VV, BW…) | **ST**. Solo toca al JPEG y a la pantalla |
 | `Perfil de imagen` | Curvas de vídeo (PP1–PP11, S-Log3, HLG) | **Desactivar** |
 | `Efecto piel suave` | Suaviza la piel de las caras | **Desactivar** |
 
@@ -5351,7 +5350,7 @@ en las charcas el flash está prohibido de todas formas.
 | `[Selección/nota]` | `Proteger` | Blinda fotos contra el borrado | Las dos o tres irrepetibles |
 | | `Valoración` | Estrellas de 1 a 5 | Las **3 del día**, con tres estrellas |
 | | `Ajust. val.(tecl. pers)` | Qué estrellas recorre el botón de valorar | Marca solo **★★★**: una pulsación y listo |
-| `[Borrar]` | `Borrar` · `Borrar puls. 2 vec.` · `Confirm.Borrar` | Borrado y su confirmación | `Borrar puls. 2 vec.` en **Desac.** y `Confirm.Borrar` en **1° "Cancelar"**: en este viaje no se borra en cámara |
+| `[Borrar]` | `Borrar` · `Borrar puls. 2 vec.` · `Confirm.Borrar` | Borrado y su confirmación | `Borrar puls. 2 vec.` en **Desac.** y `Confirm.Borrar` en **1° «Cancelar»**: en esta guía no se borra en cámara |
 | `[Editar]` | `Recortar` · `Rotar` · `Toma fotográfica` | Editar en cámara (no funciona con RAW) | No lo toques |
 | `[Visualización]` | `Repr. cont. interv.` · `Veloc. repr. interv` · `Diapositivas` | Reproducir seguido una serie de intervalos o un pase | `Repr. cont. interv.` es **un timelapse instantáneo** de tu serie de star trails: compruébala ahí antes de recoger |
 | `[Opción reprod.]` | `Índice imágenes` | 9 o 30 miniaturas | **9** |
@@ -5369,7 +5368,7 @@ en las charcas el flash está prohibido de todas formas.
 |---|---|---|
 | `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
 | `[Transmitir]` | La cámara como webcam por USB | No lo toques |
-| `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (no hay red en el viaje) |
+| `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (de viaje no suele haber red, y gasta batería) |
 | `[Wi-Fi]` · `[Bluetooth]` · `[LAN con cable]` · `[USB-LAN/c. con.]` | Conexiones | Bluetooth y wifi **apagados** salvo cuando uses Creators' App |
 | `[Opción de red]` | **`Modo avión`**, nombre del dispositivo, certificados, autenticación, `Restablecer conf. red` | `Modo avión` en **Activar** en el avión, y cuando quieras ahorrar batería |
 
@@ -5393,7 +5392,7 @@ desde Creators' App por Bluetooth, si lo activas allí.
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Restablecer ajuste` | `Reponer ajustes de cámara` (los de toma) o `Inicializar` (todo) | Antes de configurar desde cero. **Ninguno borra fotos** |
-| `Guard./carg. ajustes` | Guarda tu configuración en la tarjeta (hasta 10) o la carga | **Guardar** al terminar de configurar, y copia el archivo de la tarjeta al móvil o al SSD: si algo se desconfigura en el viaje, lo recuperas en un minuto con `Cargar` |
+| `Guard./carg. ajustes` | Guarda tu configuración en la tarjeta (hasta 10) o la carga | **Guardar** al terminar de configurar, y copia el archivo de la tarjeta al móvil o al SSD: si algo se desconfigura fuera de casa, lo recuperas en un minuto con `Cargar` |
 
 ### [Personal. operac.]
 
@@ -5469,7 +5468,7 @@ desde Creators' App por Bluetooth, si lo activas allí.
 |---|---|---|
 | `Modo conexión USB` | Qué hace la cámara al conectarla | No lo toques: el volcado se hace con el **lector**, no con la cámara |
 | `Ajuste USB LUN` | Compatibilidad | No lo toques |
-| `Alimentación USB` | Alimentar la cámara por USB | **Activar**: con el power bank la cámara aguanta una serie larga de astro |
+| `Alimentación USB` | Alimentar la cámara por USB | **Activar**: con el *power bank* la cámara aguanta una serie larga de astro |
 
 ### [Salida externa]
 
@@ -5483,7 +5482,7 @@ para monitores y grabadores externos. **No lo toques.**
 | `Modo luz de vídeo` | Para una luz LED de Sony | No lo toques |
 | `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/limpieza-en-campo.md)) |
 | `Asign. auto. píxeles` | Mapeo automático de píxeles calientes al apagar | **Activar** |
-| `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y en el viaje si aparecen puntos de color fijos en las fotos de noche |
+| `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y durante el viaje si aparecen puntos de color fijos en las fotos de noche |
 | `Versión` | Firmware del cuerpo y del objetivo montado | Compruébalo con cada objetivo antes de un viaje ([capítulo 4](04-configuracion-basica.md)) |
 | `Mostr. núm. de serie` | El número de serie | **Fotografíalo** para el seguro |
 
@@ -5519,8 +5518,8 @@ Los siete que valen la pena: `Sens. Seguim. AF`, `Dest. reconocim.`,
 ## Ejercicio: el repaso del menú (una tarde, en casa)
 
 1. Abre esta página al lado de la cámara y recorre las pestañas **en orden**,
-   grupo a grupo. Cada línea con un valor en **negrita**, ponla; cada "no lo
-   toques", léela y pasa.
+   grupo a grupo. Cada línea con un valor en **negrita**, ponla; cada «no lo
+   toques», léela y pasa.
 2. Para cada línea que no entiendas, pulsa **C3** con ella seleccionada y lee
    la Guía en la cámara.
 3. Haz la **receta rápida** entera y guarda con `Guard./carg. ajustes →
@@ -5577,7 +5576,7 @@ que te señalen al azar.
 | Errores que impidan encontrar un ajuste | Ninguno | ✅ |
 | Otros hallazgos | 1 error de formato que ocultaba medio capítulo 3 en GitHub, y 2 mejoras menores | ✅ Aplicados en este repo |
 
-**Conclusión de la auditoría:** las auditorías previas (agosto y octubre de 2026) se sostienen. Las abreviaturas del repo (`Calid. img/grab.`, `Obturad./silenc.`, `Rest/guard ajust`, `AF c/obturador`…) son las mismas que usa Sony en pantalla y **no deben "corregirse"** a formas largas.
+**Conclusión de la auditoría:** las auditorías previas (agosto y octubre de 2026) se sostienen. Las abreviaturas del repo (`Calid. img/grab.`, `Obturad./silenc.`, `Rest/guard ajust`, `AF c/obturador`…) son las mismas que usa Sony en pantalla y **no deben «corregirse»** a formas largas.
 
 ## Método
 
@@ -5624,12 +5623,12 @@ Estos nombres no salen en la lista principal de Sony y no se pudo abrir su ficha
 | # | Hallazgo | Qué se hizo en este repo |
 |---|---|---|
 | 1 | Ninguna ruta errónea: ni las recetas ni la referencia de ajustes necesitan correcciones | Nada que cambiar |
-| 2 | Con `Obturad. electr.` **no están disponibles** el flash, `RR exposic. larga`, `e-Prim. cortin. obtur.`, la toma BULB ni la toma sin parpadeo. Eso explica por qué el plan B contra las franjas de los LED es el obturador mecánico | Añadido al [capítulo 7](07-fauna-de-noche.md), paso 2 y tabla "si sale mal" |
+| 2 | Con `Obturad. electr.` **no están disponibles** el flash, `RR exposic. larga`, `e-Prim. cortin. obtur.`, la toma BULB ni la toma sin parpadeo. Eso explica por qué el plan B contra las franjas de los LED es el obturador mecánico | Añadido al [capítulo 7](07-fauna-de-noche.md), paso 2 y tabla «si sale mal» |
 | 3 | La captura de `AF c/obturador` se llamaba `af-con-disparador.jpg`, con el nombre antiguo e incorrecto | Renombrada a `af-c-obturador.jpg` en el [guion de capturas](img/menus/) y en `insertar.py` |
-| 4 | En [diales y botones](03-diales-y-botones.md), el diagrama "la botonera en 15 minutos" no tenía la valla de cierre: en GitHub, el resto del capítulo no se veía | Valla añadida: el capítulo entero vuelve a verse |
+| 4 | En [diales y botones](03-diales-y-botones.md), el diagrama «la botonera en 15 minutos» no tenía la valla de cierre: en GitHub, el resto del capítulo no se veía | Valla añadida: el capítulo entero vuelve a verse |
 | 5 | La Guía consultada (5-051-980-47(1)) ya recoge el firmware 2.00 | Anotado arriba, en *Método* |
 
-**Cobertura del menú completo.** [El menú completo](20-menu-completo.md) describe el menú con el selector en **Foto**. Los grupos oficiales que no aparecen en sus tablas están justificados: `Grabac. sonido`, `TC/UB`, `Visual. marcador` y `Opción de toma` son solo de Vídeo/S&Q; `Accesibilidad` es "para algunos modelos solamente"; los elementos solo de vídeo dentro de grupos mixtos no se ven con el selector en Foto; `Calidad HEIF` y `Tamaño img HEIF` van junto a sus equivalentes JPEG; `Aviso de privacidad` y `Logotip. certificación` son informativos.
+**Cobertura del menú completo.** [El menú completo](20-menu-completo.md) describe el menú con el selector en **Foto**. Los grupos oficiales que no aparecen en sus tablas están justificados: `Grabac. sonido`, `TC/UB`, `Visual. marcador` y `Opción de toma` son solo de Vídeo/S&Q; `Accesibilidad` es «para algunos modelos solamente»; los elementos solo de vídeo dentro de grupos mixtos no se ven con el selector en Foto; `Calidad HEIF` y `Tamaño img HEIF` van junto a sus equivalentes JPEG; `Aviso de privacidad` y `Logotip. certificación` son informativos.
 
 ## Mapa oficial del menú
 
@@ -5740,29 +5739,29 @@ La estructura oficial completa, pestaña → grupo → elementos, transcrita de 
 
 ## Recetas
 
-| | Safari (MR1) | Charca nocturna | Game drive con foco | Astro (MR2) | Paisaje |
+| | Safari (MR1) | Charca nocturna | Salida con foco | Astro (MR2) | Paisaje |
 |---|---|---|---|---|---|
 | Modo | M + ISO Auto | M | M | M | A |
 | Obturación | 1/1000 | 1/60 | 1/125–1/250 | 20 s | (auto) |
 | Apertura | mínima | mínima (recoge bajo 200 mm: f/5.6) | mínima | **f/1.8** | f/8 |
 | ISO | Auto 100–12800 | 6400; tope 12800 (25600 rescate) | Manual 6400–12800 | 1600 → 3200 | 100 |
-| Enfoque | AF-C + reconoc. Animal, AF-ON pulgar | AF-S punto único | AF-C punto único a lo iluminado | MF a estrella (lupa + peaking) | AF-S; 11 mm: enfoca a ~1 m y pasa a MF |
+| Enfoque | AF-C + reconoc. Animal, AF-ON pulgar | AF-S punto único | AF-C punto único a lo iluminado | MF a estrella (lupa + *peaking*) | AF-S; 11 mm: enfoca a ~1 m y pasa a MF |
 | Estabilizador | OSS ON | OFF los dos (trípode) | OSS ON | SteadyShot OFF | ON / OFF en trípode |
 | Extra | ráfaga Hi+, RAW | obturador electrónico (¿franjas? → mecánico) | medición puntual vinculada | temporizador 2 s, WB 3900 K | nivel electrónico (DISP) |
 
 ## Rutina de 10 s al llegar a una escena
 
-MR1 → obturación según escena → ¿luz nueva? histograma en vivo (DISP) → ¿recuadro en el ojo de TU animal? (toca la pantalla si no) → **¿tercios y horizonte?** (cuadrícula) → ráfaga corta
+MR1 → obturación según escena → ¿luz nueva? histograma en vivo (DISP) → ¿recuadro en el ojo de **tu** animal? (toca la pantalla si no) → **¿tercios y horizonte?** (cuadrícula) → ráfaga corta
 
 ## Obturación por escena (safari)
 
 quieto **1/500** · caminando **1/1000** · corriendo/agua **1/2000** · aves en vuelo **1/2500+** · atardecer quieto **1/250**
 
-A pulso, nunca por debajo de ~1/focal equivalente (zoom a tope = 525 mm eq → **1/500**); la tabla asume bean bag o apoyo.
+A pulso, nunca por debajo de ~1/focal equivalente (zoom a tope = 525 mm eq → **1/500**); la tabla asume *bean bag* o apoyo.
 
 ## Balance de blancos por escena
 
-día **5200** · nublado/tormenta **6000** · sombra **7000** · amanecer/atardecer **fijo 5200, nunca AWB** (mata el dorado) · charca focos **K 2800–4000 por prueba** · game drive **~3400** · astro **3900** · focos rojos: da igual, será mono
+día **5200** · nublado/tormenta **6000** · sombra **7000** · amanecer/atardecer **fijo 5200, nunca AWB** (mata el dorado) · charca focos **K 2800–4000 por prueba** · salida con foco **~3400** · astro **3900** · focos rojos: da igual, será mono
 
 ## Calle, arquitectura y aves
 
@@ -5770,7 +5769,7 @@ día **5200** · nublado/tormenta **6000** · sombra **7000** · amanecer/atarde
 
 **Aves:** posada 1/1000 · `Ave` · Sens. Seguim. 1–2 entre ramas · +0,7 contra el cielo · en vuelo **MR3** (1/2500, Zona, Hi+, obturador mecánico) · **barca:** 1/2000 y motor parado ([aves](08-aves.md)).
 
-## Histograma — en vivo con DISP; míralo tras CADA cambio de luz
+## Histograma — en vivo con DISP; míralo tras cada cambio de luz
 
 **Revisión:** ▶+DISP (¿toca la derecha? ¿qué parpadea?) → **rueda** = 100 % en el foco → bordes → color. · safari: montaña centrada, nada toca el borde derecho · paisaje: todo el ancho sin tocar bordes · charca: masa a la izquierda (ok) + joroba del animal sin tocar derecha · astro: montaña en el primer tercio, despegada del borde izquierdo
 
@@ -5793,7 +5792,7 @@ día **5200** · nublado/tormenta **6000** · sombra **7000** · amanecer/atarde
 
 ## Antes de arrancar cada día
 
-Volver a MR1 (restaura todo) · **formato RAW** (foto de prueba = `.ARW`) · batería + repuesto · SD con hueco · 70-350: **AF · OSS ON · bloqueo de zoom** · cargador USB-C/power bank a mano (la caja no trae cargador) · pera y microfibra · bean bag · Pixel cargado y con hueco · **diales**: delantero = velocidad, trasero = abertura (si no, intercámbialos en `Ajuste t. pers./dial`) · **C1** pantalla brillante (solo en MF) · **C3** lupa
+Volver a MR1 (restaura todo) · **formato RAW** (foto de prueba = `.ARW`) · batería + repuesto · SD con hueco · 70-350: **AF · OSS ON · bloqueo de zoom** · cargador USB-C/*power bank* a mano (la caja no trae cargador) · pera y microfibra · *bean bag* · Pixel cargado y con hueco · **diales**: delantero = velocidad, trasero = abertura (si no, intercámbialos en `Ajuste t. pers./dial`) · **C1** pantalla brillante (solo en MF) · **C3** lupa
 
 ## Enfocar una estrella (resumen)
 
@@ -5801,7 +5800,7 @@ MR2 → Verificac. luminosa para encuadrar → lupa sobre la estrella más brill
 
 ## Time-lapse y estelas (trípode)
 
-**Time-lapse de noche:** MR2 con **15 s** · `Func. capt. interv.`: intervalo **17 s**, **300** fotos (12 s de vídeo, 1 h 25 min) · power bank + `Alimentación USB` · ninguna luz en el encuadre. **Del atardecer a la noche:** A · f/2 · ISO AUTO 100–3200 · `ISO AUTO VO mín.` 15" · −0,7 · Luz de día · `Sensib. Seguim. AE` Bajo · `Prior. intervalo toma` Activar. **Estelas:** MR2 con **f/8 · ISO 100** · 15 s en la hora azul, 20–30 s de noche · AF a una farola y MF · más de 30 s: BULB (obturador mecánico) · para apilar: 20 × 15 s, intervalo 17 s → StarStaX, Lighten.
+**Time-lapse de noche:** MR2 con **15 s** · `Func. capt. interv.`: intervalo **17 s**, **300** fotos (12 s de vídeo, 1 h 25 min) · *power bank* + `Alimentación USB` · ninguna luz en el encuadre. **Del atardecer a la noche:** A · f/2 · ISO AUTO 100–3200 · `ISO AUTO VO mín.` 15" · −0,7 · Luz de día · `Sensib. Seguim. AE` Bajo · `Prior. intervalo toma` Activar. **Estelas:** MR2 con **f/8 · ISO 100** · 15 s en la hora azul, 20–30 s de noche · AF a una farola y MF · más de 30 s: BULB (obturador mecánico) · para apilar: 20 × 15 s, intervalo 17 s → StarStaX, Lighten.
 
 ---
 
@@ -5827,7 +5826,7 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
   del destino**. *Por qué:* ordenarás miles de fotos por hora de captura, y deben
   encajar con las del móvil.
 - [ ] **Prueba de polvo**: foto al cielo liso a f/11 y revisa en pantalla con
-  zoom. Motas oscuras = polvo en sensor. *Qué hacer:* nada en el viaje — se
+  zoom. Motas oscuras = polvo en sensor. *Qué hacer:* nada fuera de casa — se
   clonan en edición en un clic. Solo importa saber que están.
 - [ ] **La tarjeta**: formatéala **en la cámara** (nunca en el ordenador) y
   haz una foto de prueba. *Por qué:* la a6700 tiene una sola ranura — esa
@@ -5842,8 +5841,8 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
 - [ ] **Firmware al día**: el de la cámara y el de los objetivos (el Viltrox, por su USB-C; el del
   70-350 también: su dueño dio permiso; se
   actualizan con el objetivo montado, conectando la cámara al ordenador
-  desde <https://www.sony.es/electronics/support>). *Por qué:* en el viaje no
-  habrá wifi para esto, y un firmware viejo de objetivo puede dar AF errático.
+  desde <https://www.sony.es/electronics/support>). *Por qué:* de viaje no
+  suele haber wifi para esto, y un firmware viejo de objetivo puede dar AF errático.
 - [ ] **Creators' App emparejada** con el móvil, en casa y con wifi.
   *Por qué:* allí no hay cobertura para descargar ni configurar nada.
 
@@ -5863,7 +5862,7 @@ en lugar de descubrirlos en el safari:
   debe leerse; blando solo a un lado no (elemento descentrado → díselo al
   dueño y trabaja a 300 mm).
 - [ ] **Estabilizador (OSS)**: interruptor en ON, media pulsación — la
-  imagen del visor debe "asentarse". Foto a 350 mm a 1/100 apoyado: nítida =
+  imagen del visor debe «asentarse». Foto a 350 mm a 1/100 apoyado: nítida =
   el OSS trabaja.
 - [ ] **AF consistente**: 10 fotos seguidas al mismo objeto reenfocando
   desde lejos cada vez. ¿Las 10 igual de nítidas? *Por qué es tajante:* en
@@ -5874,7 +5873,7 @@ en lugar de descubrirlos en el safari:
 - [ ] **Bloqueo de zoom**: recoge a 70 mm, échalo, y comprueba que el zoom
   no se desliza al colgar la cámara boca abajo.
 - [ ] Actualiza su **firmware** con él montado en la cámara
-  (<https://www.sony.es/electronics/support>, busca "SEL70350G"). *Su dueño ya
+  (<https://www.sony.es/electronics/support>, busca «SEL70350G»). *Su dueño ya
   dio permiso.*
 - [ ] **Antes de usarlo**: fotografía el objetivo por todos lados (marcas, rozaduras, el estado del cristal). Cinco minutos que
   evitan una conversación incómoda a la vuelta. Y ponle **filtro
@@ -5883,7 +5882,7 @@ en lugar de descubrirlos en el safari:
 Y el mismo repaso, más corto, **el día que llegue el 11 mm**: anillos
 suaves, cristal limpio a contraluz, una foto a f/8 a un edificio lejano
 (esquinas al 100 %: deben aguantar) y otra a f/1.8 a un punto de luz de
-noche — si las "estrellas" de las esquinas salen con alas muy marcadas y
+noche — si las «estrellas» de las esquinas salen con alas muy marcadas y
 asimétricas, ese ejemplar está descentrado.
 
 ## 3 · Cada mañana antes de arrancar (2 min)
@@ -5904,7 +5903,7 @@ asimétricas, ese ejemplar está descentrado.
   - **Bloqueo de zoom**: echado al caminar (solo engancha a 70 mm), suelto
     al llegar
   - El **botón de retención de foco** cae bajo la mano izquierda: si el AF
-    se queda "congelado", mira si lo estás pulsando
+    se queda «congelado», mira si lo estás pulsando
 - [ ] Lente frontal: pera primero, microfibra si hace falta. Nunca en seco
   con arena encima (raya el cristal).
 - [ ] Bean bag en la ventanilla, cámara encendida en el regazo, tapa quitada.
@@ -5928,7 +5927,7 @@ asimétricas, ese ejemplar está descentrado.
 
 ## 5 · Tras la primera ráfaga (15 s) — ¿está saliendo bien de verdad?
 
-El repaso que separa "creo que la tengo" de "la tengo":
+El repaso que separa «creo que la tengo» de «la tengo»:
 
 - [ ] ▶ y **zoom al máximo sobre el ojo** (pulsa AF-ON y ajusta el aumento con la rueda: amplía sobre
   donde enfocó; el dial salta de foto sin perder el zoom). Lo que buscas:
@@ -5936,9 +5935,9 @@ El repaso que separa "creo que la tengo" de "la tengo":
   - Ojo blando pero otra zona nítida → el reconocimiento enganchó a otra
     cosa (el lomo, la hierba, otro animal): antes de la siguiente ráfaga,
     mira **qué** marca el recuadro; si insiste, pasa a punto único.
-  - Todo blando con "arrastre" o bordes dobles → trepidación: obturación
+  - Todo blando con «arrastre» o bordes dobles → trepidación: obturación
     arriba o apóyate.
-  - Todo blando uniforme y "lechoso" a lo lejos a mediodía → heat haze, no
+  - Todo blando uniforme y «lechoso» a lo lejos a mediodía → heat haze, no
     es tu cámara: acércate o espera.
 - [ ] **Histograma**: nada empotrado en el borde derecho (destellos del agua
   no cuentan). Animal oscuro sobre suelo claro → dos jorobas: la derecha
@@ -5987,7 +5986,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
   la Vía Láctea para componer, sin fotos de prueba a ciegas.
 - [ ] **Enfoque a estrella**: lupa (`Amplific. enfoque`) sobre la estrella más
   brillante → anillo despacio hasta el punto **más pequeño** (si engorda, te
-  pasaste; el peaking chispea al rozar el foco) → **cinta en el anillo**.
+  pasaste; el *peaking* chispea al rozar el foco) → **cinta en el anillo**.
 - [ ] Foto de prueba 20 s · ISO 1600 · temporizador 2 s. Histograma: una
   montaña en el primer tercio, **despegada** del borde izquierdo. Pegada →
   ISO 3200 (no más segundos: trazas).
@@ -6026,7 +6025,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
 - [ ] Cuando llegue el animal: ráfagas de 3–4 en sus momentos quietos
   (cabeza agachada bebiendo), varias tandas — de cada tanda se salva una.
 
-## 10 · Game drive nocturno con foco (antes de subir al vehículo)
+## 10 · Salida nocturna con foco (antes de subir al vehículo)
 
 - [ ] Sin trípode: se queda en el campamento. **OSS en ON** y SteadyShot
   también.
@@ -6046,7 +6045,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
   al Mac, carpeta del día **arrastrada** (copiar, nunca *mover*). Comprueba
   que **coincide el número de archivos** y abre 2–3 fotos del final del día
   en el destino; apunta el **espacio libre del Mac**. *Por qué es sagrado:*
-  con una sola ranura, este volcado ES la segunda copia del viaje. Una
+  con una sola ranura, este volcado **es** la segunda copia. Una
   tarjeta solo se formatea si está llena, es la más antigua y sus días están
   verificados en el Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)); la llena
   se etiqueta y se guarda **lejos del Mac**.
@@ -6095,7 +6094,7 @@ El repaso que separa "creo que la tengo" de "la tengo":
 | Ves… | Es… | Haces… |
 |---|---|---|
 | **No dispara y no sé por qué** | Por orden de frecuencia: sin tarjeta · SD con la **pestañita LOCK** subida · tarjeta llena · tapa del objetivo puesta · cámara en **MF** | Ranura, pestañita, hueco libre, tapa, interruptor AF/MF del objetivo |
-| Error o "objetivo no reconocido" | Fallo de comunicación cuerpo-objetivo | Apaga, desmonta, microfibra por los contactos dorados, remonta |
+| Error o «objetivo no reconocido» | Fallo de comunicación cuerpo-objetivo | Apaga, desmonta, microfibra por los contactos dorados, remonta |
 | De repente no enfoca nada | El interruptor **AF/MF del objetivo** se movió, o tienes pulsado su botón de retención de foco | Interruptor a AF, mano fuera del botón, y comprueba el modo en pantalla |
 | Enfoca lentísimo recorriendo todo el rango | Poco contraste en lo que apuntas (este tele no tiene limitador) | Apunta a un borde con contraste, o punto único; con hierba por medio, DMF |
 | El zoom se desliza solo al colgarla | Bloqueo de zoom suelto | Recoge a 70 mm y échalo (solo engancha ahí) |
@@ -6103,8 +6102,8 @@ El repaso que separa "creo que la tengo" de "la tengo":
 | **Franjas horizontales** en las fotos de noche | Focos LED + obturador electrónico | Pasa a obturador mecánico |
 | Estrellas como rayitas | Demasiados segundos | 20 → 15 |
 | Estrellas como bolas | Enfoque movido | Repetir enfoque a estrella y cinta |
-| Manchas fijas en todos los cielos a f/8+ | Polvo en el sensor | Ignorar en el viaje; clonar en edición |
+| Manchas fijas en todos los cielos a f/8+ | Polvo en el sensor | Ignorarlo fuera de casa; clonar en edición |
 | Zebra por media escena | Zonas quemadas | Baja exposición / compensa − / puntual |
 | Visor borroso pero fotos nítidas | Dioptrías movidas | Ruedecita del visor |
 | El visor no se enciende al acercar el ojo | La pantalla desplegada desactiva el sensor de ojo | Pliega la pantalla contra el cuerpo |
-| La cámara "no responde" tras una ráfaga larga | Buffer volcando a tarjeta | Espera unos segundos; no apagues ni saques la tarjeta |
+| La cámara «no responde» tras una ráfaga larga | Buffer volcando a tarjeta | Espera unos segundos; no apagues ni saques la tarjeta |

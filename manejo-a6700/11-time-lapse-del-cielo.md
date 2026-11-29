@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** → 🔴 avanzado en la receta B · Da por sabido: el [capítulo 4](04-configuracion-basica.md) (memoria MR2 guardada) y montar el trípode; mejor si ya hiciste la noche 1 del [capítulo 9](09-estrellas-con-tierra.md) · Te desbloquea: un vídeo de 10–20 s con el cielo girando sobre el paisaje, la serie que pasa sola del atardecer a la noche, y dos fotos más sacadas de la misma serie.
 
+<!-- indice -->
+**En este capítulo:** [Lo que necesitas](#lo-que-necesitas) · [La cuenta antes de salir](#la-cuenta-antes-de-salir) · [Receta A · Noche cerrada: el cielo girando](#receta-a--noche-cerrada-el-cielo-girando) · [Receta B · Del atardecer a la noche](#receta-b--del-atardecer-a-la-noche-la-cámara-lleva-la-exposición) · [Si sale mal…](#si-sale-mal) · [En casa: tres cosas de la misma serie](#en-casa-tres-cosas-de-la-misma-serie) · [Ejercicio](#ejercicio-dos-tardes) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 Un time-lapse son **cientos de fotos iguales, hechas una cada pocos
 segundos desde el mismo sitio**, que luego se ven seguidas como un vídeo.
 El tiempo se acelera: una hora y media de cielo cabe en doce segundos, y lo
@@ -42,7 +46,7 @@ ruido** (apilando unas pocas).
   quedan en la pantalla de toma. Tiene que ser mayor que las que vas a hacer.
 - **Frontal de luz roja** y **cinta** para fijar el anillo de enfoque.
 - **Opcional, en noches húmedas**: una **banda calefactora antirrocío USB**
-  (15–25 €) alrededor del objetivo, alimentada por el mismo power bank (si
+  (15–25 €) alrededor del objetivo, alimentada por el mismo *power bank* (si
   tiene dos salidas). Si no, el rocío empaña el cristal a mitad de serie.
 
 ## La cuenta antes de salir
@@ -70,10 +74,10 @@ para que quepan las estrellas como puntos y el intervalo de 17 s.
 |---|---|---|
 | Modo | **MR2** en el dial, y luego M | Dial superior |
 | Obturación | **15 s** (MR2 trae 20 s) | Rueda delantera |
-| Apertura | **f/1.8** (si las estrellas de las esquinas salen con "alitas", f/2.8: [capítulo 5](05-enfocar-el-11mm.md)) | Rueda trasera |
+| Apertura | **f/1.8** (si las estrellas de las esquinas salen con «alitas», f/2.8: [capítulo 5](05-enfocar-el-11mm.md)) | Rueda trasera |
 | ISO | **1600**; **3200** sin luna y lejos de luces | Derecha de la rueda de control |
 | Balance de blancos | K = **3900** (MR2) | Ya guardado |
-| Enfoque | Manual, a una estrella con lupa y peaking, y **cinta** | [Capítulo 5](05-enfocar-el-11mm.md) |
+| Enfoque | Manual, a una estrella con lupa y *peaking*, y **cinta** | [Capítulo 5](05-enfocar-el-11mm.md) |
 | `RR exposic. larga` | **Desactivar** (ya está así en la configuración básica) | `Toma → [Calid. img/grab.]` |
 | Formato | **RAW** | Compruébalo después de cargar MR2 |
 
@@ -140,7 +144,7 @@ foto a foto, con tres piezas:
 | ISO | **ISO AUTO**, mínimo **100** · máximo **3200** (`Exposición/color → [Exposición] → [ISO]`, derecha sobre ISO AUTO) | 3200 es el techo de la receta de astro |
 | `ISO AUTO VO mín.` | **15"** (`Exposición/color → [Exposición] → [ISO AUTO VO mín.]`) | Primero alarga la velocidad; después, el ISO |
 | `Compensar exp.` | **−0,7** | Si no, la cámara aclara el crepúsculo hasta que parece de día. Te has pasado si la puesta sale apagada y oscura |
-| Balance de blancos | **Fijo: Luz de día (5200 K)**. Nunca AWB | Con AWB el color salta de una foto a otra. El azul de la noche es real: déjalo |
+| Balance de blancos | **Fijo: Luz de día (≈ 5200 K)**. Nunca AWB | Con AWB el color salta de una foto a otra. El azul de la noche es real: déjalo |
 | Enfoque | Con luz, **AF a un punto lejano** (el horizonte, un monte), pasa a **MF** y pon la cinta | De noche ya no podrás enfocar a una estrella sin mover nada |
 | Obturador de la serie | `Tipo obturad. interv.` → `Obturad. electr.` | Llega a 1/8000 s, que necesitas al principio a f/2 |
 

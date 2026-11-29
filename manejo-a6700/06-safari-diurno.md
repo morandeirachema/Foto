@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** · Da por sabido: el capítulo 4 (memoria MR1 guardada) · Te desbloquea: fauna nítida desde cualquier vehículo y en cualquier tipo de safari (sabana, delta, río o bosque), con el AF trabajando para ti.
 
+<!-- indice -->
+**En este capítulo:** [Receta base](#receta-base-déjala-guardada-en-mr1) · [La rutina de 10 segundos](#la-rutina-de-10-segundos-cada-vez-que-llegas-a-una-escena) · [El AF por IA: la cámara pone el punto, tú verificas](#el-af-por-ia-la-cámara-pone-el-punto-tú-verificas) · [Exposición en la práctica](#exposición-en-la-práctica) · [Configurar una sola vez](#configurar-una-sola-vez) · [Receta por escena](#receta-por-escena-solo-tocas-la-rueda-delantera) · [Si sale mal…](#si-sale-mal) · [Composición: de foto de recuerdo a foto decente](#composición-de-foto-de-recuerdo-a-foto-decente) · [El vehículo: coche cerrado, todoterreno abierto o barca](#el-vehículo-coche-cerrado-todoterreno-abierto-o-barca) · [Tres tipos de destino](#tres-tipos-de-destino) · [Horarios](#horarios) · [Y el Pixel, mientras tanto](#y-el-pixel-mientras-tanto) · [Ejercicio](#ejercicio-una-tarde-sin-safari) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 Un safari se hace casi siempre desde un vehículo: un coche cerrado si
 conduces tú, un todoterreno abierto con guía, una barca en un río o un
 delta, o un jeep en un parque de bosque. Cambia el apoyo, la luz y el polvo;
@@ -66,8 +70,8 @@ aquí viene de serie. Tu trabajo cambia, no desaparece:
   incluso con el ojo en el visor: la pantalla sigue activa como panel táctil
   y el recuadro se arrastra con el pulgar (se ajusta en el menú de
   funcionamiento táctil, incluida la zona activa para que la nariz no
-  "enfoque"). O pasa a punto único y colócalo tú. No dispares "porque algo
-  está verde".
+  «enfoque»). O pasa a punto único y colócalo tú. No dispares «porque algo
+  está verde».
 - **Ráfaga corta**, no metralleta: 1–2 segundos y reevalúa.
 - **Verifica en la revisión**: zoom al 100 % sobre el ojo en la primera
   ráfaga de cada escena. La IA acierta muchísimo, pero cuando falla (oreja,
@@ -90,15 +94,15 @@ donde enfocas ([AF y exposición a fondo](17-af-y-exposicion-a-fondo.md)).
 ## Configurar una sola vez
 
 1. **Rango del ISO Auto**: en el menú de exposición, límite superior en
-   12800 (el Help Guide oficial indica la ruta exacta de tu firmware:
-   <https://helpguide.sony.net/ilc/2320/v1/es/>).
+   12800: `Exposición/color → [Exposición] → [ISO]`, **ISO AUTO** y, con la
+   derecha, el máximo ([todos los ajustes](19-ajustes-a6700.md)).
 2. **Reconocimiento de sujeto en Animal**, y la opción de cambiar de objetivo
    de reconocimiento (Animal ⇄ Ave) a mano en el menú Fn, para hacerlo
    sin bucear en menús.
 3. **Los mandos del 70-350** (son cuatro y están todos en el lado izquierdo
    del barrilete; revísalos cada mañana con el pulgar, sin mirar — se mueven
    solos rozando en la mochila):
-   - **AF/MF** en AF. Si "de repente no enfoca", este interruptor es el
+   - **AF/MF** en AF. Si «de repente no enfoca», este interruptor es el
      primer sospechoso.
    - **OSS en ON** (OFF solo en trípode). No tiene modos: es un ON/OFF, y el
      objetivo detecta él solo cuándo estás barriendo.
@@ -124,7 +128,7 @@ donde enfocas ([AF y exposición a fondo](17-af-y-exposicion-a-fondo.md)).
 zoom a tope son 525 mm equivalentes, así que sin apoyo no bajes de
 ~**1/500 s** aunque el animal duerma. El IBIS más el OSS dan margen real,
 pero no lo apures sujetando el equipo en volandas: con 625 g de objetivo se
-aguanta bien, y ese es justo el riesgo — confiarte. Sobre bean bag o
+aguanta bien, y ese es justo el riesgo — confiarte. Sobre *bean bag* o
 ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 **siempre con apoyo**.
 
@@ -136,7 +140,7 @@ ventanilla puedes usar la tabla tal cual; la fila de 1/250 s del atardecer es
 | El animal oscuro, el fondo bien | Compensación **+0.7/+1**, o medición puntual vinculada al punto de enfoque |
 | El recuadro de reconocimiento se va al arbusto o a otro animal | Toca en pantalla al bueno; si insiste, punto único y colócalo tú |
 | Todo lejísimos | Encuadra bien y **recorta en edición** (los 26 Mpx aguantan quedarse con la mitad del encuadre, 13 Mpx) |
-| Borroso "que tiembla" a lo lejos a mediodía | *Heat haze*: aire caliente vibrando. No es la cámara — acércate o espera a que refresque |
+| Borroso «que tiembla» a lo lejos a mediodía | *Heat haze*: aire caliente vibrando. No es la cámara — acércate o espera a que refresque |
 | El AF caza y no fija a 350 mm | Apunta a un borde con contraste (línea lomo/cielo, no la panza lisa); o punto único; o acerca tú el foco con el anillo en modo DMF |
 | Ojo del animal blando, cuerpo nítido | Revisa al 100 %: ¿el Eye AF enganchó el ojo o la oreja? Reencuadra dando más tamaño a la cabeza, o punto único al ojo |
 | Ráfaga que se atasca enseguida | Tarjeta lenta o llena: SD **UHS-II** (V60) con hueco, y ráfagas de 1–2 s |
@@ -147,11 +151,11 @@ Cinco reglas que no requieren técnica, solo acordarse:
 
 1. **Aire hacia donde mira**: deja espacio delante de la mirada o del
    movimiento del animal, no detrás. Un león pegado al borde hacia el que
-   camina "se sale" de la foto.
+   camina «se sale» de la foto.
 2. **A la altura de su ojo**: dispara desde lo más bajo que el coche permita
    (ventanilla baja, no por la escotilla del techo). El picado desde arriba
    es la firma de la foto de turista.
-3. **Mira el fondo antes de disparar**: una rama "saliendo" de la cabeza o un
+3. **Mira el fondo antes de disparar**: una rama «saliendo» de la cabeza o un
    coche detrás arruinan la foto. Medio metro de coche adelante o atrás
    suele limpiar el fondo — pídelo.
 4. **El ojo nítido o no hay foto**: la IA lo busca sola, pero la
@@ -168,8 +172,8 @@ Cinco reglas que no requieren técnica, solo acordarse:
 | Desde… | El apoyo | Lo que cambia |
 |---|---|---|
 | **Coche cerrado** (conduces tú) | **Bean bag** a caballo de la ventanilla medio subida ([qué es](15-equipo-accesorios.md#accesorios)) | Motor apagado en las tomas buenas; dispara desde la ventanilla, no desde el techo |
-| **Todoterreno abierto** (con guía: lo habitual en Botswana, Sri Lanka y muchas reservas) | El bean bag sobre la barra o el respaldo del asiento delantero; o el objetivo apoyado en el antebrazo | **Pide al guía que apague el motor** y avisa a los demás antes de moverte: cualquier movimiento hace vibrar el vehículo a 525 mm eq. Sin ventanillas entra todo el polvo: funda o bolsa de tela encima entre escenas |
-| **Barca** (ríos y deltas: el Pantanal, Botswana) | En el regazo o en el bean bag sobre la borda; nunca el trípode | Todo se mueve: **1/2000 como mínimo** aunque el animal esté quieto, estabilizador activado, motor parado al disparar. A ras del agua el punto de vista es el mejor posible: aprovéchalo |
+| **Todoterreno abierto** (con guía: lo habitual en Botswana, Sri Lanka y muchas reservas) | El *bean bag* sobre la barra o el respaldo del asiento delantero; o el objetivo apoyado en el antebrazo | **Pide al guía que apague el motor** y avisa a los demás antes de moverte: cualquier movimiento hace vibrar el vehículo a 525 mm eq. Sin ventanillas entra todo el polvo: funda o bolsa de tela encima entre escenas |
+| **Barca** (ríos y deltas: el Pantanal, Botswana) | En el regazo o en el *bean bag* sobre la borda; nunca el trípode | Todo se mueve: **1/2000 como mínimo** aunque el animal esté quieto, estabilizador activado, motor parado al disparar. A ras del agua el punto de vista es el mejor posible: aprovéchalo |
 | **Canoa baja** (*mokoro*, en el delta del Okavango) | En el regazo | Equipo mínimo, bolsa estanca, y quieto: la canoa vuelca con un movimiento brusco |
 
 **En todos:** cámara encendida con el tele montado y **siempre en el regazo**;
@@ -221,7 +225,7 @@ ajustes — está en [Safari a fondo](https://github.com/morandeirachema/a6700-n
 ## Y el Pixel, mientras tanto
 
 En el bolsillo, hace la foto *de alrededor* y el vídeo: el elefante junto al
-coche con el paisaje entero, el interior del coche a 0.5x, la gente, los
+coche con el paisaje entero, el interior del coche a 0,5x, la gente, los
 clips de 4K del recuerdo y el timelapse de la espera en la charca apoyado en
 el salpicadero. Lo que **no** le pidas: el animal lejano a 20x — ahí inventa
 detalle, y para eso está el tele ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
@@ -239,7 +243,7 @@ Sin animales salvajes cerca, el safari se entrena igual:
    (se amplía sola sobre el punto de enfoque). ¿Cuántas con el ojo nítido?
 3. **El mismo sujeto, dos encuadres**: el retrato apretado y el plano abierto
    con su entorno, sin cambiar de objetivo.
-4. **Desde un coche** parado, con el bean bag en la ventanilla: los patos de
+4. **Desde un coche** parado, con el *bean bag* en la ventanilla: los patos de
    un estanque o las palomas de una plaza.
 
 **Aprobado cuando** 15 de cada 20 ráfagas tienen el ojo nítido y cambias la
@@ -272,7 +276,7 @@ velocidad según el movimiento sin pensarlo.
 - El Pantanal y sus jaguares (National Geographic): <https://www.nationalgeographic.com/travel/article/pantanal-brazils-jaguar-country-in-photos>
 - Yala y los leopardos de Sri Lanka (Rough Guides): <https://www.roughguides.com/destinations/asia/sri-lanka/south/yala-national-park/wildlife-yala/>
 - Guía práctica para preparar un safari fotográfico: <https://photographylife.com/preparing-for-a-safari-trip-to-africa>
-- Help Guide oficial de la a6700 (menús y AF, en español): <https://helpguide.sony.net/ilc/2320/v1/es/>
+- Guía de ayuda oficial de la a6700 (menús y AF, en español): <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Sony E 70-350mm F4.5-6.3 G OSS (ficha oficial): <https://www.sony.es/lenses/products/sel70350g>
 
 <!-- nav -->

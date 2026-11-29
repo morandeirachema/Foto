@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** → 🔴 avanzado en el vuelo · Da por sabido: la [receta de safari](06-safari-diurno.md) (memoria MR1) · Te desbloquea: aves posadas con el ojo nítido desde un *hide*, aves en vuelo, y practicar fauna todo el año sin salir de España.
 
+<!-- indice -->
+**En este capítulo:** [Cuánto alcance necesitas: la cuenta](#cuánto-alcance-necesitas-la-cuenta) · [La receta: posada y en vuelo](#la-receta-posada-y-en-vuelo) · [En un hide](#en-un-hide) · [En el campo, sin hide](#en-el-campo-sin-hide) · [Aves en vuelo](#aves-en-vuelo) · [Aves de viaje: humedales y bosques tropicales](#aves-de-viaje-humedales-y-bosques-tropicales) · [Ética y ley](#ética-y-ley) · [Si sale mal…](#si-sale-mal) · [Ejercicio](#ejercicio-cuatro-mañanas) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 Las aves son la fauna más exigente: pequeñas, rápidas y desconfiadas. Por eso
 son el mejor entrenamiento para cualquier safari, y lo tienes cerca: en
 España hay aves todo el año, y los humedales y bosques tropicales a los que
@@ -73,7 +77,7 @@ desde el que las aves no te ven. Hay dos clases:
 
 1. **Llega antes del amanecer** y no salgas hasta la hora pactada: abrir la
    puerta espanta a todo el mundo.
-2. **Apoya el objetivo**: en la ventana, sobre el bean bag o sobre el soporte
+2. **Apoya el objetivo**: en la ventana, sobre el *bean bag* o sobre el soporte
    del *hide*. Muchos *hides* tienen asiento y repisa; el trípode muchas veces
    no cabe.
 3. **Silencio**: obturador electrónico, el pitido del enfoque desactivado y
@@ -92,7 +96,7 @@ está a 2 m, se ve cada rama. Elige los *hides* y las perchas por el fondo.
 ## En el campo, sin *hide*
 
 - **El coche es un *hide***: muchas aves toleran un coche parado y huyen de
-  una persona a pie. Apaga el motor y apoya el objetivo en el bean bag de la
+  una persona a pie. Apaga el motor y apoya el objetivo en el *bean bag* de la
   ventanilla, igual que en un [safari](06-safari-diurno.md#el-vehículo-coche-cerrado-todoterreno-abierto-o-barca).
 - **A pie**, despacio y sin ir directo hacia el ave: de lado, parando a menudo.
   Si cambia de comportamiento (deja de comer, te mira, se agacha), estás

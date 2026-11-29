@@ -1,6 +1,6 @@
-# 📚 Fuentes
+# 📚 Material de origen
 
-Material de origen del repo, guardado tal cual.
+Material de origen del repo, guardado tal cual. No se edita: si algo cambia, cambia en las guías.
 
 | Archivo | Qué es |
 |---|---|
@@ -8,10 +8,10 @@ Material de origen del repo, guardado tal cual.
 
 ## Qué se ha tomado de aquí
 
-- **La configuración de la cámara.** El PDF recoge cómo está configurada la a6700. Las guías de [`manejo-a6700/`](../manejo-a6700/) y [`conceptos/`](../conceptos/) proceden de esa misma versión (`a5252c3`), así que sus valores coinciden con el PDF. Las únicas diferencias son las decididas para este repo: sin vídeo, y con el retoque en Luminar.
-- **El Anexo A**, convertido en [Verificación de los menús](../manejo-a6700/15-verificacion-de-menus.md), con sus cinco hallazgos aplicados:
+- **La configuración de la cámara.** El PDF recoge cómo está configurada la a6700. Las guías de [`manejo-a6700/`](../manejo-a6700/) y [`conceptos/`](../conceptos/) proceden de esa misma versión (`a5252c3`), así que sus valores coinciden con el PDF. Las diferencias son las decididas para este repo: sin vídeo, el retoque en Luminar y los capítulos añadidos después, con sus recetas (por ejemplo, la memoria MR3 para aves). La numeración de los capítulos ha cambiado: la tabla de equivalencias está en la [introducción de manejo](../manejo-a6700/00-introduccion.md#numeración-antigua).
+- **El Anexo A**, convertido en [Verificación de los menús](../manejo-a6700/21-verificacion-de-menus.md), con sus cinco hallazgos aplicados:
   - la valla de cierre del diagrama de [diales y botones](../manejo-a6700/03-diales-y-botones.md)
-  - la restricción del obturador electrónico en el [capítulo 4](../manejo-a6700/09-safari-nocturno-charcas.md)
+  - la restricción del obturador electrónico en [fauna de noche](../manejo-a6700/07-fauna-de-noche.md) (el capítulo 4 del PDF)
   - el nombre de la captura `af-c-obturador.jpg`
   - las 11 subopciones pendientes, como lista para comprobar con C3
   - la edición de la Guía (firmware 2.00)

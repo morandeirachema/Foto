@@ -96,7 +96,7 @@ la del móvil es la que enseñas esa misma noche.
 
 Siendo honesto: saldrán estrellas y la banda de la Vía Láctea, con un
 procesado fuerte y poco margen para editar. No esperes el detalle de una
-toma de 20 segundos a f/1,8 con un sensor APS-C.
+toma de 20 segundos a f/1.8 con un sensor APS-C.
 
 ## Si sale mal…
 

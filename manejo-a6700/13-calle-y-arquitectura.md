@@ -8,6 +8,10 @@
 
 > 🔵 **Básico** → 🔴 avanzado al final · Da por sabido: los tres números ([capítulo 1](01-de-movil-a-la-a6700.md)) y el enfoque con el pulgar ([capítulo 4](04-configuracion-basica.md#enfoque-con-el-pulgar-back-button-focus)) · Te desbloquea: fotografiar gente en la calle sin perder el momento (el **enfoque por zonas**), y edificios con las verticales rectas y la luz que los explica.
 
+<!-- indice -->
+**En este capítulo:** [Qué objetivo, para qué](#qué-objetivo-para-qué) · [Calle](#calle) · [Arquitectura](#arquitectura) · [En Luminar](#en-luminar) · [Y el Pixel, mientras tanto](#y-el-pixel-mientras-tanto) · [Ejercicio](#ejercicio-tres-tardes) · [Por qué funciona](#por-qué-funciona) · [Referencias](#referencias)
+<!-- /indice -->
+
 La misma ciudad da dos fotografías opuestas. La **de calle** va de
 **momentos**: la gente no repite el gesto, así que la cámara tiene que estar
 lista antes de que pase nada. La **de arquitectura** va de **luz y geometría**:
@@ -26,7 +30,7 @@ exactos. Las dos se hacen con los dos objetivos que son tuyos, el **Viltrox
 |---|---|---|---|
 | **Viltrox 25 mm F1.7** | 37,5 mm | **El principal.** Se parece a lo que ve tu ojo atento: la escena entera con la gente a 2–5 m, el retrato con su entorno | Fachadas desde enfrente, detalles, una calle con perspectiva sin deformar |
 | **Sony E 11 mm F1.8** | 16,5 mm | **Dentro de la escena**: mercados, multitudes, a 1–2 m de la gente. Deforma lo que queda en los bordes | El edificio entero desde cerca, interiores, contrapicados, el cielo entero |
-| 70-350 (**prestado**) | 105–525 mm | Desde lejos, sin que nadie te vea: capas de gente y carteles comprimidas | Cornisas, ventanas, patrones; fachadas "aplastadas" desde lejos |
+| 70-350 (**prestado**) | 105–525 mm | Desde lejos, sin que nadie te vea: capas de gente y carteles comprimidas | Cornisas, ventanas, patrones; fachadas «aplastadas» desde lejos |
 
 **La recomendación:** sal con el **25 mm montado** y el 11 mm en la bolsa. El
 25 mm obliga a acercarse lo justo, no deforma a nadie y es el más luminoso
@@ -184,8 +188,8 @@ los grandes de forma muy parecida ([los maestros, calle](../conceptos/11-los-mae
 ### Las verticales: por qué se caen y cómo evitarlo
 
 Si **inclinas la cámara hacia arriba** para que quepa la torre, sus aristas,
-que en la realidad son paralelas, se juntan hacia arriba: el edificio "se cae
-hacia atrás". **No es culpa del objetivo**, es la perspectiva de mirar hacia
+que en la realidad son paralelas, se juntan hacia arriba: el edificio «se cae
+hacia atrás». **No es culpa del objetivo**, es la perspectiva de mirar hacia
 arriba. Cuatro soluciones, de mejor a peor:
 
 1. **Cámara a nivel y más atrás.** Con el nivel de la pantalla en cero, las
@@ -253,7 +257,7 @@ sobre el mapa.
 
 | Problema | Solución |
 |---|---|
-| El edificio "se cae hacia atrás" | Cámara a nivel y más atrás; o súbete; o corrige con **Vertical** dejando margen |
+| El edificio «se cae hacia atrás» | Cámara a nivel y más atrás; o súbete; o corrige con **Vertical** dejando margen |
 | La simetría parece torcida | Estás fuera del eje o la cámara no está a nivel en los dos sentidos |
 | El cielo quemado y la fachada bien | Compensa a −0,7 o haz un horquillado de 3 fotos |
 | La fachada plana, sin volumen | Luz de frente: vuelve cuando el sol la roce de lado |

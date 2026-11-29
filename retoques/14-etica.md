@@ -8,7 +8,7 @@
 
 > 🟢 **Iniciación** · Da por sabido: nada · Te desbloquea: saber qué es corregir y qué es manipular, y qué hacer con el GPS y la fauna amenazada.
 
-> **Tus fotos, tu decisión.** Estas normas son para **concursos** y para fotos que publiques **como documento** ("esto pasó así"). En tu álbum personal puedes usar **todas** las herramientas, también las generativas: borrar un cable, cambiar un cielo quemado o ampliar el lienzo. Lo único que pide la honestidad es **no presentar como real lo que has inventado**. Cómo sacar el máximo partido a un JPEG difícil, en [Rescatar un JPEG difícil](04-flujo-base.md#rescatar-un-jpeg-difícil).
+> **Tus fotos, tu decisión.** Estas normas son para **concursos** y para fotos que publiques **como documento** («esto pasó así»). En tu álbum personal puedes usar **todas** las herramientas, también las generativas: borrar un cable, cambiar un cielo quemado o ampliar el lienzo. Lo único que pide la honestidad es **no presentar como real lo que has inventado**. Cómo sacar el máximo partido a un JPEG difícil, en [Rescatar un JPEG difícil](04-flujo-base.md#rescatar-un-jpeg-difícil).
 
 ## 14.1. Corregir no es cambiar la escena
 
@@ -37,7 +37,7 @@ En fotografía documental, de naturaleza y de viaje, la línea general es: **pue
 Muchas cámaras y todos los móviles guardan la **ubicación GPS** en el archivo. Para especies amenazadas (rinocerontes, pangolines, grandes felinos, aves en el nido), publicar la ubicación exacta puede ayudar a los cazadores furtivos.
 
 - **Antes de publicar** fotos de especies amenazadas, **quita la ubicación** del archivo exportado. La documentación de exportación de Skylum no menciona una opción para quitar metadatos. En macOS, Apple documenta cómo hacerlo en la app **Fotos** (Imagen → Ubicación → Ocultar ubicación). En **Vista Previa**, Herramientas → Mostrar inspector enseña la ubicación; que desde ahí se pueda eliminar está por comprobar ([PENDIENTES](../PENDIENTES.md)).
-- **No des la ubicación exacta en el texto** ("cerca del lodge X, junto al río Y").
+- **No des la ubicación exacta en el texto** («cerca del lodge X, junto al río Y»).
 
 ## 14.4. Personas
 
