@@ -7,8 +7,8 @@
 ![Sony a6700](https://img.shields.io/badge/cámara-Sony%20a6700-1D1D1F)
 ![Luminar for Desktop 1.29.x](https://img.shields.io/badge/retoque-Luminar%201.29.x-B4561C)
 ![Idioma: español](https://img.shields.io/badge/idioma-español-5F6368)
-![69 capítulos](https://img.shields.io/badge/capítulos-69-2E7D32)
-![PDF para imprimir](https://img.shields.io/badge/PDF-8%20para%20imprimir-5F6368)
+![75 capítulos](https://img.shields.io/badge/capítulos-75-2E7D32)
+![PDF para imprimir](https://img.shields.io/badge/PDF-10%20para%20imprimir-5F6368)
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Elephants_rushing_to_water_%28Etosha%2C_2013%29.jpg/1920px-Elephants_rushing_to_water_%28Etosha%2C_2013%29.jpg" alt="Elefantes corriendo hacia una charca en Etosha" width="100%">
 
@@ -27,19 +27,21 @@
 - **Si empiezas de cero:** la [ruta de aprendizaje](RUTA.md), etapa a etapa, con su [autoevaluación](AUTOEVALUACION.md) ([test interactivo](https://claude.ai/artifact/1yTeKxkdNnTppF4gxWEkky)).
 - **Si vas a disparar ya:** busca tu tema en el [índice](INDICE.md) (safari, aves, noche, astro, time-lapse, estelas, calle, arquitectura, casa) e imprime la [chuleta](pdf/chuleta.pdf).
 - **Si te ha salido mal una foto:** el [índice por problema](INDICE.md#por-problema-la-foto-sale): movida, oscura, quemada, con ruido, torcida…
+- **Si quieres un time-lapse de una noche entera desde casa:** la sección [time-lapse](time-lapse/README.md), de la tarde a la mañana, con su [chuleta](pdf/chuleta-time-lapse.pdf).
 - **Si ya tienes las fotos:** el [flujo base en Luminar](retoques/04-flujo-base.md), en diez pasos.
 - **Para mejorar:** [tu diagnóstico y el plan de doce semanas](conceptos/12-como-mejorar.md), y [los maestros](conceptos/11-los-maestros.md): por qué funcionan sus fotos y cuáles puedes hacer tú.
 - **Qué comprar (y qué no):** [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md).
 
 > **El equipo:** Sony a6700 (APS-C, factor 1,5) · Sony E 11 mm F1.8 (astro y paisaje, 16,5 mm equivalentes) · Viltrox AF 25 mm F1.7 Air (retrato, calle y poca luz, 37,5 mm equivalentes) · Sony E 70-350 mm F4.5-6.3 G OSS (fauna, 105–525 mm equivalentes; **prestado**) · Google Pixel 10 Pro · Luminar for Desktop 1.29.x (Luminar Neo) en macOS.
 
-## 🗺️ Las cuatro secciones
+## 🗺️ Las cinco secciones
 
 ```mermaid
 flowchart LR
     C["🧠 1 · Conceptos<br/>la luz, la exposición,<br/>la composición"] --> M["🎛️ 2 · Manejo de la a6700<br/>menús, botones,<br/>recetas por tema"]
     M --> R["🎨 3 · Retoques<br/>Luminar, del JPEG<br/>a la foto terminada"]
     P["📱 4 · Manejo del Pixel 10 Pro<br/>la segunda cámara"] -.-> R
+    M --> T["⏱️ 5 · Time-lapse<br/>una noche entera<br/>desde la ventana"]
 ```
 
 | Sección | Qué resuelve | Capítulos | Empieza por | Todo junto |
@@ -48,8 +50,9 @@ flowchart LR
 | [`manejo-a6700/`](manejo-a6700/) | La cámara: del móvil a la a6700, los menús y los botones, la configuración, las **recetas por tema** (fauna y aves, el cielo de noche, la ciudad y la casa), los objetivos, el equipo y la referencia de cada ajuste | 23 | [1 · Del móvil a la a6700](manejo-a6700/01-de-movil-a-la-a6700.md) | [Índice](manejo-a6700/README.md) · [PDF](pdf/guia-manejo-a6700.pdf) |
 | [`retoques/`](retoques/) | Luminar desde cero y con números concretos: el flujo base, los ajustes locales, safari, paisaje, ciudad y noche, exportar e imprimir; comprobado con la documentación de Skylum | 20 | [4 · El flujo base](retoques/04-flujo-base.md) | [Índice](retoques/README.md) · [PDF](pdf/guia-retoques.pdf) |
 | [`manejo-pixel-10-pro/`](manejo-pixel-10-pro/) | El móvil: qué foto es suya y cuál de la a6700, la aplicación Cámara, el zoom, recetas por escena, los controles Pro y la IA | 13 | [1 · De la a6700 al Pixel](manejo-pixel-10-pro/01-de-la-a6700-al-pixel.md) | [Índice](manejo-pixel-10-pro/README.md) · [PDF](pdf/guia-manejo-pixel-10-pro.pdf) |
+| [`time-lapse/`](time-lapse/) | Un proyecto con la a6700: **un time-lapse de la tarde a la mañana desde una ventana de casa**. El plan con las horas de luz, la ventana sin reflejos, los ajustes con una tarde de prueba, la noche hora a hora y el montaje del vídeo | 6 | [1 · El plan](time-lapse/01-el-plan.md) | [Índice](time-lapse/README.md) · [PDF](pdf/guia-time-lapse.pdf) |
 
-El **índice de cada sección** tiene la lista de capítulos con lo que resuelve cada uno y una tabla de «si te pasa esto, lee esto». Las cuatro funcionan igual:
+El **índice de cada sección** tiene la lista de capítulos con lo que resuelve cada uno y una tabla de «si te pasa esto, lee esto». Las cinco funcionan igual:
 
 - Capítulos numerados (`NN-nombre.md`: número de archivo = número de capítulo), agrupados en partes, con navegación anterior/siguiente.
 - Cada capítulo abre con su **nivel**: 🟢 **Iniciación** (nunca has manejado una cámara en serio) · 🔵 **Básico** (las recetas) · 🔴 **Avanzado** (el porqué y la foto que no es correcta, sino buena), con lo que da por sabido y lo que te desbloquea.
@@ -63,13 +66,14 @@ El **índice de cada sección** tiene la lista de capítulos con lo que resuelve
 |---|---|---|
 | 📋 [Chuleta de la a6700](manejo-a6700/22-chuleta.md) | Todas las recetas de cámara en una cara | [chuleta.pdf](pdf/chuleta.pdf) |
 | 📋 [Chuleta del Pixel 10 Pro](manejo-pixel-10-pro/13-chuleta.md) | Las recetas del móvil en una cara | [chuleta-pixel.pdf](pdf/chuleta-pixel.pdf) |
+| 📋 [Chuleta del time-lapse](time-lapse/06-chuleta.md) | La noche entera desde la ventana: horario, ajustes e intervalómetro en una cara | [chuleta-time-lapse.pdf](pdf/chuleta-time-lapse.pdf) |
 | ✅ [Verificación in situ](manejo-a6700/23-verificacion-in-situ.md) | Comprobaciones por momento del día | [verificacion-in-situ.pdf](pdf/verificacion-in-situ.pdf) |
 | ✏️ [Cuaderno de composición](conceptos/08-cuaderno-de-composicion.md) | 20 ejercicios para tachar | [cuaderno-de-composicion.pdf](pdf/cuaderno-de-composicion.pdf) |
-| 📚 Cada sección completa | Conceptos, manejo de la a6700, retoques y manejo del Pixel, en A4 | [conceptos](pdf/guia-conceptos.pdf) · [a6700](pdf/guia-manejo-a6700.pdf) · [retoques](pdf/guia-retoques.pdf) · [Pixel](pdf/guia-manejo-pixel-10-pro.pdf) |
+| 📚 Cada sección completa | Conceptos, manejo de la a6700, retoques, manejo del Pixel y time-lapse, en A4 | [conceptos](pdf/guia-conceptos.pdf) · [a6700](pdf/guia-manejo-a6700.pdf) · [retoques](pdf/guia-retoques.pdf) · [Pixel](pdf/guia-manejo-pixel-10-pro.pdf) · [time-lapse](pdf/guia-time-lapse.pdf) |
 
 ## 📁 Qué hay en cada carpeta
 
-**Para aprender:** las cuatro secciones de arriba, y en la raíz la [ruta](RUTA.md), el [índice](INDICE.md) y la [autoevaluación](AUTOEVALUACION.md).
+**Para aprender:** las cinco secciones de arriba, y en la raíz la [ruta](RUTA.md), el [índice](INDICE.md) y la [autoevaluación](AUTOEVALUACION.md).
 
 **Para revisar el repo** (no hace falta para aprender):
 
@@ -92,9 +96,9 @@ El **índice de cada sección** tiene la lista de capítulos con lo que resuelve
 
 ```sh
 python3 tools/comprobar.py                # comprueba enlaces, anclas, numeración, recuentos, plantilla y chuletas
-./pdf/generar.sh                          # regenera todo: navegación, guías completas y los 8 PDF
-./pdf/generar.sh chuleta                  # uno solo: chuleta · chuleta-pixel · verificacion-in-situ · cuaderno-de-composicion
-                                          #           guia-conceptos · guia-manejo-a6700 · guia-retoques · guia-manejo-pixel-10-pro
+./pdf/generar.sh                          # regenera todo: navegación, guías completas y los 10 PDF
+./pdf/generar.sh chuleta                  # uno solo: chuleta · chuleta-pixel · chuleta-time-lapse · verificacion-in-situ · cuaderno-de-composicion
+                                          #           guia-conceptos · guia-manejo-a6700 · guia-retoques · guia-manejo-pixel-10-pro · guia-time-lapse
 ./pdf/generar-guia.sh retoques --no-pdf   # una sección: navegación + guia-completa.md, sin PDF
 ```
 

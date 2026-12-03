@@ -8,7 +8,7 @@
 
 ---
 
-El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruza: busca **tu tema** (qué quieres fotografiar), **tu problema** (qué te ha salido mal) o **tu pregunta**, y salta al sitio. Para aprender en orden desde cero, la [ruta de aprendizaje](RUTA.md).
+El repo tiene setenta y cinco capítulos en cinco secciones. Este índice los cruza: busca **tu tema** (qué quieres fotografiar), **tu problema** (qué te ha salido mal) o **tu pregunta**, y salta al sitio. Para aprender en orden desde cero, la [ruta de aprendizaje](RUTA.md).
 
 ## Por tema
 
@@ -19,7 +19,7 @@ El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruz
 | 🐦 **Aves** (*hides* en España, vuelo, humedales) | [Manejo 8](manejo-a6700/08-aves.md) | [El alcance, la cuenta](manejo-a6700/08-aves.md#cuánto-alcance-necesitas-la-cuenta) | [Retoques 7](retoques/07-safari.md) | [Los maestros, aves](conceptos/11-los-maestros.md#aves) | [Cuatro mañanas](manejo-a6700/08-aves.md#ejercicio-cuatro-mañanas) |
 | ⭐ **Estrellas con paisaje** | [Manejo 5 · Enfocar](manejo-a6700/05-enfocar-el-11mm.md) · [Manejo 9](manejo-a6700/09-estrellas-con-tierra.md) | [La hiperfocal](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito) · [§9 · La regla NPF](conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) | [Retoques 9.2](retoques/09-noche.md#92-cielo-estrellado-y-vía-láctea) | [Los maestros, cielo](conceptos/11-los-maestros.md#el-cielo-de-noche) | [Tres noches](manejo-a6700/09-estrellas-con-tierra.md) |
 | 🌌 **La noche completa** (Vía Láctea, star trails, apilado) | [Manejo 10](manejo-a6700/10-astrofotografia.md) | [La mirada, de noche](conceptos/10-la-mirada.md#y-de-noche-en-una-pantalla) | [Retoques 9](retoques/09-noche.md) | [Los maestros, cielo](conceptos/11-los-maestros.md#el-cielo-de-noche) | [Dos noches](manejo-a6700/10-astrofotografia.md#ejercicio-dos-noches-aunque-tu-cielo-sea-malo) |
-| ⏱️ **Time-lapse** | [Manejo 11](manejo-a6700/11-time-lapse-del-cielo.md) | [La cuenta](manejo-a6700/11-time-lapse-del-cielo.md#la-cuenta-antes-de-salir) | [Retoques 11 · En serie](retoques/11-trabajar-en-serie.md) | [Los maestros, el tiempo](conceptos/11-los-maestros.md#el-tiempo) | [Dos tardes](manejo-a6700/11-time-lapse-del-cielo.md#ejercicio-dos-tardes) |
+| ⏱️ **Time-lapse** | [Manejo 11](manejo-a6700/11-time-lapse-del-cielo.md) · [una noche entera desde casa](time-lapse/README.md) | [La cuenta](manejo-a6700/11-time-lapse-del-cielo.md#la-cuenta-antes-de-salir) · [el plan de la noche](time-lapse/01-el-plan.md) | [Retoques 11 · En serie](retoques/11-trabajar-en-serie.md) · [montar el vídeo](time-lapse/05-montar-el-video.md) | [Los maestros, el tiempo](conceptos/11-los-maestros.md#el-tiempo) | [Dos tardes](manejo-a6700/11-time-lapse-del-cielo.md#ejercicio-dos-tardes) · [la tarde de prueba](time-lapse/03-los-ajustes.md#la-tarde-de-prueba) |
 | 🚗 **Estelas de tráfico** | [Manejo 12](manejo-a6700/12-estelas-de-trafico.md) | [§9 · El tiempo](conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad) | [Retoques 12](retoques/12-varias-fotos.md) | [Los maestros, el tiempo](conceptos/11-los-maestros.md#el-tiempo) | [Una tarde](manejo-a6700/12-estelas-de-trafico.md#ejercicio-una-tarde) |
 | 🚶 **Calle** | [Manejo 13](manejo-a6700/13-calle-y-arquitectura.md) | [El enfoque por zonas](manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas) | [Retoques 8.4](retoques/08-paisaje.md#84-ciudad-calle-y-arquitectura) | [Los maestros, calle](conceptos/11-los-maestros.md#calle) | [Tres tardes](manejo-a6700/13-calle-y-arquitectura.md#ejercicio-tres-tardes) |
 | 🏛️ **Arquitectura** | [Manejo 13](manejo-a6700/13-calle-y-arquitectura.md#arquitectura) | [Las verticales](manejo-a6700/13-calle-y-arquitectura.md#las-verticales-por-qué-se-caen-y-cómo-evitarlo) | [Retoques 8.4](retoques/08-paisaje.md#84-ciudad-calle-y-arquitectura) | [Los maestros, arquitectura](conceptos/11-los-maestros.md#arquitectura) | [Un edificio, tres luces](manejo-a6700/13-calle-y-arquitectura.md#ejercicio-tres-tardes) |
@@ -60,6 +60,7 @@ El repo tiene casi setenta capítulos en cuatro secciones. Este índice los cruz
 - **¿Qué miro nada más disparar?** → [la revisión de 10 segundos](conceptos/03-histograma.md#acabas-de-disparar-qué-mirar-en-10-segundos)
 - **¿Está bien expuesta?** → [el histograma por escenario](conceptos/03-histograma.md)
 - **¿Dónde enfoco para que salga todo nítido?** → [la hiperfocal, explicada](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)
+- **¿Un time-lapse de toda la noche, de la tarde a la mañana, desde casa?** → [time-lapse de una noche entera](time-lapse/README.md): [el plan](time-lapse/01-el-plan.md), [la ventana](time-lapse/02-la-ventana.md), [los ajustes](time-lapse/03-los-ajustes.md) y la [chuleta](pdf/chuleta-time-lapse.pdf)
 - **¿Qué objetivo para retratos o interiores con poca luz?** → [el Viltrox 25 mm](manejo-a6700/16-viltrox-25mm.md)
 - **¿Qué es esta línea del menú?** → [el menú completo](manejo-a6700/20-menu-completo.md) · [todos los ajustes](manejo-a6700/19-ajustes-a6700.md)
 

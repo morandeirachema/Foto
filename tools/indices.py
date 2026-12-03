@@ -13,7 +13,7 @@ import re
 import sys
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
-SECCIONES = ("conceptos", "manejo-a6700", "retoques", "manejo-pixel-10-pro")
+SECCIONES = ("conceptos", "manejo-a6700", "retoques", "manejo-pixel-10-pro", "time-lapse")
 LINEAS, APARTADOS = 200, 5
 BLOQUE = re.compile(r"<!-- indice -->\n.*?\n<!-- /indice -->\n\n", re.S)
 

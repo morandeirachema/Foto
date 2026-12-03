@@ -10,6 +10,14 @@
 
 Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo**. El detalle está en el historial de git; lo que queda por comprobar, en [PENDIENTES](PENDIENTES.md).
 
+## 3 de diciembre de 2026
+
+**Sección nueva: [time-lapse de una noche entera](time-lapse/README.md)**
+- Un proyecto con la a6700: unas 2.000 fotos, una cada 30 s, de las 17:00 a la mañana siguiente, desde una ventana de casa. Seis capítulos y una [chuleta](pdf/chuleta-time-lapse.pdf) de una cara.
+- [El plan](time-lapse/01-el-plan.md): las horas de luz de A Coruña en diciembre (cálculo de la guía). **A las 8:00 todavía es de noche**: para acabar de día, hasta las 9:40. El intervalo, la tarjeta (unas 2.400 fotos en RAW & JPEG en 128 GB) y la corriente por USB, con los datos de la Guía de ayuda de Sony.
+- [La ventana](time-lapse/02-la-ventana.md): el polvo del sensor (se ve en la foto de referencia), los reflejos de la habitación y el cristal. [Los ajustes](time-lapse/03-los-ajustes.md), con una tarde de prueba antes de la noche larga; [la noche hora a hora](time-lapse/04-la-noche.md); y [el montaje](time-lapse/05-montar-el-video.md) con Imaging Edge Desktop, con tres vídeos de la misma serie.
+- Lo que solo se sabe disparando va a [PENDIENTES](PENDIENTES.md) § 2 y § 3.
+
 ## 30 de noviembre de 2026
 
 **Más profesional y más fácil de seguir** ([informe](informes/auditoria-de-estilo.md))
