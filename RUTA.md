@@ -8,7 +8,7 @@
 
 ---
 
-Este repo tiene más de sesenta capítulos. Esta ruta recorre las tres secciones de la cámara: [conceptos](conceptos/README.md), [manejo de la a6700](manejo-a6700/README.md) y [retoques con Luminar](retoques/README.md) (el [Pixel 10 Pro](manejo-pixel-10-pro/README.md) va aparte). Esta página es el **orden** para leerlos si empiezas de cero. Avanza por etapas: no pases a la siguiente hasta poder responder a las preguntas de **«Lo dominas cuando…»** de la etapa en la que estás.
+Este repo tiene más de setenta capítulos. Esta ruta recorre las tres secciones de la cámara: [conceptos](conceptos/README.md), [manejo de la a6700](manejo-a6700/README.md) y [retoques con Luminar](retoques/README.md) (el [Pixel 10 Pro](manejo-pixel-10-pro/README.md) y el [time-lapse de una noche entera](time-lapse/README.md) van aparte). Esta página es el **orden** para leerlos si empiezas de cero. Avanza por etapas: no pases a la siguiente hasta poder responder a las preguntas de **«Lo dominas cuando…»** de la etapa en la que estás.
 
 ```mermaid
 flowchart LR
@@ -166,6 +166,7 @@ No es «hacer más fotos»: es subir **un escalón cada vez** (**nítida → bie
 - Revisa tus fotos con la [lista de errores típicos](retoques/16-errores-y-lista.md) y edita en serie con coherencia ([retoques 11](retoques/11-trabajar-en-serie.md)).
 - Mira lo que te falta de equipo **después** de agotar lo que tienes: [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md).
 - Aprende a usar **la segunda cámara**: el [Pixel 10 Pro](manejo-pixel-10-pro/README.md) hace lo que la a6700 no hace o no tiene a mano (lo muy ancho, el macro, la foto de grupo, la calle sin que nadie se fije). Empieza por [qué foto es de cada cámara](manejo-pixel-10-pro/01-de-la-a6700-al-pixel.md); queda fuera de las etapas 0–3 y de la autoevaluación.
+- Un proyecto largo con todo lo aprendido: el [time-lapse de una noche entera](time-lapse/README.md), de la tarde a la mañana desde una ventana de casa. Da por sabida la receta B del [time-lapse del cielo](manejo-a6700/11-time-lapse-del-cielo.md); también queda fuera de las etapas 0–3 y de la autoevaluación.
 
 ---
 

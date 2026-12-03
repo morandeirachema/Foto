@@ -63,4 +63,4 @@ De las especificaciones de Google:
 
 ---
 
-Sección anterior: [🎨 Retoques](../retoques/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)
+Sección anterior: [🎨 Retoques](../retoques/README.md) · Siguiente: [⏱️ Time-lapse de una noche entera](../time-lapse/README.md) · [🏠 Inicio](../README.md) · [✅ Pendientes](../PENDIENTES.md)

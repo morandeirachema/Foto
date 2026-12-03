@@ -2849,6 +2849,11 @@ sin perder una noche.
 > noche salen demasiado oscuras, baja la compensación a −0,3 o sube el
 > máximo de ISO AUTO a 6400. Apunta lo que veas en [PENDIENTES](../PENDIENTES.md).
 
+**Una noche entera.** Para alargar esta receta de la tarde a la mañana
+siguiente (16 horas, unas 2.000 fotos, desde una ventana de casa), la
+sección [time-lapse de una noche entera](../time-lapse/README.md) tiene el
+plan con las horas de luz, la ventana sin reflejos y una tarde de prueba.
+
 **El parpadeo.** En las series de exposición automática puede verse un
 parpadeo leve en el vídeo: cambios pequeños de brillo de una foto a otra.
 Se reduce con la apertura fija, el balance fijo y `Sensib. Seguim. AE` en

@@ -9,8 +9,8 @@ Ordenadas por **lo que necesitas tener en la mano**: cuando tengas la cámara de
 | Sección | Abiertas | Qué necesitas | Por dónde empezar |
 |---|:---:|---|---|
 | [1 · RAW](#1--urgente-que-la-cámara-dispare-en-raw) | 5 | La cámara | **Lo primero de todo**: un archivo `.ARW` |
-| [2 · Con la cámara](#2--con-la-cámara-en-la-mano) | 15 | La a6700 y los objetivos | El modelo y el firmware del Viltrox |
-| [3 · Con Luminar y el Mac](#3--con-luminar-y-el-mac) | 25 | Luminar, el Mac y tus fotos | La versión, **Transform** con un JPEG y los rangos de los deslizadores |
+| [2 · Con la cámara](#2--con-la-cámara-en-la-mano) | 18 | La a6700 y los objetivos | El modelo y el firmware del Viltrox |
+| [3 · Con Luminar y el Mac](#3--con-luminar-y-el-mac) | 26 | Luminar, el Mac y tus fotos | La versión, **Transform** con un JPEG y los rangos de los deslizadores |
 | [4 · Con el Pixel](#4--con-el-pixel-en-la-mano) | 12 | El móvil | La versión y los controles Pro |
 | [5 · Datos y decisiones](#5--datos-y-decisiones) | 12 | Tú | **El modelo de tu trípode** |
 | [Hechas](#hechas) | — | — | Lo ya cerrado, para no repetirlo |
@@ -52,6 +52,9 @@ La a6700 y sus objetivos. Cada prueba dice qué mirar; si no coincide con la gu�
 
 - [ ] **Time-lapse, receta B** ([capítulo 11](manejo-a6700/11-time-lapse-del-cielo.md#receta-b--del-atardecer-a-la-noche-la-cámara-lleva-la-exposición)): haz la serie de prueba de 60 fotos durante una puesta. ¿Cómo salen las últimas, ya de noche: demasiado oscuras, bien o grises? ¿Se nota parpadeo en el vídeo? Con eso ajusto la compensación (−0,7) y el máximo de ISO AUTO (3200) de la receta.
 - [ ] Con `Prior. intervalo toma` en `Activar`, ¿qué hace la cámara cuando la exposición ya no cabe en el intervalo: sube el ISO, oscurece la foto o acorta la velocidad? Mira la velocidad y el ISO de las últimas fotos de la serie. Sony no lo explica.
+- [ ] **Time-lapse de una noche entera, la tarde de prueba** ([time-lapse 3](time-lapse/03-los-ajustes.md#la-tarde-de-prueba)): con `Alimentación USB` en `Activar` y un cargador USB-PD de 18 W o más, ¿baja la batería? Apunta el porcentaje antes y después de las 300 fotos. Sony dice que no se carga, pero no si se gasta. Y ¿cómo salen las fotos de las 19:30 con −0,7: grises, bien u oscuras?
+- [ ] **Qué muestra la pantalla durante la serie** (la imagen en vivo, un contador de fotos o nada). Sony no lo detalla; con eso se escribe cómo saber si la serie sigue ([time-lapse 4](time-lapse/04-la-noche.md#sigue-disparando)). Y ¿bloquea **Fn** (`Bloqueo dial/rueda`) las ruedas durante la serie?
+- [ ] **La noche larga** ([time-lapse 4](time-lapse/04-la-noche.md)): ¿llegó a las 2.000 fotos? ¿Hubo parpadeo, reflejos o cristal empañado? ¿Qué velocidad e ISO usó la cámara de madrugada? Con eso se cierra la receta.
 
 ### Soportes
 
@@ -89,6 +92,7 @@ La a6700 y sus objetivos. Cada prueba dice qué mirar; si no coincide con la gu�
 
 - [ ] **Imaging Edge Desktop** (*Viewer*): Sony lo da como compatible con macOS 14, 15 y 26, y tu Mac tiene macOS 27.2. ¿Se instala y funciona? Si funciona, ¿ordena bien los JPEG exportados de Luminar? Viewer los ordena por la fecha y la hora de la toma, así que Luminar tiene que conservarlas al exportar ([capítulo 11](manejo-a6700/11-time-lapse-del-cielo.md#1--el-vídeo)).
 - [ ] **DaVinci Resolve** (la alternativa si Viewer no funciona): al importar la carpeta de un time-lapse, ¿reconoce las fotos numeradas como un solo clip, como dice el [capítulo 11](manejo-a6700/11-time-lapse-del-cielo.md#1--el-vídeo)? No está comprobado en tu Mac.
+- [ ] **Viewer con 2.000 fotos** ([time-lapse 5](time-lapse/05-montar-el-video.md#3--el-primer-vídeo-sin-editar)): Sony no documenta a cuántos fotogramas por segundo ni a qué tamaño monta el vídeo, ni qué hace con fotos 3:2 en *Trimming*. Apunta las opciones del cuadro de diálogo y cuánto tarda.
 - [ ] **Quitar la ubicación de una foto:** Apple documenta cómo en la app Fotos (Imagen → Ubicación → Ocultar ubicación). ¿Se puede también desde Vista Previa (Herramientas → Mostrar inspector)? ([retoques, 14.3](retoques/14-etica.md))
 
 ### Fotos de muestra para las recetas
