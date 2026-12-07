@@ -1,6 +1,6 @@
 # Límites técnicos y buenas prácticas al editar JPEG directos de cámara (Sony a6700, 8 bits, sRGB), a noviembre de 2026
 
-> Versión en castellano, verificada el 22 de noviembre de 2026, de `jpeg_limits_and_workflow.md` (original en inglés, retirado del repo; queda en el historial de git, commit `0ad034a`) (el original en inglés se conserva). Conserva la misma estructura y el mismo contenido; solo añade el estado de verificación de cada hallazgo y las correcciones. El registro de la verificación está en [`../verificacion-de-datos/limites-del-jpeg.md`](../verificacion-de-datos/limites-del-jpeg.md). Las citas literales se dejan en su idioma original.
+> Versión en castellano, verificada el 22 de noviembre de 2026, de `jpeg_limits_and_workflow.md` (original en inglés, retirado del repo; queda en el historial de git, commit `ab27ba0`) (el original en inglés se conserva). Conserva la misma estructura y el mismo contenido; solo añade el estado de verificación de cada hallazgo y las correcciones. El registro de la verificación está en [`../verificacion-de-datos/limites-del-jpeg.md`](../verificacion-de-datos/limites-del-jpeg.md). Las citas literales se dejan en su idioma original.
 
 Estados de verificación:
 - **✅ comprobado**: la página se abrió en esta verificación y respalda lo que se le atribuye. Si lleva "Matiz", el fondo se sostiene pero hay un detalle que conviene conocer.
