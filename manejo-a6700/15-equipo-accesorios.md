@@ -36,7 +36,7 @@ un 20–40 %.
 > baterías con su cargador, el kit de limpieza, los adaptadores tipo M y la
 > cinta ya están en casa. **No queda nada imprescindible por comprar**: el
 > estado al día está en
-> [la lista de la compra](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-la-compra.md), con precios y
+> [la lista de la compra](../sources/a6700-namibia/plan/lista-de-la-compra.md), con precios y
 > urgencias. Las secciones de abajo explican **por qué** se eligió cada
 > cosa; siguen valiendo como referencia aunque ya no haya que comprarla.
 
@@ -67,7 +67,7 @@ Dos peculiaridades que se asumen (y que esta guía ya tiene en cuenta):
 
 - **Una sola ranura de tarjeta** (SD UHS-II): no hay copia automática en
   segunda tarjeta. La segunda copia, de viaje, es el **volcado nocturno al
-  Mac** ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) — con esta cámara no es
+  Mac** ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) — con esta cámara no es
   opcional.
 - **La caja no trae cargador**: la batería se carga por USB-C en la propia
   cámara. Funciona (y un *power bank* la revive en el campo), y el cargador doble
@@ -148,7 +148,7 @@ lo hace el móvil, que enfoca a 3 cm
   sobra presupuesto): la a6700 tiene una sola ranura y es UHS-II — una SD
   lenta atasca las ráfagas. **Viajan dos**: las llenas son la otra copia de
   sus días mientras no haya que reutilizarlas, y cuándo y cómo se reutiliza
-  una está en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+  una está en [logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 ### V30, V60 o V90: qué cambia de verdad
 
 La etiqueta **V** es la velocidad de **escritura sostenida** garantizada
@@ -194,7 +194,7 @@ frenan.
   y, **opcional y recomendado**, un **SSD portátil USB-C** — el de 500 GB que
   ya tienes da dos copias de todo un viaje (si comprases uno: Samsung T7 o
   SanDisk Extreme de 1 TB, 90–150 €). La cuenta en fotos y el paso a paso,
-  en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+  en [logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 - **2 baterías NP-FZ100 extra** (originales de segunda mano o compatibles de
   marca conocida) + **cargador doble por USB (~30–40 €)**: la caja no trae
   cargador. La cámara carga por USB-C — un *power bank* la revive en el campo
@@ -203,7 +203,7 @@ frenan.
 - **Adaptadores de enchufe del destino + una regleta europea pequeña**:
   mira qué enchufe se usa en cada país antes de salir, y con la regleta un solo
   adaptador da servicio a todos los cargadores a la vez
-  ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 - **Intervalómetro: no hace falta.** Viene integrado en la cámara
   (`Func. capt. interv.`) — un cable menos que comprar y que perder.
 - **Trípode**: uno de viaje estable es suficiente (K&F Concept, Manfrotto
@@ -229,7 +229,7 @@ frenan.
   y sirven para los tres. Con eso: un **filtro protector**
   (~25–40 €) contra el polvo de las pistas para el que lleves puesto —para astro,
   siempre sin filtro—, y si te pica el paisaje
-  ([Paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)), un **ND1000** (~25–40 €)
+  ([Paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)), un **ND1000** (~25–40 €)
   para olas y niebla de 30 s a plena luz y un **polarizador circular**
   (~20–30 €) solo para el tele: en el 11 mm oscurece el cielo a trozos.
   (Ojo: con el step-up montado no entra el parasol del 11 mm.)

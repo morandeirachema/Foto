@@ -2,6 +2,7 @@
 """Comprueba la coherencia del repo. Uso: python3 tools/comprobar.py
 
 - Enlaces relativos: el archivo existe y, si llevan #ancla, el encabezado también.
+  (sources/a6700-namibia/ es material de origen, tal cual: se comprueban los enlaces que llegan allí, no sus archivos).
 - Bloques de código: ninguna valla ``` sin cerrar (en GitHub ocultaría el resto).
 - Capítulos: en conceptos/, manejo-a6700/, retoques/, manejo-pixel-10-pro/ y time-lapse/, el H1 de NN-*.md empieza por "# N.".
 - Navegación: cada capítulo tiene sus bloques <!-- nav --> y, si es largo, su «En este capítulo» al día
@@ -29,6 +30,7 @@ import unicodedata
 
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 SECCIONES = ("conceptos", "manejo-a6700", "retoques", "manejo-pixel-10-pro", "time-lapse")  # el orden de lectura
+ARCHIVO = "sources/a6700-namibia/"  # el repo de origen, fusionado tal cual: no se edita ni se comprueba
 problemas = []
 
 
@@ -59,8 +61,9 @@ for f in md:
             vistas[b] = n + 1
     s |= set(re.findall(r'<a id="([^"]+)"', texto))
     anclas[f] = s
-    if vallas % 2:
+    if vallas % 2 and not f.startswith(ARCHIVO):
         problemas.append(f"{f}: valla ``` sin cerrar")
+md = [f for f in md if not f.startswith(ARCHIVO)]  # sus anclas ya están apuntadas: los enlaces que llegan allí se comprueban
 
 for f in md:
     texto = open(f, encoding="utf-8").read()

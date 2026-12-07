@@ -12,7 +12,7 @@ Ordenadas por **lo que necesitas tener en la mano**: cuando tengas la cámara de
 | [2 · Con la cámara](#2--con-la-cámara-en-la-mano) | 18 | La a6700 y los objetivos | El modelo y el firmware del Viltrox |
 | [3 · Con Luminar y el Mac](#3--con-luminar-y-el-mac) | 26 | Luminar, el Mac y tus fotos | La versión, **Transform** con un JPEG y los rangos de los deslizadores |
 | [4 · Con el Pixel](#4--con-el-pixel-en-la-mano) | 12 | El móvil | La versión y los controles Pro |
-| [5 · Datos y decisiones](#5--datos-y-decisiones) | 12 | Tú | **El modelo de tu trípode** |
+| [5 · Datos y decisiones](#5--datos-y-decisiones) | 11 | Tú | **El modelo de tu trípode** |
 | [Hechas](#hechas) | — | — | Lo ya cerrado, para no repetirlo |
 
 `python3 tools/comprobar.py` cuenta las abiertas y avisa si esta tabla se desfasa.
@@ -137,10 +137,9 @@ Lo que solo tú sabes o decides.
 
 ### Decisiones
 
-- [ ] ¿Traigo las guías **«después del viaje»** de a6700-namibia (el archivo y la selección: copias 3-2-1, criba en dos pasadas, las 20 finales)?
+- [ ] ¿Paso a las guías **«después del viaje»** de a6700-namibia (el archivo y la selección: copias 3-2-1, criba en dos pasadas, las 20 finales)? Ahora están, tal cual, en [`sources/a6700-namibia/campo/`](sources/a6700-namibia/campo/archivo-y-seleccion.md).
 - [ ] ¿Escribo un capítulo de **Luminar con RAW** para las próximas salidas? (Depende de que Luminar abra el `.ARW`: sección 3.)
 - [ ] ¿Añado el **Viltrox** a la [chuleta](manejo-a6700/22-chuleta.md)? Tiene que seguir cabiendo en una cara.
-- [ ] Hay 81 enlaces que llevan a **a6700-namibia** para guías no copiadas. ¿Mantienes ese repo publicado, o traigo lo que te interese?
 - [ ] ¿Quieres preguntas del Pixel en la autoevaluación y en el test interactivo? Ahora no las hay.
 
 ### Lo que no se pudo verificar
@@ -175,3 +174,4 @@ La auditoría de los menús confirmó las 79 rutas ([verificación de los menús
 - [x] **El 70-350 prestado**: sigue contigo una temporada (18 de noviembre de 2026). Las guías siguen contando con él; si lo devuelves, avisa y las ajusto.
 - [x] **Imprecisiones menores** (tabla «Prioridad 2» del [informe de verificación](informes/verificacion-de-datos.md)): aplicadas el 22 de noviembre de 2026, salvo tres que se dejan a propósito (lo explica la nota inicial del informe).
 - [x] **El test interactivo:** republicado el 28 de noviembre de 2026 con las 7 preguntas nuevas (C1–C4, A4–A6) y los enlaces renumerados, después de subir los archivos.
+- [x] **Los enlaces a a6700-namibia:** el repo ya no está en GitHub, así que el 7 de diciembre de 2026 se fusionó entero, con su historia, en [`sources/a6700-namibia/`](sources/a6700-namibia/README.md). Los enlaces de las guías apuntan allí.

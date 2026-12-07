@@ -15,7 +15,7 @@
 Repasos por momento del día, con el **porqué** de cada comprobación: si
 entiendes qué vigila cada punto, sabrás improvisar cuando algo no cuadre.
 Cada sección acaba en segundos; el orden importa. Imprímela junto a la
-[chuleta](22-chuleta.md) y la [lista de tomas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-tomas.md).
+[chuleta](22-chuleta.md) y la [lista de tomas](../sources/a6700-namibia/plan/lista-de-tomas.md).
 
 ---
 
@@ -33,7 +33,7 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
 - [ ] **La tarjeta**: formatéala **en la cámara** (nunca en el ordenador) y
   haz una foto de prueba. *Por qué:* la a6700 tiene una sola ranura — esa
   tarjeta es la única copia hasta el volcado de cada noche
-  ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 - [ ] **MR1 y MR2 guardados**: gira el dial a 1 y a 2 y verifica que cargan
   la receta (safari / astro, [capítulo 4](04-configuracion-basica.md)).
   *Por qué:* de noche o con un león delante no hay tiempo de menús.
@@ -174,7 +174,7 @@ El repaso que separa «creo que la tengo» de «la tengo»:
 - [ ] **El Pixel arranca primero** (1 min y trabaja solo mientras montas la
   Sony): apoyado en una piedra o mini trípode, apuntando a otra parte del
   cielo, modo Astrofotografía y no se toca más
-  ([plan noche a noche](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/cielo-del-viaje.md)).
+  ([plan noche a noche](../sources/a6700-namibia/plan/cielo-del-viaje.md)).
 - [ ] Dial en **MR2** · RAW · reducción de ruido de larga exposición **OFF**
   (*por qué:* con ella ON, cada foto va seguida de otros tantos segundos a
   oscuras — adiós timelapse y arcos de star trails).
@@ -249,13 +249,13 @@ El repaso que separa «creo que la tengo» de «la tengo»:
   en el destino; apunta el **espacio libre del Mac**. *Por qué es sagrado:*
   con una sola ranura, este volcado **es** la segunda copia. Una
   tarjeta solo se formatea si está llena, es la más antigua y sus días están
-  verificados en el Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)); la llena
+  verificados en el Mac ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)); la llena
   se etiqueta y se guarda **lejos del Mac**.
 - [ ] Baterías gastadas al **cargador doble USB** en la regleta (adaptador
   tipo M); la cámara también puede cargar por USB-C si hace falta.
 - [ ] **Repaso de 10 minutos**: tus 3 mejores del día → el error que se
   repite → **una** corrección concreta para mañana (una, no cinco).
-- [ ] [Lista de tomas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-tomas.md): marca conseguidas, elige
+- [ ] [Lista de tomas](../sources/a6700-namibia/plan/lista-de-tomas.md): marca conseguidas, elige
   el objetivo de mañana.
 - [ ] Pixel al cargador; sus fotos y clips se quedan en el móvil
   ([su guía](../manejo-pixel-10-pro/README.md)).

@@ -149,7 +149,7 @@ lector UHS-II, y al SSD si lo llevas), y las tarjetas llenas **no se
 reutilizan** mientras haya otra con hueco: volcadas y comprobadas, son la
 otra copia. Compra la tarjeta rápida (**UHS-II**, V60 va sobrada) para que
 las ráfagas en RAW no se atasquen. El sistema completo de copias fuera de casa
-está en la [guía de logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+está en la [guía de logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 
 ## Si la cámara está en inglés
 
@@ -196,7 +196,7 @@ Este capítulo se aprueba con la cámara en la mano, no leyéndolo:
 **Aprobado cuando**: cada valor que dicta el visor coincide con la tabla,
 el cambio de memoria te sale en menos de cinco segundos a ciegas, y no
 vuelves a tocar el menú antes de salir. (Los ejercicios 1–10 de
-[qué practicar con el 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md) son la versión
+[qué practicar con el 11 mm](../sources/a6700-namibia/plan/ejercicios-11mm.md) son la versión
 larga de esto.)
 
 ## Si algo no cuadra…

@@ -150,7 +150,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 - Expón para que el pico derecho se acerque al borde **sin tocarlo** — el
   color del cielo es lo único que hay que salvar. Compensación **−1/−1.7**.
 - Si intentas rescatar el animal, pierdes el cielo y te quedas con una foto
-  gris a medio camino ([fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md), nº 5).
+  gris a medio camino ([fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md), nº 5).
 - **Con polvo a contraluz** el pico izquierdo se ensancha y sube hacia el
   centro: es la luz atravesando las partículas. Perfecto.
 
@@ -200,7 +200,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
   en el tercio izquierdo.
 - Con arena o cielo detrás, la cara se va a la izquierda sola: **+0.7/+1**.
 - A contraluz, **+1 a +1.7** — y da igual que el fondo se queme: la foto es
-  la cara ([retrato de viaje](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/retrato-de-viaje.md)).
+  la cara ([retrato de viaje](../sources/a6700-namibia/tecnica/retrato-de-viaje.md)).
 
 ## De un vistazo
 

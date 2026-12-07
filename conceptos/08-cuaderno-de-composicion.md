@@ -25,7 +25,7 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 |---|---|---|
 | ☐ 1 | **La foto de las 3 horas.** Un sitio a 10 min de casa, tres visitas: mediodía, hora dorada y hora azul. Mismo encuadre. | Tienes las tres y sabes decir en una frase qué cambia la luz, no «que es más bonita» |
 | ☐ 2 | **Dónde está el sol.** Diez fotos ajenas que te gusten; deduce de las sombras de dónde venía la luz. | Aciertas la dirección en 8 de 10 |
-| ☐ 3 | **Lo que no está.** Cinco fotos de [fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md): escribe qué dejaron **fuera** del encuadre. | Cinco frases escritas, una por foto |
+| ☐ 3 | **Lo que no está.** Cinco fotos de [fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md): escribe qué dejaron **fuera** del encuadre. | Cinco frases escritas, una por foto |
 | ☐ 4 | **Tapa el sujeto.** Con el dedo sobre el animal, ¿sigue habiendo foto? Pruébalo con 10 tuyas. | Sabes cuántas de tus 10 se caen enteras (y no te engañas) |
 | ☐ 5 | **El fondo primero.** Una sesión entera eligiendo **el fondo** antes que el sujeto: te colocas y esperas a que algo entre. | Vuelves con 3 fotos hechas así, aunque el sujeto sea un gorrión |
 
@@ -63,13 +63,13 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 
 ## El calendario
 
-Encaja en las once semanas del [plan de entrenamiento](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/plan-de-entrenamiento.md):
+Encaja en las once semanas del [plan de entrenamiento](../sources/a6700-namibia/plan/plan-de-entrenamiento.md):
 
 | Semanas | Bloque | Con qué se junta |
 |---|---|---|
 | 1–3 | **Ver** (1–5) | Las primeras tardes de deberes del capítulo 1 |
-| 4–7 | **Encuadrar** (6–12) | Las monográficas de [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md) |
-| 8–9 | **Esperar** (13–16) | La tarde del gesto de la [fauna](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md) |
+| 4–7 | **Encuadrar** (6–12) | Las monográficas de [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md) |
+| 8–9 | **Esperar** (13–16) | La tarde del gesto de la [fauna](../sources/a6700-namibia/tecnica/fauna-de-namibia.md) |
 | 10–11 | **Contar** (17–20) | El ensayo general de Cabárceno (el 20) y la criba de su vuelta (18 y 19) |
 
 ## Los tres que no se recortan
@@ -85,8 +85,8 @@ Si vas mal de tiempo, estos tres valen más que los otros diecisiete:
 ## Para seguir
 
 - El repertorio: [atlas de encuadres](07-atlas-de-encuadres.md)
-- El análisis: [fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md)
-- A quién mirar: [fotógrafos de referencia](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotografos-de-referencia.md)
+- El análisis: [fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md)
+- A quién mirar: [fotógrafos de referencia](../sources/a6700-namibia/mejora/fotografos-de-referencia.md)
 - El método de autocrítica y los cinco escalones: [la mirada](10-la-mirada.md)
 
 <!-- nav -->

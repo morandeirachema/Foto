@@ -82,7 +82,7 @@ El **índice de cada sección** tiene la lista de capítulos con lo que resuelve
 | [PENDIENTES](PENDIENTES.md) | Lo que solo tú puedes comprobar, ordenado por lo que necesitas en la mano: la cámara, Luminar, el móvil |
 | [NOVEDADES](NOVEDADES.md) | Qué ha cambiado y cuándo |
 | [`informes/`](informes/README.md) y [`notas-de-investigacion/`](notas-de-investigacion/README.md) | De dónde sale cada dato: las auditorías, las verificaciones y sus notas |
-| [`sources/`](sources/) | El material de origen: la edición completa en PDF de a6700-namibia (264 páginas), que es **cómo está configurada tu cámara** |
+| [`sources/`](sources/) | El material de origen: la edición completa en PDF de a6700-namibia (264 páginas), que es **cómo está configurada tu cámara**, y el repo [a6700-namibia](sources/a6700-namibia/README.md) entero, tal cual |
 | [`pdf/`](pdf/README.md) y [`tools/`](tools/) | Los PDF generados ([qué es cada uno](pdf/README.md)), sus estilos y los scripts que los generan y comprueban el repo |
 
 ## 🎯 Sobre la precisión
@@ -106,7 +106,7 @@ Necesita `pandoc` y Google Chrome. Al editar una hoja, regenera su PDF (las chul
 
 ## 🔗 Origen y enlaces
 
-- **Conceptos** y **manejo de la a6700** vienen en buena parte de [a6700-namibia](https://github.com/morandeirachema/a6700-namibia), la guía del viaje completo (planificación, fauna, logística, vídeo y móvil). Los enlaces a las guías que no se copiaron apuntan allí.
+- **Conceptos** y **manejo de la a6700** vienen en buena parte de [a6700-namibia](sources/a6700-namibia/README.md), la guía del viaje completo (planificación, fauna, logística, vídeo y móvil). Ese repo ya no está en GitHub: se fusionó aquí, con su historia, el 7 de diciembre de 2026, y los enlaces a las guías que no se copiaron apuntan a [`sources/a6700-namibia/`](sources/a6700-namibia/).
 - El dossier del viaje (itinerario, ruta y presupuesto): [namibia](https://github.com/morandeirachema/namibia).
 - Soporte de la Sony a6700: <https://www.sony.es/electronics/support> · Guía de ayuda: <https://helpguide.sony.net/ilc/2320/v1/es/>
 - Documentación de Luminar: <https://support.skylum.com/> · Ayuda de Cámara Pixel: <https://support.google.com/pixelcamera?hl=es>

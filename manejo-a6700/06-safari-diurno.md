@@ -220,7 +220,7 @@ polvo dorado — buscados, no accidentales.
 
 Y cuando la rutina de este capítulo salga sola, el siguiente piso — luz,
 velocidad, apertura, Kelvin y encuadre como decisiones creativas, no como
-ajustes — está en [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md).
+ajustes — está en [Safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md).
 
 ## Y el Pixel, mientras tanto
 

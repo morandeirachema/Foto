@@ -94,10 +94,10 @@ está movida o quemada.
 | **4 · Con luz** | Dejas de disparar a mediodía sin remordimiento (o lo haces en blanco y negro, a propósito) y madrugas sin discutirlo | [La luz](01-la-luz.md), la luz de los [edificios](../manejo-a6700/13-calle-y-arquitectura.md#la-luz-de-los-edificios), el ejercicio de las 3 horas ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)) | Creer que la luz buena es solo la dorada: la dura sirve para la calle y la azul para la ciudad |
 | **5 · Con momento** | Esperas el gesto que sabes que va a llegar, con el encuadre ya montado | [Comportamiento que puedes anticipar](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar), [los maestros](11-los-maestros.md#lo-que-tienen-en-común) | Perseguir en vez de esperar |
 
-Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en a6700-namibia:
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md),
-[mejores horas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/mejores-horas.md) y
-[la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md).
+Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en [a6700-namibia](../sources/a6700-namibia/README.md):
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md),
+[mejores horas](../sources/a6700-namibia/plan/mejores-horas.md) y
+[la fauna, animal por animal](../sources/a6700-namibia/tecnica/fauna-de-namibia.md).
 
 ---
 

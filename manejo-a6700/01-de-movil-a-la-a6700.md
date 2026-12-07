@@ -191,7 +191,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 - Configura **RAW+JPEG** si quieres compartir sobre la marcha.
 - La a6700 tiene wifi: con la app **Sony Creators' App** pasas los JPEG al
   móvil sin cables. El lector de tarjetas USB-C sigue en la maleta, pero
-  para el volcado nocturno ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  para el volcado nocturno ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 
 ## Errores típicos de novato (y su antídoto)
 
@@ -199,7 +199,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 |---|---|
 | Una sola foto del momento bueno | Haz siempre 3; en fauna, ráfaga corta |
 | Salir por la mañana con el ISO 6400 de anoche | Las memorias 1/2 del dial lo resuelven solas: al volver a ellas recuperan lo guardado |
-| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) |
 | Fiarse del brillo de la pantalla a pleno sol | Histograma (arriba) |
 | Horizontes torcidos | Activa el **nivel electrónico** (botón DISP hasta verlo) |
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
@@ -210,7 +210,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 > Estas tardes, junto con todo lo demás que hay que practicar (las
 > monográficas, las noches de estrellas, el Pixel), están puestas en
 > calendario real — semana a semana hasta el avión — en el
-> [plan de entrenamiento](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/plan-de-entrenamiento.md).
+> [plan de entrenamiento](../sources/a6700-namibia/plan/plan-de-entrenamiento.md).
 
 1. **Apertura**: modo A en un parque. La misma foto a la apertura mínima de
    tu objetivo y a f/8. Mira el fondo.
@@ -242,7 +242,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
    ([capítulo 7](07-fauna-de-noche.md)) — mejor descubrir los
    problemas en tu barrio que con un rinoceronte delante.
 
-Cuando estas siete salgan solas: [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md)
+Cuando estas siete salgan solas: [Safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md)
 propone tres tardes monográficas más (contraluces, barridos y fondos). Y la
 segunda cámara, el Pixel 10 Pro, tiene sus diez minutos de puesta a
 punto en [su guía](../manejo-pixel-10-pro/README.md).
@@ -250,7 +250,7 @@ punto en [su guía](../manejo-pixel-10-pro/README.md).
 ## Y ahora, ¿qué?
 
 **Si ya tienes la cámara en las manos**, empieza por los
-[29 ejercicios del 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md): están ordenados de hoy
+[29 ejercicios del 11 mm](../sources/a6700-namibia/plan/ejercicios-11mm.md): están ordenados de hoy
 hacia delante y no necesitan el teleobjetivo.
 
 Si la cámara acaba de llegar (o el menú te da miedo), el siguiente paso es

@@ -18,9 +18,9 @@ de la a6700; los límites del 70-350, con el análisis de Dustin Abbott (en las
 
 **El resto del nivel avanzado**: el porqué de todo esto está en
 [por qué funciona](../conceptos/09-por-que-funciona.md); lo creativo, en
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md); el astro avanzado se mudó a
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md); el astro avanzado se mudó a
 [estrellas con la tierra dentro](09-estrellas-con-tierra.md) y el paisaje de
-los maestros, a [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md).
+los maestros, a [paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md).
 
 ## El AF a medida (los tres mandos que importan)
 

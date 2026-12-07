@@ -31,7 +31,7 @@ nada más hoy**: eso es el capítulo 4.
    por USB-C con la batería dentro de la cámara (cualquier cargador de
    móvil con USB-C PD sirve). Luz naranja encendida = cargando. El cargador
    doble aparte, para cargar fuera de la cámara, ya está resuelto
-   ([lista de la compra](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-la-compra.md)).
+   ([lista de la compra](../sources/a6700-namibia/plan/lista-de-la-compra.md)).
 2. **Monta el objetivo.** Cámara apagada, quita las tapas, alinea el
    **punto blanco** del objetivo con el punto blanco de la montura y gira
    hasta el clic. Hazlo con el cuerpo mirando hacia abajo: en una cámara
@@ -42,7 +42,7 @@ nada más hoy**: eso es el capítulo 4.
    error que parece una avería grave.
 4. **Enciende y responde a la configuración inicial**: idioma, y si te
    ofrece emparejar el móvil, puedes saltarlo (lo harás luego con
-   Creators' App, [apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)).
+   Creators' App, [apps](../sources/a6700-namibia/referencia/apps-del-viaje.md)).
 5. **Idioma, si quedó en inglés**: `MENU → Ajustes → [Área/fecha] → [Idioma]`.
 6. **Fecha, hora y zona**:
    `MENU → Ajustes → [Área/fecha] → [Aj. área/fecha/hora]`. Ahora en hora
@@ -54,7 +54,7 @@ nada más hoy**: eso es el capítulo 4.
    siempre: formatear **borra todo y no se recupera nada** — incluidas las
    fotos protegidas y las memorias M1–M4 guardadas en la tarjeta. Por eso
    fuera de casa **no se formatea ninguna tarjeta llena**, ni siquiera ya
-   volcada: es tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+   volcada: es tu segunda copia ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 8. **Ajusta las dioptrías.** La ruedecita pegada al visor. Mira por el
    visor y gírala hasta que **los números y letras** se vean nítidos. Viene
    de fábrica en una posición cualquiera: si no lo haces, verás borroso y

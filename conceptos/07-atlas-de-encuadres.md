@@ -34,7 +34,7 @@ que hay delante, y se ejecuta.
 > [Vis. lín. cuadrícul.] → Activar`, en **regla de tres**. Es la diferencia
 > entre intuir el encuadre y verlo ([capítulo 2](../manejo-a6700/02-menus-y-primer-dia.md)).
 
-Y la regla que gobierna el atlas entero, del [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md):
+Y la regla que gobierna el atlas entero, del [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md):
 **la distancia media es la muerte**. O muy cerca, o muy lejos. El animal
 entero flotando en el centro es la foto de inventario, y es la que hace todo
 el mundo.
@@ -524,7 +524,7 @@ No se lee: se **reconoce**. Con la escena delante, tres preguntas:
    Nada → animal en su paisaje.
 
 Y de cada escena buena, la **secuencia de cinco** del
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md): escenario, retrato, detalle,
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md): escenario, retrato, detalle,
 gesto y salida. Son los encuadres 3, 1, 6, 9 y 14 de este atlas.
 
 ## Ejercicio (dos tardes)
@@ -537,15 +537,15 @@ gesto y salida. Son los encuadres 3, 1, 6, 9 y 14 de este atlas.
    dejarlo pequeño) o el 13 (a ras de suelo: da pereza agacharse).
 
 Los diagramas puestos a prueba, foto a foto, en
-[fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md); y el calendario de
+[fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md); y el calendario de
 práctica, en el [cuaderno de composición](08-cuaderno-de-composicion.md).
 
 ## Referencias
 
-- Las reglas detrás de estos encuadres: [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md) · [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)
+- Las reglas detrás de estos encuadres: [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md) · [paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)
 - El porqué óptico (profundidad, compresión, aire): [por qué funciona](09-por-que-funciona.md)
-- Qué animal hace qué gesto: [la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md)
-- Qué hay en el cielo cada noche: [el cielo del viaje](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/cielo-del-viaje.md)
+- Qué animal hace qué gesto: [la fauna, animal por animal](../sources/a6700-namibia/tecnica/fauna-de-namibia.md)
+- Qué hay en el cielo cada noche: [el cielo del viaje](../sources/a6700-namibia/plan/cielo-del-viaje.md)
 - Entrevista a Marsel van Oosten (previsualización, Namibia, fotografía nocturna): <https://www.photocascadia.com/an-interview-with-marsel-van-oosten-from-adrian-klein/>
 
 <!-- nav -->

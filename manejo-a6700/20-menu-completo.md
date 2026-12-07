@@ -161,7 +161,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) |
 | `Recuper. BD imág` | Repara el índice de la tarjeta si la cámara dice que algo no cuadra | Solo si sale un aviso de base de datos |
 | `Ver info soporte` | Cuántas fotos y minutos de vídeo caben en lo que queda | **Mírala en el volcado de cada noche**: te dice cuánto aguanta la tarjeta mañana |
 
@@ -190,7 +190,7 @@ de la primera foto del día: si algo no cuadra con la
 |---|---|---|
 | `Modo manejo` | Una foto, ráfaga, temporizador u horquillados | **Fauna**: `Captura contin.` en **Hi+** (~11 fps; ~10 en RAW sin pérdida). **Astro**: `Autodisp.(senc)` de **2 s**. También está en la flecha izquierda de la rueda |
 | ↳ `Captura contin.` | Hi+ ~11 fps · Hi ~8 · Mid ~6 · Lo ~3 | Hi+. En Hi+ el visor no va en vivo durante la ráfaga: si te cuesta seguir, Hi |
-| ↳ `Variación expos.` | Horquillado de exposición | Para paisaje con mucho contraste ([paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)). En M con ISO AUTO varía el ISO |
+| ↳ `Variación expos.` | Horquillado de exposición | Para paisaje con mucho contraste ([paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)). En M con ISO AUTO varía el ISO |
 | ↳ `Var.exp. enfoque` | Horquillado de enfoque (apilado) | No lo toques |
 | `Ajustes de Variación` | Orden y temporizador del horquillado | No lo toques |
 | `Func. capt. interv.` | **El intervalómetro integrado**: inicio, intervalo (1–60 s, de inicio a inicio), número de tomas (hasta 9.999) | Star trails: 30 s · intervalo **31 s** · 90–180 tomas. Timelapse: 15 s · **17 s** · 300 ([capítulo 10](10-astrofotografia.md)) |
@@ -377,7 +377,7 @@ en las charcas el flash está prohibido de todas formas.
 
 | Grupo | Lo que hay | Tu valor |
 |---|---|---|
-| `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
+| `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](../sources/a6700-namibia/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
 | `[Transmitir]` | La cámara como webcam por USB | No lo toques |
 | `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (de viaje no suele haber red, y gasta batería) |
 | `[Wi-Fi]` · `[Bluetooth]` · `[LAN con cable]` · `[USB-LAN/c. con.]` | Conexiones | Bluetooth y wifi **apagados** salvo cuando uses Creators' App |
@@ -491,7 +491,7 @@ para monitores y grabadores externos. **No lo toques.**
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Modo luz de vídeo` | Para una luz LED de Sony | No lo toques |
-| `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/limpieza-en-campo.md)) |
+| `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](../sources/a6700-namibia/campo/limpieza-en-campo.md)) |
 | `Asign. auto. píxeles` | Mapeo automático de píxeles calientes al apagar | **Activar** |
 | `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y durante el viaje si aparecen puntos de color fijos en las fotos de noche |
 | `Versión` | Firmware del cuerpo y del objetivo montado | Compruébalo con cada objetivo antes de un viaje ([capítulo 4](04-configuracion-basica.md)) |

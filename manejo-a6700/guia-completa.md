@@ -59,7 +59,7 @@
 
 ## Numeración antigua
 
-El [PDF de `sources/`](../sources/README.md) y el repo [a6700-namibia](https://github.com/morandeirachema/a6700-namibia) usan la numeración anterior. El 28 de noviembre de 2026 la sección se reordenó por temas y entraron capítulos nuevos; la numeración buena es la de la columna «Ahora». El detalle de cada cambio está en [NOVEDADES](../NOVEDADES.md).
+El [PDF de `sources/`](../sources/README.md) y el repo [a6700-namibia](../sources/a6700-namibia/README.md) usan la numeración anterior. El 28 de noviembre de 2026 la sección se reordenó por temas y entraron capítulos nuevos; la numeración buena es la de la columna «Ahora». El detalle de cada cambio está en [NOVEDADES](../NOVEDADES.md).
 
 | En el PDF de `sources/` | Ahora |
 |---|---|
@@ -269,7 +269,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 - Configura **RAW+JPEG** si quieres compartir sobre la marcha.
 - La a6700 tiene wifi: con la app **Sony Creators' App** pasas los JPEG al
   móvil sin cables. El lector de tarjetas USB-C sigue en la maleta, pero
-  para el volcado nocturno ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  para el volcado nocturno ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 
 ## Errores típicos de novato (y su antídoto)
 
@@ -277,7 +277,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 |---|---|
 | Una sola foto del momento bueno | Haz siempre 3; en fauna, ráfaga corta |
 | Salir por la mañana con el ISO 6400 de anoche | Las memorias 1/2 del dial lo resuelven solas: al volver a ellas recuperan lo guardado |
-| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| Borrar fotos en la cámara «para hacer sitio» | Nunca: se criba en casa. La a6700 tiene una sola ranura — vuelca cada noche al Mac ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) |
 | Fiarse del brillo de la pantalla a pleno sol | Histograma (arriba) |
 | Horizontes torcidos | Activa el **nivel electrónico** (botón DISP hasta verlo) |
 | Limpiar la lente con la camiseta | Pera + microfibra, siempre en la mochila |
@@ -288,7 +288,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
 > Estas tardes, junto con todo lo demás que hay que practicar (las
 > monográficas, las noches de estrellas, el Pixel), están puestas en
 > calendario real — semana a semana hasta el avión — en el
-> [plan de entrenamiento](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/plan-de-entrenamiento.md).
+> [plan de entrenamiento](../sources/a6700-namibia/plan/plan-de-entrenamiento.md).
 
 1. **Apertura**: modo A en un parque. La misma foto a la apertura mínima de
    tu objetivo y a f/8. Mira el fondo.
@@ -320,7 +320,7 @@ edición está explicada en la [guía de edición](../retoques/README.md).
    ([capítulo 7](07-fauna-de-noche.md)) — mejor descubrir los
    problemas en tu barrio que con un rinoceronte delante.
 
-Cuando estas siete salgan solas: [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md)
+Cuando estas siete salgan solas: [Safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md)
 propone tres tardes monográficas más (contraluces, barridos y fondos). Y la
 segunda cámara, el Pixel 10 Pro, tiene sus diez minutos de puesta a
 punto en [su guía](../manejo-pixel-10-pro/README.md).
@@ -328,7 +328,7 @@ punto en [su guía](../manejo-pixel-10-pro/README.md).
 ## Y ahora, ¿qué?
 
 **Si ya tienes la cámara en las manos**, empieza por los
-[29 ejercicios del 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md): están ordenados de hoy
+[29 ejercicios del 11 mm](../sources/a6700-namibia/plan/ejercicios-11mm.md): están ordenados de hoy
 hacia delante y no necesitan el teleobjetivo.
 
 Si la cámara acaba de llegar (o el menú te da miedo), el siguiente paso es
@@ -370,7 +370,7 @@ nada más hoy**: eso es el capítulo 4.
    por USB-C con la batería dentro de la cámara (cualquier cargador de
    móvil con USB-C PD sirve). Luz naranja encendida = cargando. El cargador
    doble aparte, para cargar fuera de la cámara, ya está resuelto
-   ([lista de la compra](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-la-compra.md)).
+   ([lista de la compra](../sources/a6700-namibia/plan/lista-de-la-compra.md)).
 2. **Monta el objetivo.** Cámara apagada, quita las tapas, alinea el
    **punto blanco** del objetivo con el punto blanco de la montura y gira
    hasta el clic. Hazlo con el cuerpo mirando hacia abajo: en una cámara
@@ -381,7 +381,7 @@ nada más hoy**: eso es el capítulo 4.
    error que parece una avería grave.
 4. **Enciende y responde a la configuración inicial**: idioma, y si te
    ofrece emparejar el móvil, puedes saltarlo (lo harás luego con
-   Creators' App, [apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)).
+   Creators' App, [apps](../sources/a6700-namibia/referencia/apps-del-viaje.md)).
 5. **Idioma, si quedó en inglés**: `MENU → Ajustes → [Área/fecha] → [Idioma]`.
 6. **Fecha, hora y zona**:
    `MENU → Ajustes → [Área/fecha] → [Aj. área/fecha/hora]`. Ahora en hora
@@ -393,7 +393,7 @@ nada más hoy**: eso es el capítulo 4.
    siempre: formatear **borra todo y no se recupera nada** — incluidas las
    fotos protegidas y las memorias M1–M4 guardadas en la tarjeta. Por eso
    fuera de casa **no se formatea ninguna tarjeta llena**, ni siquiera ya
-   volcada: es tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+   volcada: es tu segunda copia ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 8. **Ajusta las dioptrías.** La ruedecita pegada al visor. Mira por el
    visor y gírala hasta que **los números y letras** se vean nítidos. Viene
    de fábrica en una posición cualquiera: si no lo haces, verás borroso y
@@ -1146,7 +1146,7 @@ lector UHS-II, y al SSD si lo llevas), y las tarjetas llenas **no se
 reutilizan** mientras haya otra con hueco: volcadas y comprobadas, son la
 otra copia. Compra la tarjeta rápida (**UHS-II**, V60 va sobrada) para que
 las ráfagas en RAW no se atasquen. El sistema completo de copias fuera de casa
-está en la [guía de logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+está en la [guía de logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 
 ## Si la cámara está en inglés
 
@@ -1193,7 +1193,7 @@ Este capítulo se aprueba con la cámara en la mano, no leyéndolo:
 **Aprobado cuando**: cada valor que dicta el visor coincide con la tabla,
 el cambio de memoria te sale en menos de cinco segundos a ciegas, y no
 vuelves a tocar el menú antes de salir. (Los ejercicios 1–10 de
-[qué practicar con el 11 mm](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/ejercicios-11mm.md) son la versión
+[qué practicar con el 11 mm](../sources/a6700-namibia/plan/ejercicios-11mm.md) son la versión
 larga de esto.)
 
 ## Si algo no cuadra…
@@ -1543,7 +1543,7 @@ polvo dorado — buscados, no accidentales.
 
 Y cuando la rutina de este capítulo salga sola, el siguiente piso — luz,
 velocidad, apertura, Kelvin y encuadre como decisiones creativas, no como
-ajustes — está en [Safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md).
+ajustes — está en [Safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md).
 
 ## Y el Pixel, mientras tanto
 
@@ -3889,7 +3889,7 @@ un 20–40 %.
 > baterías con su cargador, el kit de limpieza, los adaptadores tipo M y la
 > cinta ya están en casa. **No queda nada imprescindible por comprar**: el
 > estado al día está en
-> [la lista de la compra](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-la-compra.md), con precios y
+> [la lista de la compra](../sources/a6700-namibia/plan/lista-de-la-compra.md), con precios y
 > urgencias. Las secciones de abajo explican **por qué** se eligió cada
 > cosa; siguen valiendo como referencia aunque ya no haya que comprarla.
 
@@ -3920,7 +3920,7 @@ Dos peculiaridades que se asumen (y que esta guía ya tiene en cuenta):
 
 - **Una sola ranura de tarjeta** (SD UHS-II): no hay copia automática en
   segunda tarjeta. La segunda copia, de viaje, es el **volcado nocturno al
-  Mac** ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) — con esta cámara no es
+  Mac** ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) — con esta cámara no es
   opcional.
 - **La caja no trae cargador**: la batería se carga por USB-C en la propia
   cámara. Funciona (y un *power bank* la revive en el campo), y el cargador doble
@@ -4001,7 +4001,7 @@ lo hace el móvil, que enfoca a 3 cm
   sobra presupuesto): la a6700 tiene una sola ranura y es UHS-II — una SD
   lenta atasca las ráfagas. **Viajan dos**: las llenas son la otra copia de
   sus días mientras no haya que reutilizarlas, y cuándo y cómo se reutiliza
-  una está en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+  una está en [logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 ### V30, V60 o V90: qué cambia de verdad
 
 La etiqueta **V** es la velocidad de **escritura sostenida** garantizada
@@ -4047,7 +4047,7 @@ frenan.
   y, **opcional y recomendado**, un **SSD portátil USB-C** — el de 500 GB que
   ya tienes da dos copias de todo un viaje (si comprases uno: Samsung T7 o
   SanDisk Extreme de 1 TB, 90–150 €). La cuenta en fotos y el paso a paso,
-  en [logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md).
+  en [logística](../sources/a6700-namibia/campo/logistica-viaje.md).
 - **2 baterías NP-FZ100 extra** (originales de segunda mano o compatibles de
   marca conocida) + **cargador doble por USB (~30–40 €)**: la caja no trae
   cargador. La cámara carga por USB-C — un *power bank* la revive en el campo
@@ -4056,7 +4056,7 @@ frenan.
 - **Adaptadores de enchufe del destino + una regleta europea pequeña**:
   mira qué enchufe se usa en cada país antes de salir, y con la regleta un solo
   adaptador da servicio a todos los cargadores a la vez
-  ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 - **Intervalómetro: no hace falta.** Viene integrado en la cámara
   (`Func. capt. interv.`) — un cable menos que comprar y que perder.
 - **Trípode**: uno de viaje estable es suficiente (K&F Concept, Manfrotto
@@ -4082,7 +4082,7 @@ frenan.
   y sirven para los tres. Con eso: un **filtro protector**
   (~25–40 €) contra el polvo de las pistas para el que lleves puesto —para astro,
   siempre sin filtro—, y si te pica el paisaje
-  ([Paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)), un **ND1000** (~25–40 €)
+  ([Paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)), un **ND1000** (~25–40 €)
   para olas y niebla de 30 s a plena luz y un **polarizador circular**
   (~20–30 €) solo para el tele: en el 11 mm oscurece el cielo a trozos.
   (Ojo: con el step-up montado no entra el parasol del 11 mm.)
@@ -4267,9 +4267,9 @@ de la a6700; los límites del 70-350, con el análisis de Dustin Abbott (en las
 
 **El resto del nivel avanzado**: el porqué de todo esto está en
 [por qué funciona](../conceptos/09-por-que-funciona.md); lo creativo, en
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md); el astro avanzado se mudó a
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md); el astro avanzado se mudó a
 [estrellas con la tierra dentro](09-estrellas-con-tierra.md) y el paisaje de
-los maestros, a [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md).
+los maestros, a [paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md).
 
 ## El AF a medida (los tres mandos que importan)
 
@@ -5155,7 +5155,7 @@ de la primera foto del día: si algo no cuadra con la
 
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
-| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)) |
+| `Formatear` | Borra la tarjeta **entera**, incluidas las memorias M1–M4 | Cada tarjeta **nueva**, en casa. **Nunca fuera de casa**: las llenas son tu segunda copia ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)) |
 | `Recuper. BD imág` | Repara el índice de la tarjeta si la cámara dice que algo no cuadra | Solo si sale un aviso de base de datos |
 | `Ver info soporte` | Cuántas fotos y minutos de vídeo caben en lo que queda | **Mírala en el volcado de cada noche**: te dice cuánto aguanta la tarjeta mañana |
 
@@ -5184,7 +5184,7 @@ de la primera foto del día: si algo no cuadra con la
 |---|---|---|
 | `Modo manejo` | Una foto, ráfaga, temporizador u horquillados | **Fauna**: `Captura contin.` en **Hi+** (~11 fps; ~10 en RAW sin pérdida). **Astro**: `Autodisp.(senc)` de **2 s**. También está en la flecha izquierda de la rueda |
 | ↳ `Captura contin.` | Hi+ ~11 fps · Hi ~8 · Mid ~6 · Lo ~3 | Hi+. En Hi+ el visor no va en vivo durante la ráfaga: si te cuesta seguir, Hi |
-| ↳ `Variación expos.` | Horquillado de exposición | Para paisaje con mucho contraste ([paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)). En M con ISO AUTO varía el ISO |
+| ↳ `Variación expos.` | Horquillado de exposición | Para paisaje con mucho contraste ([paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)). En M con ISO AUTO varía el ISO |
 | ↳ `Var.exp. enfoque` | Horquillado de enfoque (apilado) | No lo toques |
 | `Ajustes de Variación` | Orden y temporizador del horquillado | No lo toques |
 | `Func. capt. interv.` | **El intervalómetro integrado**: inicio, intervalo (1–60 s, de inicio a inicio), número de tomas (hasta 9.999) | Star trails: 30 s · intervalo **31 s** · 90–180 tomas. Timelapse: 15 s · **17 s** · 300 ([capítulo 10](10-astrofotografia.md)) |
@@ -5371,7 +5371,7 @@ en las charcas el flash está prohibido de todas formas.
 
 | Grupo | Lo que hay | Tu valor |
 |---|---|---|
-| `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](https://github.com/morandeirachema/a6700-namibia/blob/main/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
+| `[Conex./PC rem.]` | `Conex. smartphone` (emparejar Creators' App), `Sel. en cám. y env.`, `Conex. dur. APAG.`, toma remota y PC remoto | Empareja **una vez en casa** ([apps](../sources/a6700-namibia/referencia/apps-del-viaje.md)). `Conex. dur. APAG.` en **Desactivar**: con la cámara apagada sigue gastando batería |
 | `[Transmitir]` | La cámara como webcam por USB | No lo toques |
 | `[Creators' Cloud]` | Subir a la nube de Sony | **Desactivar** (de viaje no suele haber red, y gasta batería) |
 | `[Wi-Fi]` · `[Bluetooth]` · `[LAN con cable]` · `[USB-LAN/c. con.]` | Conexiones | Bluetooth y wifi **apagados** salvo cuando uses Creators' App |
@@ -5485,7 +5485,7 @@ para monitores y grabadores externos. **No lo toques.**
 | Ajuste | Qué hace | Tu valor |
 |---|---|---|
 | `Modo luz de vídeo` | Para una luz LED de Sony | No lo toques |
-| `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/limpieza-en-campo.md)) |
+| `Limpieza del sensor` | Vibra el sensor para soltar polvo (con un 51 % de batería o más) | **El primer remedio** si ves una mancha fija en el cielo: antes que la pera ([limpieza](../sources/a6700-namibia/campo/limpieza-en-campo.md)) |
 | `Asign. auto. píxeles` | Mapeo automático de píxeles calientes al apagar | **Activar** |
 | `Asignación píxeles` | El mismo mapeo, ahora | **Ejecútalo antes de cada viaje**, y durante el viaje si aparecen puntos de color fijos en las fotos de noche |
 | `Versión` | Firmware del cuerpo y del objetivo montado | Compruébalo con cada objetivo antes de un viaje ([capítulo 4](04-configuracion-basica.md)) |
@@ -5818,7 +5818,7 @@ MR2 → Verificac. luminosa para encuadrar → lupa sobre la estrella más brill
 Repasos por momento del día, con el **porqué** de cada comprobación: si
 entiendes qué vigila cada punto, sabrás improvisar cuando algo no cuadre.
 Cada sección acaba en segundos; el orden importa. Imprímela junto a la
-[chuleta](22-chuleta.md) y la [lista de tomas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-tomas.md).
+[chuleta](22-chuleta.md) y la [lista de tomas](../sources/a6700-namibia/plan/lista-de-tomas.md).
 
 ---
 
@@ -5836,7 +5836,7 @@ Cada sección acaba en segundos; el orden importa. Imprímela junto a la
 - [ ] **La tarjeta**: formatéala **en la cámara** (nunca en el ordenador) y
   haz una foto de prueba. *Por qué:* la a6700 tiene una sola ranura — esa
   tarjeta es la única copia hasta el volcado de cada noche
-  ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)).
+  ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)).
 - [ ] **MR1 y MR2 guardados**: gira el dial a 1 y a 2 y verifica que cargan
   la receta (safari / astro, [capítulo 4](04-configuracion-basica.md)).
   *Por qué:* de noche o con un león delante no hay tiempo de menús.
@@ -5977,7 +5977,7 @@ El repaso que separa «creo que la tengo» de «la tengo»:
 - [ ] **El Pixel arranca primero** (1 min y trabaja solo mientras montas la
   Sony): apoyado en una piedra o mini trípode, apuntando a otra parte del
   cielo, modo Astrofotografía y no se toca más
-  ([plan noche a noche](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/cielo-del-viaje.md)).
+  ([plan noche a noche](../sources/a6700-namibia/plan/cielo-del-viaje.md)).
 - [ ] Dial en **MR2** · RAW · reducción de ruido de larga exposición **OFF**
   (*por qué:* con ella ON, cada foto va seguida de otros tantos segundos a
   oscuras — adiós timelapse y arcos de star trails).
@@ -6052,13 +6052,13 @@ El repaso que separa «creo que la tengo» de «la tengo»:
   en el destino; apunta el **espacio libre del Mac**. *Por qué es sagrado:*
   con una sola ranura, este volcado **es** la segunda copia. Una
   tarjeta solo se formatea si está llena, es la más antigua y sus días están
-  verificados en el Mac ([logística](https://github.com/morandeirachema/a6700-namibia/blob/main/campo/logistica-viaje.md)); la llena
+  verificados en el Mac ([logística](../sources/a6700-namibia/campo/logistica-viaje.md)); la llena
   se etiqueta y se guarda **lejos del Mac**.
 - [ ] Baterías gastadas al **cargador doble USB** en la regleta (adaptador
   tipo M); la cámara también puede cargar por USB-C si hace falta.
 - [ ] **Repaso de 10 minutos**: tus 3 mejores del día → el error que se
   repite → **una** corrección concreta para mañana (una, no cinco).
-- [ ] [Lista de tomas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/lista-de-tomas.md): marca conseguidas, elige
+- [ ] [Lista de tomas](../sources/a6700-namibia/plan/lista-de-tomas.md): marca conseguidas, elige
   el objetivo de mañana.
 - [ ] Pixel al cargador; sus fotos y clips se quedan en el móvil
   ([su guía](../manejo-pixel-10-pro/README.md)).

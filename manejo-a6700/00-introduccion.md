@@ -61,7 +61,7 @@
 
 ## Numeración antigua
 
-El [PDF de `sources/`](../sources/README.md) y el repo [a6700-namibia](https://github.com/morandeirachema/a6700-namibia) usan la numeración anterior. El 28 de noviembre de 2026 la sección se reordenó por temas y entraron capítulos nuevos; la numeración buena es la de la columna «Ahora». El detalle de cada cambio está en [NOVEDADES](../NOVEDADES.md).
+El [PDF de `sources/`](../sources/README.md) y el repo [a6700-namibia](../sources/a6700-namibia/README.md) usan la numeración anterior. El 28 de noviembre de 2026 la sección se reordenó por temas y entraron capítulos nuevos; la numeración buena es la de la columna «Ahora». El detalle de cada cambio está en [NOVEDADES](../NOVEDADES.md).
 
 | En el PDF de `sources/` | Ahora |
 |---|---|

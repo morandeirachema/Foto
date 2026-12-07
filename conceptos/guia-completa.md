@@ -421,7 +421,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
 - Expón para que el pico derecho se acerque al borde **sin tocarlo** — el
   color del cielo es lo único que hay que salvar. Compensación **−1/−1.7**.
 - Si intentas rescatar el animal, pierdes el cielo y te quedas con una foto
-  gris a medio camino ([fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md), nº 5).
+  gris a medio camino ([fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md), nº 5).
 - **Con polvo a contraluz** el pico izquierdo se ensancha y sube hacia el
   centro: es la luz atravesando las partículas. Perfecto.
 
@@ -471,7 +471,7 @@ borres en la cámara**: la criba se hace en casa, en una pantalla grande
   en el tercio izquierdo.
 - Con arena o cielo detrás, la cara se va a la izquierda sola: **+0.7/+1**.
 - A contraluz, **+1 a +1.7** — y da igual que el fondo se queme: la foto es
-  la cara ([retrato de viaje](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/retrato-de-viaje.md)).
+  la cara ([retrato de viaje](../sources/a6700-namibia/tecnica/retrato-de-viaje.md)).
 
 ## De un vistazo
 
@@ -845,7 +845,7 @@ que hay delante, y se ejecuta.
 > [Vis. lín. cuadrícul.] → Activar`, en **regla de tres**. Es la diferencia
 > entre intuir el encuadre y verlo ([capítulo 2](../manejo-a6700/02-menus-y-primer-dia.md)).
 
-Y la regla que gobierna el atlas entero, del [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md):
+Y la regla que gobierna el atlas entero, del [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md):
 **la distancia media es la muerte**. O muy cerca, o muy lejos. El animal
 entero flotando en el centro es la foto de inventario, y es la que hace todo
 el mundo.
@@ -1335,7 +1335,7 @@ No se lee: se **reconoce**. Con la escena delante, tres preguntas:
    Nada → animal en su paisaje.
 
 Y de cada escena buena, la **secuencia de cinco** del
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md): escenario, retrato, detalle,
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md): escenario, retrato, detalle,
 gesto y salida. Son los encuadres 3, 1, 6, 9 y 14 de este atlas.
 
 ## Ejercicio (dos tardes)
@@ -1348,15 +1348,15 @@ gesto y salida. Son los encuadres 3, 1, 6, 9 y 14 de este atlas.
    dejarlo pequeño) o el 13 (a ras de suelo: da pereza agacharse).
 
 Los diagramas puestos a prueba, foto a foto, en
-[fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md); y el calendario de
+[fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md); y el calendario de
 práctica, en el [cuaderno de composición](08-cuaderno-de-composicion.md).
 
 ## Referencias
 
-- Las reglas detrás de estos encuadres: [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md) · [paisaje a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/paisaje-a-fondo.md)
+- Las reglas detrás de estos encuadres: [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md) · [paisaje a fondo](../sources/a6700-namibia/mejora/paisaje-a-fondo.md)
 - El porqué óptico (profundidad, compresión, aire): [por qué funciona](09-por-que-funciona.md)
-- Qué animal hace qué gesto: [la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md)
-- Qué hay en el cielo cada noche: [el cielo del viaje](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/cielo-del-viaje.md)
+- Qué animal hace qué gesto: [la fauna, animal por animal](../sources/a6700-namibia/tecnica/fauna-de-namibia.md)
+- Qué hay en el cielo cada noche: [el cielo del viaje](../sources/a6700-namibia/plan/cielo-del-viaje.md)
 - Entrevista a Marsel van Oosten (previsualización, Namibia, fotografía nocturna): <https://www.photocascadia.com/an-interview-with-marsel-van-oosten-from-adrian-klein/>
 
 ---
@@ -1384,7 +1384,7 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 |---|---|---|
 | ☐ 1 | **La foto de las 3 horas.** Un sitio a 10 min de casa, tres visitas: mediodía, hora dorada y hora azul. Mismo encuadre. | Tienes las tres y sabes decir en una frase qué cambia la luz, no «que es más bonita» |
 | ☐ 2 | **Dónde está el sol.** Diez fotos ajenas que te gusten; deduce de las sombras de dónde venía la luz. | Aciertas la dirección en 8 de 10 |
-| ☐ 3 | **Lo que no está.** Cinco fotos de [fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md): escribe qué dejaron **fuera** del encuadre. | Cinco frases escritas, una por foto |
+| ☐ 3 | **Lo que no está.** Cinco fotos de [fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md): escribe qué dejaron **fuera** del encuadre. | Cinco frases escritas, una por foto |
 | ☐ 4 | **Tapa el sujeto.** Con el dedo sobre el animal, ¿sigue habiendo foto? Pruébalo con 10 tuyas. | Sabes cuántas de tus 10 se caen enteras (y no te engañas) |
 | ☐ 5 | **El fondo primero.** Una sesión entera eligiendo **el fondo** antes que el sujeto: te colocas y esperas a que algo entre. | Vuelves con 3 fotos hechas así, aunque el sujeto sea un gorrión |
 
@@ -1422,13 +1422,13 @@ bloque hasta tener el anterior entero. Los encuadres numerados son los del
 
 ## El calendario
 
-Encaja en las once semanas del [plan de entrenamiento](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/plan-de-entrenamiento.md):
+Encaja en las once semanas del [plan de entrenamiento](../sources/a6700-namibia/plan/plan-de-entrenamiento.md):
 
 | Semanas | Bloque | Con qué se junta |
 |---|---|---|
 | 1–3 | **Ver** (1–5) | Las primeras tardes de deberes del capítulo 1 |
-| 4–7 | **Encuadrar** (6–12) | Las monográficas de [safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md) |
-| 8–9 | **Esperar** (13–16) | La tarde del gesto de la [fauna](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md) |
+| 4–7 | **Encuadrar** (6–12) | Las monográficas de [safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md) |
+| 8–9 | **Esperar** (13–16) | La tarde del gesto de la [fauna](../sources/a6700-namibia/tecnica/fauna-de-namibia.md) |
 | 10–11 | **Contar** (17–20) | El ensayo general de Cabárceno (el 20) y la criba de su vuelta (18 y 19) |
 
 ## Los tres que no se recortan
@@ -1444,8 +1444,8 @@ Si vas mal de tiempo, estos tres valen más que los otros diecisiete:
 ## Para seguir
 
 - El repertorio: [atlas de encuadres](07-atlas-de-encuadres.md)
-- El análisis: [fotos desmontadas](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotos-desmontadas.md)
-- A quién mirar: [fotógrafos de referencia](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/fotografos-de-referencia.md)
+- El análisis: [fotos desmontadas](../sources/a6700-namibia/mejora/fotos-desmontadas.md)
+- A quién mirar: [fotógrafos de referencia](../sources/a6700-namibia/mejora/fotografos-de-referencia.md)
 - El método de autocrítica y los cinco escalones: [la mirada](10-la-mirada.md)
 
 ---
@@ -3312,10 +3312,10 @@ está movida o quemada.
 | **4 · Con luz** | Dejas de disparar a mediodía sin remordimiento (o lo haces en blanco y negro, a propósito) y madrugas sin discutirlo | [La luz](01-la-luz.md), la luz de los [edificios](../manejo-a6700/13-calle-y-arquitectura.md#la-luz-de-los-edificios), el ejercicio de las 3 horas ([la mirada](10-la-mirada.md#ejercicios-una-tarde-cada-uno-en-casa)) | Creer que la luz buena es solo la dorada: la dura sirve para la calle y la azul para la ciudad |
 | **5 · Con momento** | Esperas el gesto que sabes que va a llegar, con el encuadre ya montado | [Comportamiento que puedes anticipar](10-la-mirada.md#comportamiento-que-puedes-anticipar--fotos-que-puedes-esperar), [los maestros](11-los-maestros.md#lo-que-tienen-en-común) | Perseguir en vez de esperar |
 
-Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en a6700-namibia:
-[safari a fondo](https://github.com/morandeirachema/a6700-namibia/blob/main/mejora/safari-a-fondo.md),
-[mejores horas](https://github.com/morandeirachema/a6700-namibia/blob/main/plan/mejores-horas.md) y
-[la fauna, animal por animal](https://github.com/morandeirachema/a6700-namibia/blob/main/tecnica/fauna-de-namibia.md).
+Para ampliar, la versión de cada escalón escrita para el viaje a Namibia está en [a6700-namibia](../sources/a6700-namibia/README.md):
+[safari a fondo](../sources/a6700-namibia/mejora/safari-a-fondo.md),
+[mejores horas](../sources/a6700-namibia/plan/mejores-horas.md) y
+[la fauna, animal por animal](../sources/a6700-namibia/tecnica/fauna-de-namibia.md).
 
 ---
 
