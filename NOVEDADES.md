@@ -13,7 +13,7 @@ Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo*
 ## 7 de diciembre de 2026
 
 **a6700-namibia, fusionado en [`sources/a6700-namibia/`](sources/a6700-namibia/README.md)**
-- El repo de la guía del viaje a Namibia ya no está en GitHub. Entra aquí entero y tal cual: sus 61 archivos y su historia (87 commits, hasta `a5252c3`). Qué es cada cosa, en [`sources/`](sources/README.md).
+- El repo de la guía del viaje a Namibia ya no está en GitHub. Entra aquí entero y tal cual: sus 61 archivos y su historia (87 commits, hasta `a5252c3`, que aquí es `197a951`: mismo contenido, con el dueño como autor de todos). Qué es cada cosa, en [`sources/`](sources/README.md).
 - Los 46 enlaces de [conceptos](conceptos/README.md) y [manejo de la a6700](manejo-a6700/README.md) que llevaban a ese repo apuntan ahora a la copia de `sources/`. En los PDF de las secciones pasan a texto, como los demás enlaces del repo.
 - Es material de origen: conserva sus números de capítulo antiguos y sus guías de vídeo y de móvil, y no se edita. Las guías de este repo siguen sin vídeo.
 
