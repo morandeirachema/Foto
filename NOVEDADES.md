@@ -10,6 +10,14 @@
 
 Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo**. El detalle está en el historial de git; lo que queda por comprobar, en [PENDIENTES](PENDIENTES.md).
 
+## 8 de diciembre de 2026
+
+**Huecos del repo** ([informe](informes/huecos-de-diciembre.md))
+- El [índice](INDICE.md) enlaza ahora el Pixel tema por tema («con el móvil»), tiene una fila de **personas y retrato** y dos problemas nuevos del móvil.
+- [Disparar mejores JPEG](retoques/15-disparar-mejores-jpeg.md) entra en la etapa 2 de la [ruta](RUTA.md).
+- [El Viltrox](manejo-a6700/16-viltrox-25mm.md#astro-con-el-25-mm-cuándo-sí-y-cuándo-no) da también los ~7 s de la regla NPF para las estrellas al 100 %.
+- Cuatro decisiones nuevas en [PENDIENTES § 5](PENDIENTES.md#5--datos-y-decisiones): una receta de retrato, una de paisaje de día, la lluvia y la humedad de los próximos destinos y el time-lapse en otras épocas.
+
 ## 7 de diciembre de 2026
 
 **a6700-namibia, fusionado en [`sources/a6700-namibia/`](sources/a6700-namibia/README.md)**

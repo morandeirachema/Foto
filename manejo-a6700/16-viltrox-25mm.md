@@ -70,7 +70,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 
 ## Astro con el 25 mm: cuándo sí y cuándo no
 
-- **Tiempo máximo sin trazos (regla del 500, aproximada):** 500 ÷ 37,5 ≈ **13 s**. Empieza en **10–13 s**, frente a los 20 s del 11 mm. Con la misma apertura, menos segundos dan menos luz: compensa con **ISO 3200**.
+- **Tiempo máximo sin trazos (regla del 500, aproximada):** 500 ÷ 37,5 ≈ **13 s**. Empieza en **10–13 s**, frente a los 20 s del 11 mm. Con la misma apertura, menos segundos dan menos luz: compensa con **ISO 3200**. Esos 10–13 s valen para ver la foto a tamaño pantalla. La **regla NPF**, que cuenta el tamaño del píxel, da unos **7 s** a f/1.7 sin rayitas al 100 % ([conceptos 9 § 9](../conceptos/09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)): si la quieres para una copia grande, baja hacia esa cifra.
 - **Para qué sirve:** un trozo de cielo **más cerrado** (el núcleo de la Vía Láctea, una constelación) o una **panorámica** de varias tomas que luego une Luminar (**Panorama Stitching**, [retoques 12.2](../retoques/12-varias-fotos.md)).
 - **Para qué no:** la postal con todo el cielo y un árbol cerca. Ahí manda el 11 mm.
 - **Comprueba las esquinas** en tu primera noche: amplía al 100 % una estrella de la esquina. Si sale con «alitas» o alargada, cierra a f/2.8. Las fuentes consultadas para esta guía no evalúan su comportamiento en astro, así que compruébalo tú.
@@ -87,7 +87,7 @@ Para un primer plano a menos de ~2 m y el fondo nítido a la vez, el objetivo es
 |---|---|---|
 | C1 (`Verificac. luminosa`) no hace nada | La cámara está en AF: el Viltrox no tiene interruptor | `Modo de enfoque` → `Enfoque man.`, o tu botón de `Alter. select. AF/MF` |
 | No enfoca tras cambiar del 11 mm | `Modo de enfoque` sigue en `Enfoque man.` | Pásalo a AF-C o AF-S |
-| Las estrellas salen como rayitas | 20 s es demasiado para 25 mm | Baja a 10–13 s y sube el ISO |
+| Las estrellas salen como rayitas | 20 s es demasiado para 25 mm | Baja a 10–13 s y sube el ISO; si las ves al 100 %, hacia 7 s |
 | El árbol bajo las estrellas sale blando | Está a menos de ~18 m | Aléjate o usa el 11 mm |
 | Retrato con la nariz nítida y los ojos no | A f/1.7 y de cerca, la zona nítida mide pocos centímetros | `Dest. reconocim.` en `Humano` con AF-C, o cierra a f/2.8 |
 | El AF duda con poca luz | El motor STM es correcto, no rápido | AF-S y un punto de contraste (un borde, una luz) |

@@ -12,7 +12,7 @@ Ordenadas por **lo que necesitas tener en la mano**: cuando tengas la cámara de
 | [2 · Con la cámara](#2--con-la-cámara-en-la-mano) | 18 | La a6700 y los objetivos | El modelo y el firmware del Viltrox |
 | [3 · Con Luminar y el Mac](#3--con-luminar-y-el-mac) | 26 | Luminar, el Mac y tus fotos | La versión, **Transform** con un JPEG y los rangos de los deslizadores |
 | [4 · Con el Pixel](#4--con-el-pixel-en-la-mano) | 12 | El móvil | La versión y los controles Pro |
-| [5 · Datos y decisiones](#5--datos-y-decisiones) | 11 | Tú | **El modelo de tu trípode** |
+| [5 · Datos y decisiones](#5--datos-y-decisiones) | 15 | Tú | **El modelo de tu trípode** |
 | [Hechas](#hechas) | — | — | Lo ya cerrado, para no repetirlo |
 
 `python3 tools/comprobar.py` cuenta las abiertas y avisa si esta tabla se desfasa.
@@ -141,6 +141,10 @@ Lo que solo tú sabes o decides.
 - [ ] ¿Escribo un capítulo de **Luminar con RAW** para las próximas salidas? (Depende de que Luminar abra el `.ARW`: sección 3.)
 - [ ] ¿Añado el **Viltrox** a la [chuleta](manejo-a6700/22-chuleta.md)? Tiene que seguir cabiendo en una cara.
 - [ ] ¿Quieres preguntas del Pixel en la autoevaluación y en el test interactivo? Ahora no las hay.
+- [ ] ¿Escribo una receta de **retrato y personas** con la a6700 (el Viltrox, la familia, la gente en los viajes)? Ahora solo están la [receta rápida del Viltrox](manejo-a6700/16-viltrox-25mm.md#receta-rápida) y el [retrato con luz de ventana](manejo-a6700/14-fotos-en-casa.md#11--retrato-y-autorretrato-con-luz-de-ventana). En retoques faltarían las herramientas de retrato de Luminar, que antes hay que confirmar en la documentación de Skylum ([informe del 8 de diciembre](informes/huecos-de-diciembre.md)).
+- [ ] ¿Escribo una receta de **paisaje de día** con el 11 mm? La [chuleta](manejo-a6700/22-chuleta.md) tiene la columna «Paisaje» (A, f/8), pero ningún capítulo de manejo la explica; la guía de paisaje de a6700-namibia no se trajo a propósito.
+- [ ] ¿Añado al [safari de día](manejo-a6700/06-safari-diurno.md) un apartado de **lluvia y humedad** para el monzón de Sri Lanka y el Pantanal (el objetivo empañado al salir del aire acondicionado, la lluvia, los hongos)?
+- [ ] ¿Amplío [el plan del time-lapse](time-lapse/01-el-plan.md) a **otras épocas del año**? Ahora solo da las horas de luz de diciembre.
 
 ### Lo que no se pudo verificar
 

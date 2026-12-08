@@ -87,6 +87,7 @@ flowchart LR
 | 🎨 Retocar | **¿Me he pasado?** Cinco pruebas antes de exportar | [Retoques 16.3](retoques/16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos) |
 | 🎨 Retocar | **Ajustes locales**: aclarar los ojos, abrir una sombra, oscurecer el cielo | [Retoques 5](retoques/05-ajustes-locales.md) |
 | 🎨 Retocar | **Rescatar un JPEG difícil**: oscura, quemada, movida, con ruido, muy recortada | [Retoques 4 · Rescatar](retoques/04-flujo-base.md#rescatar-un-jpeg-difícil) |
+| 📷 Hacer | **Disparar pensando en el retoque**: los ajustes de cámara que dan mejores JPEG, las estrellas nítidas y lo que enseñan tus fotos de Namibia | [Retoques 15](retoques/15-disparar-mejores-jpeg.md) |
 | 🎨 Retocar | **Compartir con la familia e imprimir**: qué exportar y hasta qué tamaño imprimir | [Retoques 13.5](retoques/13-exportar.md#135-tus-fotos-compartir-con-la-familia-e-imprimir) |
 | 🎨 Retocar | **Por tipo de foto** | [Retoques 7 · Safari](retoques/07-safari.md) · [8 · Paisaje y ciudad](retoques/08-paisaje.md) (con [8.4 · Calle y arquitectura](retoques/08-paisaje.md#84-ciudad-calle-y-arquitectura)) · [9 · Noche](retoques/09-noche.md) |
 

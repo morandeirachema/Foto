@@ -18,7 +18,7 @@ Este archivo orienta a Claude Code (claude.ai/code) cuando trabaja en este repos
 | `pdf/` | Los PDF generados, sus CSS y los scripts que los generan; `pdf/README.md` dice qué es cada PDF y de qué capítulo sale | — |
 | `tools/` | `comprobar.py` (la comprobación del repo) e `indices.py` (la línea «En este capítulo» de los capítulos largos) | — |
 | `sources/` | Material de origen, tal cual: `Namibia-a6700-edicion-completa.pdf` (264 pp., a6700-namibia en `a5252c3` + Anexo A, la auditoría de menús) y `a6700-namibia/`, el repo de origen entero (61 archivos, 87 commits), fusionado con su historia el 7 de diciembre de 2026 | Añadido por el dueño |
-| `informes/` y `notas-de-investigacion/` | Los informes (edición de JPEG y verificación del 22 de noviembre de 2026; huecos y reordenación y auditoría de consulta del 28; auditoría para que sea más fácil del 29; auditoría de estilo del 30) y las notas en que se apoyan, entre ellas `notas-de-investigacion/maestros/fuentes.md`, la fuente de cada foto de `conceptos/11` | Propios |
+| `informes/` y `notas-de-investigacion/` | Los informes (edición de JPEG y verificación del 22 de noviembre de 2026; huecos y reordenación y auditoría de consulta del 28; auditoría para que sea más fácil del 29; auditoría de estilo del 30; huecos del 8 de diciembre) y las notas en que se apoyan, entre ellas `notas-de-investigacion/maestros/fuentes.md`, la fuente de cada foto de `conceptos/11` | Propios |
 
 Decisiones de alcance explícitas del dueño:
 - **Retoques es solo Luminar.** Nada de darktable ni Lightroom, ni tablas de "equivalencias".
