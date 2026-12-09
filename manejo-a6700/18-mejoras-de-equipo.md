@@ -276,7 +276,7 @@ decidido (con números de tus salidas) qué hacer con el tele.
 - Tamron 50-400 Di III VC VXD (A067): <https://www.tamron.com/global/consumer/lenses/a067/index.html>
 - Sigma: <https://www.sigma-global.com/>
 - SmallRig (escuadra 5061 para la a6700): <https://www.smallrig.com/>
-- Review de la Sky-Watcher Star Adventurer GTi (Fstoppers): <https://fstoppers.com/reviews/review-sky-watcher-star-adventurer-gti-618265>
+- Análisis de la Sky-Watcher Star Adventurer GTi (Fstoppers): <https://fstoppers.com/reviews/review-sky-watcher-star-adventurer-gti-618265>
 - Banda calefactora con controlador (un ejemplo, Move Shoot Move): <https://www.moveshootmove.com/es/products/dew-heater>
 - Segunda mano: <https://www.mpb.com/>
 

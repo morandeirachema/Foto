@@ -10,13 +10,22 @@
 
 Lo más reciente, arriba. Cada entrada dice **qué** cambió y **dónde mirarlo**. El detalle está en el historial de git; lo que queda por comprobar, en [PENDIENTES](PENDIENTES.md).
 
+## 9 de diciembre de 2026
+
+Segunda pasada de huecos ([informe](informes/huecos-de-diciembre.md#segunda-pasada-9-de-diciembre)):
+
+- El [índice](INDICE.md) enlaza ahora la exposición, Luminar desde cero, la ficha de cada herramienta, las recetas, las preguntas frecuentes, los atajos, el cuaderno de composición, la chuleta del Pixel y la noche del time-lapse, y suma dos problemas del time-lapse (saltos y serie cortada).
+- El [glosario](conceptos/13-glosario.md) gana **gris medio**, **HDR** y ***bokeh***; «Buffer» pasa a «Búfer» y sobraba una de las dos entradas de *hide*.
+- [Safari de día](manejo-a6700/06-safari-diurno.md#y-el-pixel-mientras-tanto): fuera los clips de vídeo del Pixel (el repo no trata el vídeo).
+- [Las fuentes de retoques](retoques/20-fuentes.md) citan también los requisitos de Starry Landscape Stacker, la página de Sequator y las normas de los NLPA, que ya usaba el capítulo 9.
+
 ## 8 de diciembre de 2026
 
 **Huecos del repo** ([informe](informes/huecos-de-diciembre.md))
 - El [índice](INDICE.md) enlaza ahora el Pixel tema por tema («con el móvil»), tiene una fila de **personas y retrato** y dos problemas nuevos del móvil.
 - [Disparar mejores JPEG](retoques/15-disparar-mejores-jpeg.md) entra en la etapa 2 de la [ruta](RUTA.md).
 - [El Viltrox](manejo-a6700/16-viltrox-25mm.md#astro-con-el-25-mm-cuándo-sí-y-cuándo-no) da también los ~7 s de la regla NPF para las estrellas al 100 %.
-- Cuatro decisiones nuevas en [PENDIENTES § 5](PENDIENTES.md#5--datos-y-decisiones): una receta de retrato, una de paisaje de día, la lluvia y la humedad de los próximos destinos y el time-lapse en otras épocas.
+- Tres decisiones nuevas en [PENDIENTES § 5](PENDIENTES.md#5--datos-y-decisiones): una receta de paisaje de día, la lluvia y la humedad de los próximos destinos y el time-lapse en otras épocas. La receta de retrato queda descartada de momento.
 
 ## 7 de diciembre de 2026
 

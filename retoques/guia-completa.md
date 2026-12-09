@@ -2221,5 +2221,6 @@ Los nombres de las herramientas, los controles, los atajos y los límites técni
 **Fuera de Luminar** (criterio de edición y programas de apilado; no son fuentes de Skylum)
 - Color del cielo nocturno: [Clarkvision](https://clarkvision.com/articles/color.of.the.night.sky) · [Lonely Speck](https://www.lonelyspeck.com/how-to-process-milky-way-astrophotography-in-adobe-lightroom/)
 - Cámara y Mac: [Guía de ayuda de la Sony a6700](https://helpguide.sony.net/ilc/2320/v1/es/index.html) · [fuentes de entrada del teclado en macOS](https://support.apple.com/es-es/guide/mac-help/mchlp1406/mac)
-- Apilado en Mac: [Starry Landscape Stacker](https://sites.google.com/site/starrylandscapestacker/home) · [Siril](https://siril.org/) · [StarStaX](https://starstax.net/)
+- Apilado en Mac: [Starry Landscape Stacker](https://sites.google.com/site/starrylandscapestacker/home) · [Siril](https://siril.org/) · [StarStaX](https://starstax.net/) · [requisitos de Starry Landscape Stacker](https://sites.google.com/site/starrylandscapestacker/restrictions-and-requirements-version-1-9) (admite JPEG) · [descargas de Sequator](https://sites.google.com/view/sequator/download) (solo Windows)
+- Apilado en concursos de paisaje natural: [normas de los NLPA](https://www.naturallandscapeawards.com/rules/)
 - Límites del JPEG: [posterización](https://www.cambridgeincolour.com/tutorials/posterization.htm) y [enfoque](https://www.cambridgeincolour.com/tutorials/image-sharpening.htm), en Cambridge in Colour

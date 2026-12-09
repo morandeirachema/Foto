@@ -1547,11 +1547,9 @@ ajustes — está en [Safari a fondo](../sources/a6700-namibia/mejora/safari-a-f
 
 ## Y el Pixel, mientras tanto
 
-En el bolsillo, hace la foto *de alrededor* y el vídeo: el elefante junto al
-coche con el paisaje entero, el interior del coche a 0,5x, la gente, los
-clips de 4K del recuerdo y el timelapse de la espera en la charca apoyado en
-el salpicadero. Lo que **no** le pidas: el animal lejano a 20x — ahí inventa
-detalle, y para eso está el tele ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
+En el bolsillo, hace la foto *de alrededor*: el elefante junto al coche con
+el paisaje entero, el interior del coche a 0,5x y la gente. Lo que **no** le
+pidas: el animal lejano a 20x — ahí inventa detalle, y para eso está el tele ([la guía del Pixel](../manejo-pixel-10-pro/README.md)).
 Y si el tele **no está** —no ha llegado, falla o se quedó en la bolsa— el
 móvil a 5x es un 70 mm de bolsillo: hasta dónde llega y qué le pides con cada
 animal, en [el Pixel de día](../manejo-pixel-10-pro/07-lo-que-se-mueve.md).
@@ -4686,7 +4684,7 @@ decidido (con números de tus salidas) qué hacer con el tele.
 - Tamron 50-400 Di III VC VXD (A067): <https://www.tamron.com/global/consumer/lenses/a067/index.html>
 - Sigma: <https://www.sigma-global.com/>
 - SmallRig (escuadra 5061 para la a6700): <https://www.smallrig.com/>
-- Review de la Sky-Watcher Star Adventurer GTi (Fstoppers): <https://fstoppers.com/reviews/review-sky-watcher-star-adventurer-gti-618265>
+- Análisis de la Sky-Watcher Star Adventurer GTi (Fstoppers): <https://fstoppers.com/reviews/review-sky-watcher-star-adventurer-gti-618265>
 - Banda calefactora con controlador (un ejemplo, Move Shoot Move): <https://www.moveshootmove.com/es/products/dew-heater>
 - Segunda mano: <https://www.mpb.com/>
 

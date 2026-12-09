@@ -18,11 +18,30 @@ El dueño pidió buscar huecos y auditar el repo, después de añadir la secció
 | **El Pixel** tenía una sola entrada en el INDICE (el capítulo 1 de 13) | Enlaces «con el móvil» en safari, estrellas, estelas y paisaje; la fila del móvil con sus recetas, el zoom, la IA, el RAW y la chuleta; dos problemas nuevos (aspecto de dibujo con mucho zoom, movida de noche) |
 | **Personas y retrato** no tenía fila en el INDICE, aunque el contenido existe repartido | Fila nueva: el Viltrox, el retrato con luz de ventana, el Pixel, el histograma de un retrato, el atlas, la ética de retoques 14.4 y el ejercicio del Viltrox |
 | **El Viltrox** daba 10–13 s para estrellas (regla del 500) sin decir que la NPF da ~7 s al 100 %, como sí hace `conceptos/09` | [Manejo 16](../manejo-a6700/16-viltrox-25mm.md#astro-con-el-25-mm-cuándo-sí-y-cuándo-no): las dos cifras y cuándo vale cada una |
-| **Sin receta de retrato con la a6700**, ni las herramientas de retrato de Luminar en retoques | Decisión del dueño: [PENDIENTES § 5](../PENDIENTES.md#5--datos-y-decisiones). Las herramientas hay que confirmarlas antes en la documentación de Skylum |
+| **Sin receta de retrato con la a6700**, ni las herramientas de retrato de Luminar en retoques | El dueño decidió el mismo día que **no, de momento** (en [PENDIENTES](../PENDIENTES.md#hechas), «Hechas»). Si se retoma, las herramientas de Luminar hay que confirmarlas antes en la documentación de Skylum |
 | **Sin receta de paisaje de día**: la chuleta tiene la columna «Paisaje» (A, f/8) y ningún capítulo de manejo la explica | Decisión del dueño (la guía de paisaje de a6700-namibia no se trajo a propósito): PENDIENTES § 5 |
 | **Lluvia y humedad** para los destinos que vienen (monzón de Sri Lanka, Pantanal): solo hay menciones sueltas | Decisión del dueño: PENDIENTES § 5 |
 | **El plan del time-lapse** solo da las horas de luz de diciembre | Decisión del dueño: PENDIENTES § 5 |
 | **Editar las fotos del Pixel en Luminar** (Ultra HDR, DNG): retoques no lo trata | Depende de que Luminar abra el DNG ([PENDIENTES § 4](../PENDIENTES.md#4--con-el-pixel-en-la-mano)) |
+
+## Segunda pasada (9 de diciembre)
+
+Comprobaciones que `tools/comprobar.py` no hace: cada capítulo en la RUTA y el INDICE, los títulos de los README, la plantilla de las recetas, las fuentes de retoques y del Pixel, el glosario, las cifras cruzadas (las tablas de hiperfocal, el enfoque por zonas de 1,7–12,7 m, la NPF y la receta B, recalculadas: cuadran), los PDF frente a sus orígenes y el test interactivo (67 preguntas, en sincronía con AUTOEVALUACION; la colección `respuestas` sigue vacía).
+
+| Hueco | Qué se ha hecho |
+|---|---|
+| **El INDICE** no llevaba a la exposición, a Luminar desde cero, a la ficha de herramientas, a las recetas, a las preguntas frecuentes ni a los atajos, ni a la chuleta del Pixel, al cuaderno de composición ni a la noche del time-lapse | Preguntas nuevas en «Para empezar», «Al editar» y «Para entender y mejorar», y dos problemas del time-lapse (saltos de brillo o color, serie cortada) |
+| **El glosario** no tenía gris medio, HDR ni *bokeh* (se usan en 16, 14 y 7 sitios); escribía «Buffer» cuando el texto dice «búfer»; *hide* salía dos veces | Las tres entradas, «Búfer» y una sola entrada de *hide* |
+| **Vídeo** en el Pixel de [safari de día](../manejo-a6700/06-safari-diurno.md#y-el-pixel-mientras-tanto) («los clips de 4K del recuerdo», el *timelapse* del móvil), contra la decisión de no tratar el vídeo | Quitado |
+| **Fuentes de retoques 9** (los requisitos de Starry Landscape Stacker, la página de Sequator, las normas de los NLPA) que no estaban en el [capítulo 20](../retoques/20-fuentes.md) | Añadidas |
+| «Review» en una referencia de [mejoras de equipo](../manejo-a6700/18-mejoras-de-equipo.md#referencias) | «Análisis» |
+
+Se dejan como están, por ser menores o de criterio:
+
+- **«Luz de día» y `Luz diurna`:** [conceptos 4](../conceptos/04-balance-de-blancos.md) avisa de que la guía llama «Luz de día» al preajuste `Luz diurna`, pero las tablas de ajustes de [manejo 11](../manejo-a6700/11-time-lapse-del-cielo.md) y la idea 8 de [manejo 14](../manejo-a6700/14-fotos-en-casa.md) usan «Luz de día» donde [time-lapse 3](../time-lapse/03-los-ajustes.md) pone el nombre de la pantalla.
+- **«Timelapse» y «time-lapse»** conviven en manejo y en el glosario; la sección y los títulos usan «time-lapse».
+- **[Manejo 9](../manejo-a6700/09-estrellas-con-tierra.md)** no tiene apartado «Ejercicio»: las tres noches hacen de ejercicio.
+- **El test interactivo** conserva comillas rectas en tres enunciados (c3, e3-3, e3-6); se corrigen la próxima vez que se republique.
 
 ## Lo que ya estaba pendiente
 

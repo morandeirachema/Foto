@@ -3465,12 +3465,14 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | **Exposición equivalente** | Combinaciones distintas de los tres números que dan la misma claridad — y fotos distintas |
 | **Compensación de exposición** | Decirle a la cámara «más claro / más oscuro» que lo que ella cree. En la a6700 funciona **también en M con ISO Auto** (±5 EV) |
 | **Medición** | Cómo mide la cámara la luz: **Multi** (toda la escena; la *matricial* de otras marcas), **puntual** (solo un punto), **puntual vinculada** (ese punto es el de enfoque) |
+| **Gris medio** | Lo que la cámara busca al medir: deja la escena, en conjunto, gris medio. Por eso, si lo muy claro llena el encuadre (nieve, arena), la foto sale oscura, y si lo llena lo oscuro (la noche), lo iluminado se quema. Se corrige con la compensación ([el gris medio](01-la-luz.md#por-qué-la-cámara-se-equivoca-el-gris-medio)) |
 | **ETTR** (*expose to the right*) | Exponer lo más a la derecha posible del histograma sin quemar, porque el RAW guarda mucha más información en las altas luces |
 | **Histograma** | El gráfico de cuánta foto hay en cada nivel de brillo: izquierda sombras, derecha luces. La única forma honesta de juzgar la exposición ([chuleta](03-histograma.md)) |
 | **Quemado** (*clipping*) | Zona tan clara que el sensor saturó: ahí ya no hay información, y no se recupera |
 | **Zebra** | El rayado que la a6700 dibuja **en vivo** sobre lo que va a salir quemado. En este repo, siempre a **100+** |
 | **Rango dinámico** | Cuánta diferencia entre lo más claro y lo más oscuro cabe en una sola foto. Máximo en ISO base |
 | **Horquillado** (*bracketing*) | Disparar la misma escena a varias exposiciones para fundirlas luego: la salida cuando la escena no cabe en una foto |
+| **HDR** | Fundir varias fotos horquilladas en una que guarda a la vez las luces y las sombras. En Luminar, **HDR Merge** ([retoques 12](../retoques/12-varias-fotos.md#121-hdr-merge)). El aspecto «HDR» exagerado viene de la edición posterior, no de la fusión |
 
 ## Enfoque
 
@@ -3496,6 +3498,7 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | **Apertura** (número f) | El tamaño del agujero por el que entra la luz. Número **pequeño** = agujero grande = más luz |
 | **Apertura variable** | Los zoom baratos y ligeros pierden luz al alargarse: el 70-350 va de f/4.5 a f/6.3 según la focal |
 | **Profundidad de campo** | Cuánto sale nítido delante y detrás de donde enfocaste. Depende de la distancia, la focal y la apertura; a igual tamaño del sujeto en el encuadre, casi solo de la apertura |
+| **Bokeh** | El fondo desenfocado, y cómo se ve. Depende de la apertura y también de la distancia: cuanto más lejos está el fondo del sujeto, más se desenfoca ([óptica](05-optica.md)) |
 | **Hiperfocal** | La distancia a la que enfocar para que todo salga nítido desde su mitad hasta el infinito. Con el 11 mm a f/8: enfoca a 0,8 m; con el 25 mm a f/8, a 3,9 m ([explicada a fondo](05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)) |
 | **Enfoque por zonas** | Dejar el enfoque puesto a una distancia y cerrar el diafragma para que todo lo que pase por una franja salga nítido. Con el 25 mm a f/8 enfocado a 3 m: de 1,7 a 12,7 m ([calle](../manejo-a6700/13-calle-y-arquitectura.md#enfocar-sin-mirar-el-enfoque-por-zonas)) |
 | **Regla del doble** | Sin tabla: enfoca al doble de la distancia de lo más cercano que quieres nítido, y cierra hasta que su hiperfocal quede por debajo |
@@ -3518,7 +3521,7 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | **Regla del 500 y regla NPF** | Cuánto puedes exponer las estrellas sin que se alarguen. La del 500 (500 ÷ focal equivalente) da 30 s con el 11 mm y vale a tamaño pantalla; la NPF, que cuenta el tamaño del píxel, da ~16 s al 100 % ([el tiempo](09-por-que-funciona.md#9--el-tiempo-qué-congela-y-qué-dibuja-la-velocidad)) |
 | **Barrido** | Seguir con la cámara algo que se mueve, a velocidad lenta (1/30 con un ciclista): el sujeto sale nítido y el fondo, en rayas |
 | **Ráfaga Hi / Hi+** | Disparo continuo. En **Hi+** (11 fps) el visor no va en tiempo real durante la ráfaga |
-| **Buffer** | La memoria intermedia donde se acumulan las fotos antes de escribirse en la tarjeta. Cuando se llena, la ráfaga se ahoga |
+| **Búfer** (*buffer*) | La memoria intermedia donde se acumulan las fotos antes de escribirse en la tarjeta. Cuando se llena, la ráfaga se ahoga |
 
 ## Luz, color y ruido
 
@@ -3562,7 +3565,6 @@ español e inglés, en el [capítulo 4](../manejo-a6700/04-configuracion-basica.
 | Término | Qué es |
 |---|---|
 | **Bean bag** | Saco de arroz o alubias que apoyas en la ventanilla del coche: el trípode del safari |
-| **Hide** | Escondite o mirador para fotografiar fauna sin que te vea |
 | **Game drive** | Salida de safari en vehículo; la nocturna va con foco y guía |
 | **Charca** (*waterhole*) | El punto de agua donde la fauna acude a beber: el escenario número uno de un safari en estación seca |
 | **Hide** | Escondite (caseta, muro con mirilla, tienda) desde el que la fauna no te ve. En España hay públicos y de pago ([aves](../manejo-a6700/08-aves.md)) |

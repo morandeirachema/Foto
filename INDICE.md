@@ -49,34 +49,42 @@ El repo tiene setenta y cinco capítulos en cinco secciones. Este índice los cr
 | **Pasada de edición** | El ojo se acostumbra mientras editas | [¿Me he pasado?](retoques/16-errores-y-lista.md#163-me-he-pasado-la-prueba-de-dos-minutos) |
 | **En JPEG** (y querías RAW) | La memoria no guardó el formato | [Configuración básica](manejo-a6700/04-configuracion-basica.md) · [mejores JPEG mientras tanto](retoques/15-disparar-mejores-jpeg.md) |
 | **Con aspecto de dibujo** (móvil, mucho zoom) | Por encima de 30 aumentos el Zoom Pro rellena con IA generativa | [El Zoom Pro](manejo-pixel-10-pro/10-la-ia-de-la-camara.md#zoom-pro-la-raya-está-en-30-aumentos) · [el límite útil](manejo-pixel-10-pro/03-las-tres-lentes-y-el-zoom.md#el-límite-útil) |
+| **Un time-lapse con saltos** de brillo o de color | Balance automático o la exposición siguiendo la luz deprisa | [Los ajustes del time-lapse, si sale mal](time-lapse/03-los-ajustes.md#si-sale-mal) · [Manejo 11](manejo-a6700/11-time-lapse-del-cielo.md#si-sale-mal) |
+| **Un time-lapse cortado** antes de tiempo | Tarjeta llena, corriente o calor | [La noche de la toma, si sale mal](time-lapse/04-la-noche.md#si-sale-mal) |
 | **Movida de noche** (móvil) | Se movió el móvil, el apoyo o el sujeto durante la toma | [La noche con el Pixel, si sale mal](manejo-pixel-10-pro/05-la-noche.md#si-sale-mal) |
 
 ## Por pregunta
 
 **Para empezar**
 - **¿Nunca he manejado una cámara en serio?** → [del móvil a la a6700](manejo-a6700/01-de-movil-a-la-a6700.md) · [glosario](conceptos/13-glosario.md) · y en orden, la [ruta de aprendizaje](RUTA.md)
+- **¿Qué son la velocidad, la apertura y el ISO?** → [la exposición](conceptos/02-exposicion.md)
 - **¿La cámara acaba de llegar?** → [los menús y el primer día](manejo-a6700/02-menus-y-primer-dia.md) → [los diales y los botones](manejo-a6700/03-diales-y-botones.md) → [configuración básica](manejo-a6700/04-configuracion-basica.md)
-- **¿Salgo mañana: qué imprimo?** → la [chuleta](pdf/chuleta.pdf) y la [verificación in situ](pdf/verificacion-in-situ.pdf)
+- **¿Salgo mañana: qué imprimo?** → la [chuleta](pdf/chuleta.pdf) y la [verificación in situ](pdf/verificacion-in-situ.pdf); si llevas el móvil, la [chuleta del Pixel](pdf/chuleta-pixel.pdf)
 - **¿Esta foto, con la cámara o con el móvil?** → [qué foto es de cada cámara](manejo-pixel-10-pro/01-de-la-a6700-al-pixel.md)
 
 **Al disparar**
 - **¿Qué miro nada más disparar?** → [la revisión de 10 segundos](conceptos/03-histograma.md#acabas-de-disparar-qué-mirar-en-10-segundos)
 - **¿Está bien expuesta?** → [el histograma por escenario](conceptos/03-histograma.md)
 - **¿Dónde enfoco para que salga todo nítido?** → [la hiperfocal, explicada](conceptos/05-optica.md#5--la-hiperfocal-todo-nítido-de-cerca-al-infinito)
-- **¿Un time-lapse de toda la noche, de la tarde a la mañana, desde casa?** → [time-lapse de una noche entera](time-lapse/README.md): [el plan](time-lapse/01-el-plan.md), [la ventana](time-lapse/02-la-ventana.md), [los ajustes](time-lapse/03-los-ajustes.md) y la [chuleta](pdf/chuleta-time-lapse.pdf)
+- **¿Un time-lapse de toda la noche, de la tarde a la mañana, desde casa?** → [time-lapse de una noche entera](time-lapse/README.md): [el plan](time-lapse/01-el-plan.md), [la ventana](time-lapse/02-la-ventana.md), [los ajustes](time-lapse/03-los-ajustes.md), [la noche hora a hora](time-lapse/04-la-noche.md) y la [chuleta](pdf/chuleta-time-lapse.pdf)
 - **¿Qué objetivo para retratos o interiores con poca luz?** → [el Viltrox 25 mm](manejo-a6700/16-viltrox-25mm.md)
 - **¿Cómo saco mejores JPEG si la cámara no dispara en RAW?** → [disparar mejores JPEG](retoques/15-disparar-mejores-jpeg.md)
 - **¿Qué es esta línea del menú?** → [el menú completo](manejo-a6700/20-menu-completo.md) · [todos los ajustes](manejo-a6700/19-ajustes-a6700.md)
 
 **Al editar**
+- **¿Nunca he usado Luminar?** → [conceptos básicos](retoques/01-conceptos-basicos.md) → [Luminar por dentro](retoques/02-luminar-por-dentro.md)
 - **¿Ya tengo las fotos: y ahora?** → [el flujo base en Luminar](retoques/04-flujo-base.md) · [¿qué hay en tu foto?](retoques/04-flujo-base.md#qué-hay-en-tu-foto-la-ruta-según-el-contenido)
+- **¿Qué hace esta herramienta y cuánto la muevo?** → [las herramientas, una a una](retoques/03-herramientas-una-a-una.md) · [los diez números de partida](retoques/03-herramientas-una-a-una.md#313-hoja-de-bolsillo-los-diez-números-de-partida)
+- **¿Una edición completa, de principio a fin?** → [recetas completas](retoques/10-recetas.md) (provisionales hasta probarlas con tus fotos)
 - **¿Cómo aclaro los ojos, abro una sombra u oscurezco el cielo?** → [ajustes locales](retoques/05-ajustes-locales.md)
 - **¿Cómo comparto con la familia o imprimo?** → [compartir e imprimir](retoques/13-exportar.md#135-tus-fotos-compartir-con-la-familia-e-imprimir)
+- **¿Una duda rápida o un atajo?** → [preguntas frecuentes](retoques/19-preguntas-frecuentes.md) · [atajos de teclado](retoques/17-atajos.md)
 
 **Para entender y mejorar**
 - **¿Qué significa esta palabra?** → [glosario de conceptos](conceptos/13-glosario.md) · [glosario de retoques](retoques/18-glosario.md)
 - **¿Por qué funcionan las recetas?** → [por qué funciona](conceptos/09-por-que-funciona.md) · [la mirada](conceptos/10-la-mirada.md)
 - **¿Dónde se explica cada concepto, del nivel básico al avanzado?** → [el mapa de conceptos de la ruta](RUTA.md#mapa-de-conceptos-dónde-se-explica-cada-uno)
+- **¿Ejercicios de composición para imprimir y tachar?** → [el cuaderno de composición](conceptos/08-cuaderno-de-composicion.md) ([PDF](pdf/cuaderno-de-composicion.pdf))
 - **¿Cómo sé si estoy mejorando?** → [cómo mejorar](conceptos/12-como-mejorar.md) · [autoevaluación](AUTOEVALUACION.md)
 - **¿Qué compro?** → [mejoras de equipo](manejo-a6700/18-mejoras-de-equipo.md)
 - **¿Qué ha cambiado y qué queda por comprobar?** → [NOVEDADES](NOVEDADES.md) · [PENDIENTES](PENDIENTES.md)
